@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:55:41.350Z",
+  "generatedAt": "2026-11-29T09:25:56.886Z",
   "bookingCounts": {
     "total": 3713,
     "inCustody": 240,
@@ -88,7 +88,7 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 768
+      "count": 769
     },
     {
       "label": "DUI",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2571
+      "count": 2574
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26456.94,
+    "mean": 26447.22,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2454
+    "count": 2457
   },
   "stay": {
     "mean": 22,
@@ -513,6 +513,12 @@
       "count": 2
     },
     {
+      "category": "Failure to Appear",
+      "medianBail": 2500,
+      "meanBail": 8774.02,
+      "count": 413
+    },
+    {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
       "meanBail": 3626.18,
@@ -531,12 +537,6 @@
       "count": 25
     },
     {
-      "category": "Failure to Appear",
-      "medianBail": 2500,
-      "meanBail": 8673.96,
-      "count": 412
-    },
-    {
       "category": "Drug Offense",
       "medianBail": 2000,
       "meanBail": 5962.23,
@@ -545,8 +545,8 @@
     {
       "category": "Resisting Arrest",
       "medianBail": 1000,
-      "meanBail": 2222.22,
-      "count": 18
+      "meanBail": 2368.42,
+      "count": 19
     },
     {
       "category": "Criminal Trespass",
@@ -620,6 +620,9 @@
       "Public Order": 1
     },
     "White": {
+      "Failure to Appear": 604,
+      "Trafficking Stolen Property": 16,
+      "Resisting Arrest": 69,
       "Robbery": 17,
       "Drug Offense": 285,
       "DOC Warrant": 165,
@@ -637,7 +640,6 @@
       "Public Order": 11,
       "Making False Statements": 63,
       "Harassment": 106,
-      "Failure to Appear": 603,
       "Hit and Run": 70,
       "Attempt to Elude": 33,
       "Traffic / Obstruction": 10,
@@ -650,7 +652,6 @@
       "Community Custody Violation": 25,
       "Failure to Comply (Sentence)": 49,
       "Possession of Stolen Property": 21,
-      "Trafficking Stolen Property": 15,
       "Kidnapping / Unlawful Imprisonment": 10,
       "Court Hold": 9,
       "Theft (2nd Degree)": 85,
@@ -658,7 +659,6 @@
       "Interference with DV Reporting": 30,
       "Witness Tampering": 7,
       "Possession of Stolen Vehicle": 31,
-      "Resisting Arrest": 68,
       "Sex Offense": 22,
       "Indecent Exposure": 12,
       "Weapons": 49,
@@ -866,6 +866,9 @@
       "Failure to Comply (Sentence)": 1
     },
     "Female": {
+      "Failure to Appear": 195,
+      "Trafficking Stolen Property": 3,
+      "Resisting Arrest": 24,
       "Robbery": 4,
       "Drug Offense": 82,
       "DOC Warrant": 30,
@@ -877,13 +880,11 @@
       "Protection Order Violation": 57,
       "DUI": 161,
       "Obstruction": 38,
-      "Failure to Appear": 194,
       "Making False Statements": 17,
       "Domestic Violence": 207,
       "Harassment": 21,
       "Ignition Interlock Violation": 17,
       "Residential Burglary": 6,
-      "Resisting Arrest": 23,
       "Criminal Trespass": 51,
       "Motor Vehicle Theft": 8,
       "Failure to Comply (Sentence)": 10,
@@ -912,7 +913,6 @@
       "Reckless Driving": 8,
       "Burglary (1st Degree)": 1,
       "Kidnapping / Unlawful Imprisonment": 1,
-      "Trafficking Stolen Property": 2,
       "Homicide": 4,
       "Court Hold": 1,
       "Human Trafficking": 2,
@@ -1737,21 +1737,21 @@
     {
       "label": "Violent",
       "count": 1077,
-      "pct": 18.9
+      "pct": 18.8
     },
     {
       "label": "Court / Supervision",
-      "count": 1071,
+      "count": 1072,
       "pct": 18.8
     },
     {
       "label": "Property",
-      "count": 783,
+      "count": 784,
       "pct": 13.7
     },
     {
       "label": "Other",
-      "count": 513,
+      "count": 514,
       "pct": 9
     },
     {
@@ -1784,17 +1784,17 @@
     {
       "label": "Misdemeanor",
       "count": 2739,
-      "pct": 33.7
+      "pct": 33.6
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2456,
+      "count": 2457,
       "pct": 30.2
     },
     {
       "label": "Felony",
-      "count": 1664,
-      "pct": 20.4
+      "count": 1666,
+      "pct": 20.5
     },
     {
       "label": "Unknown",
@@ -1929,12 +1929,12 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2571,
+      "count": 2574,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
           "label": "Failure to Appear",
-          "count": 369
+          "count": 370
         },
         {
           "label": "Domestic Violence",
@@ -2386,7 +2386,7 @@
       "topCharges": [
         {
           "label": "Failure to Appear",
-          "count": 300
+          "count": 301
         },
         {
           "label": "Domestic Violence",
@@ -2578,7 +2578,7 @@
       "crimeTypes": [
         {
           "label": "Court / Supervision",
-          "count": 404
+          "count": 405
         },
         {
           "label": "Traffic / DUI",
@@ -2590,11 +2590,11 @@
         },
         {
           "label": "Property",
-          "count": 289
+          "count": 290
         },
         {
           "label": "Other",
-          "count": 161
+          "count": 162
         },
         {
           "label": "Order Violations",
@@ -2755,9 +2755,9 @@
       {
         "charge": "Failure to Appear",
         "avgWeight": 158,
-        "avgHeight": "5'5\"",
+        "avgHeight": "5'4\"",
         "topRace": "White",
-        "n": 194
+        "n": 195
       },
       {
         "charge": "Domestic Violence",
@@ -2848,7 +2848,7 @@
         "avgWeight": 151,
         "avgHeight": "5'4\"",
         "topRace": "White",
-        "n": 23
+        "n": 24
       },
       {
         "charge": "Harassment",
@@ -3003,6 +3003,13 @@
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 4
+      },
+      {
+        "charge": "Trafficking Stolen Property",
+        "avgWeight": 137,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 3
       },
       {
         "charge": "Traffic / Obstruction",
@@ -3435,10 +3442,10 @@
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1368,
+    "ftaTotal": 1369,
     "resolved": 759,
-    "unresolved": 609,
-    "pctResolved": 55.5,
+    "unresolved": 610,
+    "pctResolved": 55.4,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
