@@ -27,7 +27,7 @@ Fix once, check siblings: Clallam and Whatcom came from the same template. Grep 
 A public jail roster monitor for Kitsap County, WA. Scrapes the sheriff's site every 30 minutes, tracks bookings and releases, and displays them on a public website.
 
 ## URLs
-- **Live site:** https://recordwatch.github.io/ksco-scraper/
+- **Live site:** https://kitsap.wajaildata.org (custom domain added 2026-11-28; the old github.io URL redirects here)
 - **GitHub repo:** https://github.com/recordwatch/ksco-scraper
 - **Source data:** Kitsap County Sheriff's Office public roster
 
