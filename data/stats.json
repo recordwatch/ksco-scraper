@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:26:15.368Z",
+  "generatedAt": "2026-11-30T13:56:13.350Z",
   "bookingCounts": {
     "total": 3724,
     "inCustody": 242,
@@ -124,7 +124,7 @@
     },
     {
       "label": "Other",
-      "count": 208
+      "count": 209
     },
     {
       "label": "Obstruction",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26446.67,
+    "mean": 26532.76,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2460
+    "count": 2452
   },
   "stay": {
     "mean": 22,
@@ -363,16 +363,16 @@
       "count": 6
     },
     {
+      "category": "Weapons",
+      "medianBail": 15000,
+      "meanBail": 29617.65,
+      "count": 17
+    },
+    {
       "category": "Assault",
       "medianBail": 10000,
       "meanBail": 64720,
       "count": 100
-    },
-    {
-      "category": "Weapons",
-      "medianBail": 10000,
-      "meanBail": 28911.76,
-      "count": 17
     },
     {
       "category": "Harassment",
@@ -429,12 +429,6 @@
       "count": 345
     },
     {
-      "category": "Obstruction",
-      "medianBail": 5000,
-      "meanBail": 5147.73,
-      "count": 44
-    },
-    {
       "category": "Other",
       "medianBail": 5000,
       "meanBail": 7937.5,
@@ -449,8 +443,14 @@
     {
       "category": "Public Order",
       "medianBail": 5000,
-      "meanBail": 5833.33,
+      "meanBail": 7500,
       "count": 6
+    },
+    {
+      "category": "Obstruction",
+      "medianBail": 5000,
+      "meanBail": 5151.16,
+      "count": 43
     },
     {
       "category": "Traffic Violation",
@@ -533,26 +533,26 @@
     {
       "category": "Making False Statements",
       "medianBail": 2500,
-      "meanBail": 3942,
-      "count": 25
+      "meanBail": 3897.92,
+      "count": 24
     },
     {
       "category": "Drug Offense",
-      "medianBail": 2250,
-      "meanBail": 5998.19,
-      "count": 138
+      "medianBail": 2000,
+      "meanBail": 6012.87,
+      "count": 136
     },
     {
       "category": "Resisting Arrest",
       "medianBail": 1000,
-      "meanBail": 2368.42,
-      "count": 19
+      "meanBail": 2444.44,
+      "count": 18
     },
     {
       "category": "Criminal Trespass",
       "medianBail": 1000,
-      "meanBail": 2908,
-      "count": 125
+      "meanBail": 2947.15,
+      "count": 123
     },
     {
       "category": "Local / Tribal Code",
@@ -609,7 +609,7 @@
     },
     "White": {
       "Failure to Appear": 605,
-      "Fugitive from Justice": 18,
+      "Other": 143,
       "Theft (1st Degree)": 23,
       "Domestic Violence": 561,
       "Robbery": 18,
@@ -625,7 +625,6 @@
       "Theft (3rd Degree)": 211,
       "Assault": 176,
       "DUI": 524,
-      "Other": 142,
       "Protection Order Violation": 184,
       "Ignition Interlock Violation": 85,
       "Public Order": 11,
@@ -661,6 +660,7 @@
       "Stalking": 14,
       "Homicide": 20,
       "Vehicle Prowling": 16,
+      "Fugitive from Justice": 17,
       "Child Exploitation / CSAM": 19,
       "Probation Violation": 2,
       "Child Sex Offense": 24,
@@ -821,7 +821,7 @@
     "Male": {
       "DUI": 485,
       "Failure to Appear": 556,
-      "Fugitive from Justice": 14,
+      "Other": 152,
       "Domestic Violence": 513,
       "Driving While License Suspended": 344,
       "DOC Warrant": 174,
@@ -842,7 +842,6 @@
       "Harassment": 120,
       "Hit and Run": 75,
       "Reckless Driving": 32,
-      "Other": 151,
       "Attempt to Elude": 37,
       "Protection Order Violation": 184,
       "Traffic / Obstruction": 9,
@@ -872,6 +871,7 @@
       "PR / Bail Revocation": 20,
       "Stalking": 16,
       "Homicide": 25,
+      "Fugitive from Justice": 13,
       "Child Exploitation / CSAM": 20,
       "Probation Violation": 2,
       "Vehicle Prowling": 19,
@@ -1751,7 +1751,7 @@
     },
     {
       "label": "Other",
-      "count": 514,
+      "count": 515,
       "pct": 9
     },
     {
@@ -2639,7 +2639,7 @@
         },
         {
           "label": "Other",
-          "count": 66
+          "count": 67
         },
         {
           "label": "Order Violations",
@@ -2827,7 +2827,7 @@
         "avgWeight": 183,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 147
+        "n": 148
       },
       {
         "charge": "Obstruction",
@@ -3047,13 +3047,6 @@
         "n": 15
       },
       {
-        "charge": "Fugitive from Justice",
-        "avgWeight": 203,
-        "avgHeight": "5'11\"",
-        "topRace": "White",
-        "n": 14
-      },
-      {
         "charge": "Failure to Register (Sex Offender)",
         "avgWeight": 204,
         "avgHeight": "5'12\"",
@@ -3073,6 +3066,13 @@
         "avgHeight": "5'8\"",
         "topRace": "White",
         "n": 14
+      },
+      {
+        "charge": "Fugitive from Justice",
+        "avgWeight": 207,
+        "avgHeight": "5'11\"",
+        "topRace": "White",
+        "n": 13
       },
       {
         "charge": "Court Hold",
