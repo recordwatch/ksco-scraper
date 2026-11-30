@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-30T18:25:59.202Z",
+  "generatedAt": "2026-11-30T18:55:55.222Z",
   "bookingCounts": {
-    "total": 3725,
+    "total": 3726,
     "inCustody": 238,
-    "released": 3487
+    "released": 3488
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2543,
+      "count": 2544,
       "pct": 68.3
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "label": "Black",
-      "count": 409,
+      "count": 410,
       "pct": 11
     },
     {
@@ -65,7 +65,7 @@
       },
       {
         "label": "36–45",
-        "count": 1110
+        "count": 1111
       },
       {
         "label": "46–55",
@@ -116,7 +116,7 @@
     },
     {
       "label": "Criminal Trespass",
-      "count": 250
+      "count": 251
     },
     {
       "label": "DOC Warrant",
@@ -140,17 +140,17 @@
     },
     {
       "label": "Theft (2nd Degree)",
-      "count": 108
+      "count": 109
     }
   ],
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3347
+      "count": 3348
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2581
+      "count": 2582
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,18 +186,18 @@
     }
   ],
   "bail": {
-    "mean": 26490.66,
+    "mean": 26513.9,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2454
+    "count": 2451
   },
   "stay": {
     "mean": 21.9,
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3406,
+    "count": 3407,
     "histogram": [
       {
         "label": "< 1 day",
@@ -217,7 +217,7 @@
       },
       {
         "label": "2–4 weeks",
-        "count": 347
+        "count": 348
       },
       {
         "label": "1–3 months",
@@ -328,9 +328,9 @@
     },
     {
       "category": "Burglary (2nd Degree)",
-      "medianBail": 32500,
-      "meanBail": 36650,
-      "count": 30
+      "medianBail": 35000,
+      "meanBail": 37568.97,
+      "count": 29
     },
     {
       "category": "Sex Offense",
@@ -371,7 +371,7 @@
     {
       "category": "Assault",
       "medianBail": 10000,
-      "meanBail": 64525,
+      "meanBail": 64510,
       "count": 100
     },
     {
@@ -425,8 +425,8 @@
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 16919.13,
-      "count": 345
+      "meanBail": 16981.34,
+      "count": 343
     },
     {
       "category": "Ignition Interlock Violation",
@@ -513,16 +513,16 @@
       "count": 2
     },
     {
-      "category": "Failure to Appear",
-      "medianBail": 2500,
-      "meanBail": 8665.68,
-      "count": 419
-    },
-    {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
       "meanBail": 3613.92,
       "count": 255
+    },
+    {
+      "category": "Failure to Appear",
+      "medianBail": 2500,
+      "meanBail": 8684.02,
+      "count": 418
     },
     {
       "category": "Theft (3rd Degree)",
@@ -545,8 +545,8 @@
     {
       "category": "Criminal Trespass",
       "medianBail": 1000,
-      "meanBail": 2923.39,
-      "count": 124
+      "meanBail": 2920,
+      "count": 125
     },
     {
       "category": "Resisting Arrest",
@@ -568,8 +568,64 @@
     }
   ],
   "chargesByRace": {
+    "Black": {
+      "Theft (2nd Degree)": 11,
+      "Domestic Violence": 93,
+      "Failure to Appear": 83,
+      "Driving While License Suspended": 57,
+      "DUI": 48,
+      "Assault": 45,
+      "DOC Warrant": 26,
+      "Reckless Driving": 5,
+      "Hit and Run": 11,
+      "Residential Burglary": 4,
+      "Resisting Arrest": 16,
+      "Criminal Trespass": 26,
+      "Traffic Violation": 1,
+      "Theft (3rd Degree)": 24,
+      "Malicious Mischief": 11,
+      "Attempt to Elude": 8,
+      "Kidnapping / Unlawful Imprisonment": 2,
+      "Burglary (2nd Degree)": 10,
+      "Trafficking Stolen Property": 1,
+      "Theft (1st Degree)": 3,
+      "Possession of Stolen Property": 4,
+      "Community Custody Violation": 6,
+      "Drug Offense": 35,
+      "Ignition Interlock Violation": 8,
+      "Protection Order Violation": 38,
+      "Obstruction": 21,
+      "Making False Statements": 10,
+      "Failure to Comply (Sentence)": 13,
+      "Interference with DV Reporting": 3,
+      "Robbery": 9,
+      "Court Hold": 3,
+      "Harassment": 26,
+      "Weapons": 15,
+      "PR / Bail Revocation": 6,
+      "Burglary (1st Degree)": 6,
+      "Other": 24,
+      "Stalking": 2,
+      "Arson": 1,
+      "Local / Tribal Code": 6,
+      "Homicide": 7,
+      "Child Sex Offense": 2,
+      "Indecent Exposure": 6,
+      "Vehicle Prowling": 2,
+      "Child Exploitation / CSAM": 1,
+      "Public Order": 1,
+      "Burglary Tools": 1,
+      "Failure to Register (Sex Offender)": 3,
+      "Fugitive from Justice": 1,
+      "Traffic / Obstruction": 2,
+      "Human Trafficking": 2,
+      "Motor Vehicle Theft": 3,
+      "Witness Tampering": 1,
+      "Possession of Stolen Vehicle": 1,
+      "Sex Offense": 1
+    },
     "White": {
-      "Criminal Trespass": 188,
+      "Criminal Trespass": 189,
       "Failure to Appear": 606,
       "Other": 143,
       "Theft (1st Degree)": 23,
@@ -672,62 +728,6 @@
       "Homicide": 1,
       "Burglary (2nd Degree)": 1
     },
-    "Black": {
-      "Domestic Violence": 93,
-      "Failure to Appear": 83,
-      "Driving While License Suspended": 57,
-      "DUI": 48,
-      "Assault": 45,
-      "DOC Warrant": 26,
-      "Reckless Driving": 5,
-      "Hit and Run": 11,
-      "Residential Burglary": 4,
-      "Resisting Arrest": 16,
-      "Criminal Trespass": 26,
-      "Traffic Violation": 1,
-      "Theft (3rd Degree)": 24,
-      "Malicious Mischief": 11,
-      "Attempt to Elude": 8,
-      "Kidnapping / Unlawful Imprisonment": 2,
-      "Burglary (2nd Degree)": 10,
-      "Trafficking Stolen Property": 1,
-      "Theft (1st Degree)": 3,
-      "Possession of Stolen Property": 4,
-      "Community Custody Violation": 6,
-      "Drug Offense": 35,
-      "Ignition Interlock Violation": 8,
-      "Protection Order Violation": 38,
-      "Obstruction": 21,
-      "Making False Statements": 10,
-      "Theft (2nd Degree)": 10,
-      "Failure to Comply (Sentence)": 13,
-      "Interference with DV Reporting": 3,
-      "Robbery": 9,
-      "Court Hold": 3,
-      "Harassment": 26,
-      "Weapons": 15,
-      "PR / Bail Revocation": 6,
-      "Burglary (1st Degree)": 6,
-      "Other": 24,
-      "Stalking": 2,
-      "Arson": 1,
-      "Local / Tribal Code": 6,
-      "Homicide": 7,
-      "Child Sex Offense": 2,
-      "Indecent Exposure": 6,
-      "Vehicle Prowling": 2,
-      "Child Exploitation / CSAM": 1,
-      "Public Order": 1,
-      "Burglary Tools": 1,
-      "Failure to Register (Sex Offender)": 3,
-      "Fugitive from Justice": 1,
-      "Traffic / Obstruction": 2,
-      "Human Trafficking": 2,
-      "Motor Vehicle Theft": 3,
-      "Witness Tampering": 1,
-      "Possession of Stolen Vehicle": 1,
-      "Sex Offense": 1
-    },
     "Unknown": {
       "Domestic Violence": 100,
       "DUI": 117,
@@ -819,7 +819,8 @@
   },
   "chargesBySex": {
     "Male": {
-      "Criminal Trespass": 188,
+      "Theft (2nd Degree)": 66,
+      "Criminal Trespass": 189,
       "DUI": 485,
       "Failure to Appear": 556,
       "Other": 152,
@@ -855,7 +856,6 @@
       "Trafficking Stolen Property": 15,
       "Kidnapping / Unlawful Imprisonment": 15,
       "Court Hold": 11,
-      "Theft (2nd Degree)": 65,
       "Interference with DV Reporting": 29,
       "Motor Vehicle Theft": 22,
       "Witness Tampering": 8,
@@ -990,7 +990,7 @@
   "releaseReasons": [
     {
       "label": "FTA / Contempt Resolved",
-      "count": 1187
+      "count": 1188
     },
     {
       "label": "Released (Unknown Reason)",
@@ -1036,7 +1036,7 @@
   "recidivism": {
     "rate": 17.4,
     "repeatBookerCount": 516,
-    "totalIndividuals": 2967,
+    "totalIndividuals": 2968,
     "repeatBookers": [
       {
         "name": "BARQUIN, CASSANDRA OLIVIA",
@@ -1725,14 +1725,14 @@
     },
     {
       "month": "2026-11",
-      "count": 351
+      "count": 352
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
       "count": 1189,
-      "pct": 20.8
+      "pct": 20.7
     },
     {
       "label": "Violent",
@@ -1746,7 +1746,7 @@
     },
     {
       "label": "Property",
-      "count": 787,
+      "count": 788,
       "pct": 13.7
     },
     {
@@ -1783,7 +1783,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2745,
+      "count": 2746,
       "pct": 33.6
     },
     {
@@ -1793,7 +1793,7 @@
     },
     {
       "label": "Felony",
-      "count": 1671,
+      "count": 1672,
       "pct": 20.5
     },
     {
@@ -1902,7 +1902,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3363,
+      "count": 3364,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1929,7 +1929,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2581,
+      "count": 2582,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1950,7 +1950,7 @@
         },
         {
           "label": "Criminal Trespass",
-          "count": 174
+          "count": 175
         }
       ]
     },
@@ -2326,7 +2326,7 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3487,
+    "total": 3488,
     "withBail": 1559,
     "pct": 44.7
   },
@@ -2590,7 +2590,7 @@
         },
         {
           "label": "Property",
-          "count": 291
+          "count": 292
         },
         {
           "label": "Other",
@@ -2799,7 +2799,7 @@
         "avgWeight": 180,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 186
+        "n": 187
       },
       {
         "charge": "Protection Order Violation",
@@ -2865,15 +2865,15 @@
         "n": 68
       },
       {
-        "charge": "Malicious Mischief",
-        "avgWeight": 188,
-        "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 65
-      },
-      {
         "charge": "Theft (2nd Degree)",
         "avgWeight": 184,
+        "avgHeight": "5'10\"",
+        "topRace": "White",
+        "n": 66
+      },
+      {
+        "charge": "Malicious Mischief",
+        "avgWeight": 188,
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 65
@@ -3438,7 +3438,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3722
+      "count": 3723
     }
   ],
   "ftaOriginalCharges": {
