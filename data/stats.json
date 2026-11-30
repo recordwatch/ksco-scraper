@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T20:26:02.123Z",
+  "generatedAt": "2026-11-30T20:56:00.970Z",
   "bookingCounts": {
     "total": 3729,
-    "inCustody": 238,
-    "released": 3491
+    "inCustody": 237,
+    "released": 3492
   },
   "gender": [
     {
@@ -88,7 +88,7 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 775
+      "count": 774
     },
     {
       "label": "DUI",
@@ -140,7 +140,7 @@
     },
     {
       "label": "Theft (2nd Degree)",
-      "count": 109
+      "count": 110
     }
   ],
   "topAgencies": [
@@ -197,7 +197,7 @@
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3410,
+    "count": 3411,
     "histogram": [
       {
         "label": "< 1 day",
@@ -205,7 +205,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 785
+        "count": 786
       },
       {
         "label": "4–7 days",
@@ -369,6 +369,12 @@
       "count": 16
     },
     {
+      "category": "Theft (2nd Degree)",
+      "medianBail": 10000,
+      "meanBail": 26637.88,
+      "count": 33
+    },
+    {
       "category": "Assault",
       "medianBail": 10000,
       "meanBail": 64510,
@@ -391,12 +397,6 @@
       "medianBail": 10000,
       "meanBail": 25638.16,
       "count": 76
-    },
-    {
-      "category": "Theft (2nd Degree)",
-      "medianBail": 10000,
-      "meanBail": 25907.81,
-      "count": 32
     },
     {
       "category": "Trafficking Stolen Property",
@@ -519,16 +519,16 @@
       "count": 255
     },
     {
-      "category": "Failure to Appear",
-      "medianBail": 2500,
-      "meanBail": 8684.02,
-      "count": 418
-    },
-    {
       "category": "Theft (3rd Degree)",
       "medianBail": 2500,
       "meanBail": 4107.08,
       "count": 120
+    },
+    {
+      "category": "Failure to Appear",
+      "medianBail": 2500,
+      "meanBail": 8584.94,
+      "count": 417
     },
     {
       "category": "Making False Statements",
@@ -576,13 +576,13 @@
       "Driving While License Suspended": 334,
       "DUI": 525,
       "Community Custody Violation": 26,
-      "Failure to Appear": 608,
+      "Failure to Appear": 607,
       "Other": 143,
-      "Theft (1st Degree)": 23,
+      "Theft (1st Degree)": 24,
       "Domestic Violence": 561,
       "Robbery": 18,
       "Burglary Tools": 9,
-      "Trafficking Stolen Property": 16,
+      "Theft (2nd Degree)": 86,
       "Resisting Arrest": 69,
       "DOC Warrant": 165,
       "Burglary (2nd Degree)": 59,
@@ -603,9 +603,9 @@
       "Reckless Driving": 31,
       "Failure to Comply (Sentence)": 49,
       "Possession of Stolen Property": 21,
+      "Trafficking Stolen Property": 15,
       "Kidnapping / Unlawful Imprisonment": 10,
       "Court Hold": 9,
-      "Theft (2nd Degree)": 85,
       "Local / Tribal Code": 21,
       "Interference with DV Reporting": 30,
       "Witness Tampering": 7,
@@ -825,10 +825,10 @@
       "Ignition Interlock Violation": 18,
       "Driving While License Suspended": 95,
       "DUI": 162,
-      "Theft (1st Degree)": 5,
-      "Failure to Appear": 198,
+      "Theft (1st Degree)": 6,
+      "Failure to Appear": 197,
       "Domestic Violence": 208,
-      "Trafficking Stolen Property": 3,
+      "Theft (2nd Degree)": 35,
       "Resisting Arrest": 24,
       "Robbery": 4,
       "DOC Warrant": 30,
@@ -846,7 +846,6 @@
       "Hit and Run": 17,
       "Possession of Stolen Vehicle": 5,
       "Attempt to Elude": 7,
-      "Theft (2nd Degree)": 34,
       "Community Custody Violation": 8,
       "Tampering with Evidence": 1,
       "Local / Tribal Code": 6,
@@ -866,6 +865,7 @@
       "Reckless Driving": 8,
       "Burglary (1st Degree)": 1,
       "Kidnapping / Unlawful Imprisonment": 1,
+      "Trafficking Stolen Property": 2,
       "Homicide": 4,
       "Court Hold": 1,
       "Human Trafficking": 2,
@@ -998,7 +998,7 @@
     },
     {
       "label": "Released",
-      "count": 855
+      "count": 856
     },
     {
       "label": "Scheduled Release / Time Served",
@@ -1741,7 +1741,7 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1080,
+      "count": 1079,
       "pct": 18.8
     },
     {
@@ -1788,8 +1788,8 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2467,
-      "pct": 30.2
+      "count": 2465,
+      "pct": 30.1
     },
     {
       "label": "Felony",
@@ -1798,7 +1798,7 @@
     },
     {
       "label": "Unknown",
-      "count": 1284,
+      "count": 1286,
       "pct": 15.7
     }
   ],
@@ -1934,7 +1934,7 @@
       "chargeBreakdown": [
         {
           "label": "Failure to Appear",
-          "count": 371
+          "count": 370
         },
         {
           "label": "Domestic Violence",
@@ -2326,9 +2326,9 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3491,
+    "total": 3492,
     "withBail": 1559,
-    "pct": 44.7
+    "pct": 44.6
   },
   "chargesByAgeGroup": [
     {
@@ -2386,7 +2386,7 @@
       "topCharges": [
         {
           "label": "Failure to Appear",
-          "count": 302
+          "count": 301
         },
         {
           "label": "Domestic Violence",
@@ -2578,7 +2578,7 @@
       "crimeTypes": [
         {
           "label": "Court / Supervision",
-          "count": 406
+          "count": 405
         },
         {
           "label": "Traffic / DUI",
@@ -2757,7 +2757,7 @@
         "avgWeight": 158,
         "avgHeight": "5'4\"",
         "topRace": "White",
-        "n": 198
+        "n": 197
       },
       {
         "charge": "Domestic Violence",
@@ -2824,10 +2824,10 @@
       },
       {
         "charge": "Theft (2nd Degree)",
-        "avgWeight": 168,
+        "avgWeight": 167,
         "avgHeight": "5'4\"",
         "topRace": "White",
-        "n": 34
+        "n": 35
       },
       {
         "charge": "DOC Warrant",
@@ -2935,6 +2935,13 @@
         "n": 7
       },
       {
+        "charge": "Theft (1st Degree)",
+        "avgWeight": 185,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 6
+      },
+      {
         "charge": "Local / Tribal Code",
         "avgWeight": 166,
         "avgHeight": "5'5\"",
@@ -2947,13 +2954,6 @@
         "avgHeight": "5'7\"",
         "topRace": "White",
         "n": 6
-      },
-      {
-        "charge": "Theft (1st Degree)",
-        "avgWeight": 191,
-        "avgHeight": "5'6\"",
-        "topRace": "White",
-        "n": 5
       },
       {
         "charge": "Residential Burglary",
@@ -3003,13 +3003,6 @@
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 4
-      },
-      {
-        "charge": "Trafficking Stolen Property",
-        "avgWeight": 137,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 3
       },
       {
         "charge": "Traffic / Obstruction",
@@ -3443,9 +3436,9 @@
   ],
   "ftaOriginalCharges": {
     "ftaTotal": 1376,
-    "resolved": 760,
-    "unresolved": 616,
-    "pctResolved": 55.2,
+    "resolved": 761,
+    "unresolved": 615,
+    "pctResolved": 55.3,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
@@ -3469,7 +3462,7 @@
       },
       {
         "label": "Theft (2nd Degree)",
-        "count": 25
+        "count": 26
       },
       {
         "label": "Assault",
