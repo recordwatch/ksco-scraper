@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:25:54.106Z",
+  "generatedAt": "2026-12-02T11:55:54.226Z",
   "bookingCounts": {
     "total": 3749,
     "inCustody": 226,
@@ -96,7 +96,7 @@
     },
     {
       "label": "Driving While License Suspended",
-      "count": 471
+      "count": 472
     },
     {
       "label": "Drug Offense",
@@ -158,7 +158,7 @@
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
-      "count": 313
+      "count": 315
     },
     {
       "label": "WASHINGTON STATE PATROL",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 27293.25,
+    "mean": 27272.94,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2464
+    "count": 2466
   },
   "stay": {
     "mean": 21.8,
@@ -513,6 +513,12 @@
       "count": 2
     },
     {
+      "category": "Driving While License Suspended",
+      "medianBail": 2500,
+      "meanBail": 3637.26,
+      "count": 259
+    },
+    {
       "category": "Failure to Appear",
       "medianBail": 2500,
       "meanBail": 8563.36,
@@ -523,12 +529,6 @@
       "medianBail": 2500,
       "meanBail": 4101.23,
       "count": 122
-    },
-    {
-      "category": "Driving While License Suspended",
-      "medianBail": 2500,
-      "meanBail": 3648.05,
-      "count": 257
     },
     {
       "category": "Making False Statements",
@@ -569,6 +569,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "Driving While License Suspended": 337,
       "Domestic Violence": 567,
       "Resisting Arrest": 70,
       "Assault": 178,
@@ -579,7 +580,6 @@
       "Theft (3rd Degree)": 213,
       "Hit and Run": 71,
       "DUI": 528,
-      "Driving While License Suspended": 336,
       "Ignition Interlock Violation": 88,
       "Failure to Appear": 609,
       "Criminal Trespass": 191,
@@ -819,6 +819,7 @@
   },
   "chargesBySex": {
     "Male": {
+      "Driving While License Suspended": 345,
       "Domestic Violence": 519,
       "Resisting Arrest": 71,
       "Assault": 200,
@@ -832,7 +833,6 @@
       "Community Custody Violation": 28,
       "Criminal Trespass": 190,
       "Theft (2nd Degree)": 67,
-      "Driving While License Suspended": 344,
       "DOC Warrant": 174,
       "Robbery": 23,
       "Burglary Tools": 10,
@@ -1740,7 +1740,7 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1198,
+      "count": 1199,
       "pct": 20.8
     },
     {
@@ -1792,8 +1792,8 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2765,
-      "pct": 33.6
+      "count": 2767,
+      "pct": 33.7
     },
     {
       "label": "Gross Misdemeanor",
@@ -1992,7 +1992,7 @@
     },
     {
       "name": "Poulsbo PD",
-      "count": 318,
+      "count": 320,
       "topCharge": "DUI",
       "chargeBreakdown": [
         {
@@ -2001,7 +2001,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 40
+          "count": 42
         },
         {
           "label": "Failure to Appear",
@@ -2407,7 +2407,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 155
+          "count": 156
         },
         {
           "label": "Drug Offense",
@@ -2591,7 +2591,7 @@
         },
         {
           "label": "Traffic / DUI",
-          "count": 320
+          "count": 321
         },
         {
           "label": "Violent",
@@ -3444,8 +3444,8 @@
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1383,
-    "resolved": 767,
+    "ftaTotal": 1384,
+    "resolved": 768,
     "unresolved": 616,
     "pctResolved": 55.5,
     "topOriginalCharges": [
@@ -3459,7 +3459,7 @@
       },
       {
         "label": "Driving While License Suspended",
-        "count": 124
+        "count": 125
       },
       {
         "label": "Theft (3rd Degree)",
