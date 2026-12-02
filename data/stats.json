@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T01:25:55.516Z",
+  "generatedAt": "2026-12-02T01:55:49.775Z",
   "bookingCounts": {
     "total": 3745,
-    "inCustody": 224,
-    "released": 3521
+    "inCustody": 223,
+    "released": 3522
   },
   "gender": [
     {
@@ -104,7 +104,7 @@
     },
     {
       "label": "Assault",
-      "count": 284
+      "count": 285
     },
     {
       "label": "Theft (3rd Degree)",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2593
+      "count": 2596
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,18 +186,18 @@
     }
   ],
   "bail": {
-    "mean": 26431.15,
+    "mean": 27232.77,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2461
+    "count": 2462
   },
   "stay": {
     "mean": 21.8,
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3440,
+    "count": 3441,
     "histogram": [
       {
         "label": "< 1 day",
@@ -209,7 +209,7 @@
       },
       {
         "label": "4–7 days",
-        "count": 294
+        "count": 295
       },
       {
         "label": "1–2 weeks",
@@ -369,16 +369,16 @@
       "count": 16
     },
     {
+      "category": "Assault",
+      "medianBail": 10000,
+      "meanBail": 83550,
+      "count": 100
+    },
+    {
       "category": "Theft (2nd Degree)",
       "medianBail": 10000,
       "meanBail": 26001.47,
       "count": 34
-    },
-    {
-      "category": "Assault",
-      "medianBail": 10000,
-      "meanBail": 64191.92,
-      "count": 99
     },
     {
       "category": "Harassment",
@@ -569,6 +569,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "Assault": 178,
       "Drug Offense": 287,
       "Domestic Violence": 565,
       "Other": 145,
@@ -588,7 +589,6 @@
       "Resisting Arrest": 69,
       "DOC Warrant": 165,
       "Burglary (2nd Degree)": 59,
-      "Assault": 177,
       "Protection Order Violation": 184,
       "Harassment": 108,
       "Public Order": 11,
@@ -819,6 +819,7 @@
   },
   "chargesBySex": {
     "Male": {
+      "Assault": 200,
       "Drug Offense": 268,
       "Domestic Violence": 517,
       "Failure to Appear": 560,
@@ -837,7 +838,6 @@
       "Obstruction": 129,
       "Weapons": 63,
       "Burglary (2nd Degree)": 54,
-      "Assault": 199,
       "Harassment": 122,
       "Ignition Interlock Violation": 90,
       "Public Order": 8,
@@ -998,7 +998,7 @@
     },
     {
       "label": "Released",
-      "count": 867
+      "count": 868
     },
     {
       "label": "Scheduled Release / Time Served",
@@ -1745,7 +1745,7 @@
     },
     {
       "label": "Violent",
-      "count": 1087,
+      "count": 1088,
       "pct": 18.9
     },
     {
@@ -1802,7 +1802,7 @@
     },
     {
       "label": "Felony",
-      "count": 1675,
+      "count": 1678,
       "pct": 20.4
     },
     {
@@ -1938,7 +1938,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2593,
+      "count": 2596,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -2335,8 +2335,8 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3521,
-    "withBail": 1570,
+    "total": 3522,
+    "withBail": 1571,
     "pct": 44.6
   },
   "chargesByAgeGroup": [
@@ -2361,7 +2361,7 @@
         },
         {
           "label": "Assault",
-          "count": 51
+          "count": 52
         }
       ]
     },
@@ -2501,7 +2501,7 @@
         },
         {
           "label": "Violent",
-          "count": 178
+          "count": 179
         },
         {
           "label": "Court / Supervision",
@@ -2801,7 +2801,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 194
+        "n": 195
       },
       {
         "charge": "Criminal Trespass",
