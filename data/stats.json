@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T04:55:58.715Z",
+  "generatedAt": "2026-12-02T05:26:00.210Z",
   "bookingCounts": {
     "total": 3746,
     "inCustody": 223,
@@ -84,7 +84,7 @@
   "topCharges": [
     {
       "label": "Domestic Violence",
-      "count": 803
+      "count": 804
     },
     {
       "label": "Failure to Appear",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3369
+      "count": 3371
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 27303.93,
+    "mean": 27293.25,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2463
+    "count": 2464
   },
   "stay": {
     "mean": 21.8,
@@ -545,8 +545,8 @@
     {
       "category": "Resisting Arrest",
       "medianBail": 1000,
-      "meanBail": 2500,
-      "count": 18
+      "meanBail": 2421.05,
+      "count": 19
     },
     {
       "category": "Criminal Trespass",
@@ -569,12 +569,13 @@
   ],
   "chargesByRace": {
     "White": {
+      "Domestic Violence": 566,
+      "Resisting Arrest": 70,
       "Assault": 178,
       "Weapons": 50,
       "Other": 146,
       "Malicious Mischief": 58,
       "Drug Offense": 287,
-      "Domestic Violence": 565,
       "Theft (3rd Degree)": 213,
       "Hit and Run": 71,
       "DUI": 528,
@@ -587,7 +588,6 @@
       "Robbery": 18,
       "Burglary Tools": 9,
       "Theft (2nd Degree)": 86,
-      "Resisting Arrest": 69,
       "DOC Warrant": 165,
       "Burglary (2nd Degree)": 59,
       "Protection Order Violation": 184,
@@ -819,14 +819,14 @@
   },
   "chargesBySex": {
     "Male": {
+      "Domestic Violence": 518,
+      "Resisting Arrest": 71,
       "Assault": 200,
       "Weapons": 64,
       "Other": 154,
       "Malicious Mischief": 69,
       "Drug Offense": 268,
-      "Domestic Violence": 517,
       "Failure to Appear": 560,
-      "Resisting Arrest": 70,
       "Theft (3rd Degree)": 168,
       "DUI": 489,
       "Community Custody Violation": 28,
@@ -1745,7 +1745,7 @@
     },
     {
       "label": "Violent",
-      "count": 1088,
+      "count": 1089,
       "pct": 18.9
     },
     {
@@ -1756,11 +1756,11 @@
     {
       "label": "Property",
       "count": 793,
-      "pct": 13.8
+      "pct": 13.7
     },
     {
       "label": "Other",
-      "count": 519,
+      "count": 520,
       "pct": 9
     },
     {
@@ -1793,11 +1793,11 @@
     {
       "label": "Misdemeanor",
       "count": 2765,
-      "pct": 33.7
+      "pct": 33.6
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2479,
+      "count": 2481,
       "pct": 30.2
     },
     {
@@ -1911,12 +1911,12 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3385,
+      "count": 3387,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
           "label": "Domestic Violence",
-          "count": 594
+          "count": 595
         },
         {
           "label": "Failure to Appear",
@@ -2399,7 +2399,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 250
+          "count": 251
         },
         {
           "label": "DUI",
@@ -2595,7 +2595,7 @@
         },
         {
           "label": "Violent",
-          "count": 318
+          "count": 319
         },
         {
           "label": "Property",
@@ -2603,7 +2603,7 @@
         },
         {
           "label": "Other",
-          "count": 163
+          "count": 164
         },
         {
           "label": "Order Violations",
@@ -2773,7 +2773,7 @@
         "avgWeight": 189,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 505
+        "n": 506
       },
       {
         "charge": "DUI",
@@ -2871,7 +2871,7 @@
         "avgWeight": 193,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 69
+        "n": 70
       },
       {
         "charge": "Malicious Mischief",
