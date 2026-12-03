@@ -17,9 +17,11 @@ const ALLOW_FRESH_START = process.env.ALLOW_FRESH_START === '1';
 // Opt-in escape hatch for a real mass release that trips the drop guard below.
 const ALLOW_LARGE_DROP = process.env.ALLOW_LARGE_DROP === '1';
 
-// The county's "Total Candidates" can move by a row or two while the ~19 pages
-// load (a booking or release shifts rows between pages), so allow a little slack.
-const TOTAL_TOLERANCE = 3;
+// A booking or release while the ~19 pages load shifts rows between pages, so a
+// load can skip someone (who then looks released) or count someone twice. That
+// happened in 2 of 198 runs (11/28–12/03/2026). Reload until the parsed count
+// matches the county's "Total Candidates" exactly.
+const ROSTER_LOAD_ATTEMPTS = 3;
 // A drop must exceed both to count as suspicious. Backtested on status.json
 // 04/28–11/12/2026 (1,936 runs): the largest real drop was 11 people (4.1%).
 const MAX_DROP_PEOPLE = 5;
@@ -112,8 +114,8 @@ function checkRosterLoad(uniqueCount, total, prevInCustody) {
   }
   if (total === null) {
     problems.push('No "Total Candidates" line on the roster page; the page layout may have changed.');
-  } else if (Math.abs(uniqueCount - total) > TOTAL_TOLERANCE) {
-    problems.push(`Parsed ${uniqueCount} people but the county reports ${total} (tolerance ${TOTAL_TOLERANCE}).`);
+  } else if (uniqueCount !== total) {
+    problems.push(`Parsed ${uniqueCount} people but the county reports ${total}, after ${ROSTER_LOAD_ATTEMPTS} loads.`);
   }
 
   const drop = prevInCustody - uniqueCount;
@@ -138,6 +140,22 @@ function writeJSON(file, data) {
   fs.renameSync(tmp, file);
 }
 
+// Load the roster, reloading while the parsed count disagrees with the county
+// total. Returns the last load either way; checkRosterLoad decides what to do.
+async function loadRoster() {
+  let inmates, total, uniqueInmates;
+  for (let attempt = 1; attempt <= ROSTER_LOAD_ATTEMPTS; attempt++) {
+    ({ inmates, total } = await fetchRosterWithTotal());
+    const seenBns = new Set();
+    uniqueInmates = inmates.filter(i =>
+      i.bookingNumber && !seenBns.has(i.bookingNumber) && seenBns.add(i.bookingNumber)
+    );
+    if (total === null || uniqueInmates.length === total) break;
+    console.warn(`  Load ${attempt}/${ROSTER_LOAD_ATTEMPTS}: parsed ${uniqueInmates.length}, county total ${total}${attempt < ROSTER_LOAD_ATTEMPTS ? ' — reloading.' : '.'}`);
+  }
+  return { uniqueInmates, total };
+}
+
 async function run() {
   console.log(`[${nowPST()}] Running scrape...`);
 
@@ -151,20 +169,15 @@ async function run() {
     for (const m of fixes.mismatched) console.warn(`  Release correction skipped for ${m.bookingNumber}: ${m.reason}`);
   }
 
-  let inmates, total;
+  let uniqueInmates, total;
   try {
-    ({ inmates, total } = await fetchRosterWithTotal());
+    ({ uniqueInmates, total } = await loadRoster());
   } catch (err) {
     console.error('Roster fetch failed:', err.message);
     process.exit(1);
   }
 
   {
-    const seenBns = new Set();
-    const uniqueInmates = inmates.filter(i =>
-      i.bookingNumber && !seenBns.has(i.bookingNumber) && seenBns.add(i.bookingNumber)
-    );
-
     const prevInCustody = Object.values(roster).filter(r => r.status === 'in_custody').length;
     checkRosterLoad(uniqueInmates.length, total, prevInCustody);
     console.log(`[${nowPST()}] Roster: ${uniqueInmates.length} people (county total ${total}, previously ${prevInCustody} in custody).`);
@@ -207,6 +220,23 @@ async function run() {
         releasedAt: null,
         status: 'in_custody'
       });
+    }
+
+    // Someone marked released who is on the county's list again: either a load
+    // skipped them (see ROSTER_LOAD_ATTEMPTS) or they were briefly off the list.
+    // The county says they're in custody, so undo the release, keeping the old
+    // time in releaseReversals rather than discarding it.
+    const reappeared = uniqueInmates.filter(i => roster[i.bookingNumber]?.status === 'released');
+    for (const inmate of reappeared) {
+      const id = inmate.bookingNumber;
+      const reversal = { releasedAt: roster[id].releasedAt, reversedAt: nowPST() };
+      console.log(`  BACK IN CUSTODY: ${roster[id].lastName}, ${roster[id].firstName} (was released ${reversal.releasedAt})`);
+      for (const entry of [roster[id], log.find(e => e.bookingNumber === id)]) {
+        if (!entry) continue;
+        entry.releaseReversals = [...(entry.releaseReversals || []), reversal];
+        entry.status = 'in_custody';
+        entry.releasedAt = null;
+      }
     }
 
     const released = [...previousIds].filter(id => !currentIds.has(id) && roster[id]?.status === 'in_custody');
@@ -288,7 +318,7 @@ async function run() {
 
     writeJSON(ROSTER_FILE, roster);
     writeJSON(LOG_FILE, log);
-    console.log(`[${nowPST()}] Done. ${newBookings.length} new, ${released.length} released.`);
+    console.log(`[${nowPST()}] Done. ${newBookings.length} new, ${released.length} released, ${reappeared.length} back in custody.`);
   }
 
   // Write precomputed stats and status for static frontend
