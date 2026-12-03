@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T00:26:40.674Z",
+  "generatedAt": "2026-12-03T00:55:44.658Z",
   "bookingCounts": {
     "total": 3752,
-    "inCustody": 218,
-    "released": 3534
+    "inCustody": 217,
+    "released": 3535
   },
   "gender": [
     {
@@ -88,7 +88,7 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 777
+      "count": 776
     },
     {
       "label": "DUI",
@@ -96,7 +96,7 @@
     },
     {
       "label": "Driving While License Suspended",
-      "count": 472
+      "count": 473
     },
     {
       "label": "Drug Offense",
@@ -166,7 +166,7 @@
     },
     {
       "label": "GIG HARBOR POLICE DEPARTMENT",
-      "count": 153
+      "count": 155
     },
     {
       "label": "SUQUAMISH TRIBAL POLICE DEPARTMENT",
@@ -186,18 +186,18 @@
     }
   ],
   "bail": {
-    "mean": 26799.11,
+    "mean": 26778.6,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2454
+    "count": 2457
   },
   "stay": {
     "mean": 21.8,
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3453,
+    "count": 3454,
     "histogram": [
       {
         "label": "< 1 day",
@@ -205,7 +205,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 793
+        "count": 794
       },
       {
         "label": "4–7 days",
@@ -515,8 +515,8 @@
     {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
-      "meanBail": 3457.56,
-      "count": 258
+      "meanBail": 3532.76,
+      "count": 261
     },
     {
       "category": "Failure to Appear",
@@ -569,13 +569,12 @@
   ],
   "chargesByRace": {
     "Unknown": {
-      "Failure to Appear": 27,
+      "Driving While License Suspended": 49,
       "Robbery": 2,
       "Domestic Violence": 100,
       "DUI": 117,
       "DOC Warrant": 10,
       "Assault": 38,
-      "Driving While License Suspended": 48,
       "Traffic Violation": 2,
       "Hit and Run": 14,
       "Protection Order Violation": 13,
@@ -589,6 +588,7 @@
       "Obstruction": 19,
       "Theft (3rd Degree)": 15,
       "Trafficking Stolen Property": 1,
+      "Failure to Appear": 26,
       "Drug Offense": 23,
       "Stalking": 2,
       "Vehicle Prowling": 2,
@@ -819,10 +819,9 @@
   },
   "chargesBySex": {
     "Male": {
-      "Failure to Appear": 561,
+      "Driving While License Suspended": 346,
       "DUI": 490,
       "Local / Tribal Code": 48,
-      "Driving While License Suspended": 345,
       "Domestic Violence": 520,
       "Interference with DV Reporting": 30,
       "Resisting Arrest": 71,
@@ -831,6 +830,7 @@
       "Weapons": 64,
       "Other": 155,
       "Drug Offense": 268,
+      "Failure to Appear": 560,
       "Theft (3rd Degree)": 168,
       "Criminal Trespass": 191,
       "Community Custody Violation": 28,
@@ -993,11 +993,11 @@
       "count": 1197
     },
     {
-      "label": "Released",
-      "count": 870
+      "label": "Released (Unknown Reason)",
+      "count": 871
     },
     {
-      "label": "Released (Unknown Reason)",
+      "label": "Released",
       "count": 870
     },
     {
@@ -1740,7 +1740,7 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1201,
+      "count": 1202,
       "pct": 20.8
     },
     {
@@ -1750,7 +1750,7 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1082,
+      "count": 1081,
       "pct": 18.7
     },
     {
@@ -1792,7 +1792,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2774,
+      "count": 2776,
       "pct": 33.7
     },
     {
@@ -2046,16 +2046,16 @@
     },
     {
       "name": "Gig Harbor PD",
-      "count": 153,
-      "topCharge": "Failure to Appear",
+      "count": 155,
+      "topCharge": "Theft (3rd Degree)",
       "chargeBreakdown": [
-        {
-          "label": "Failure to Appear",
-          "count": 26
-        },
         {
           "label": "Theft (3rd Degree)",
           "count": 26
+        },
+        {
+          "label": "Failure to Appear",
+          "count": 25
         },
         {
           "label": "Domestic Violence",
@@ -2063,7 +2063,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 16
+          "count": 19
         },
         {
           "label": "DUI",
@@ -2335,7 +2335,7 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3534,
+    "total": 3535,
     "withBail": 1575,
     "pct": 44.6
   },
@@ -2453,11 +2453,11 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 35
+          "count": 34
         },
         {
           "label": "Driving While License Suspended",
-          "count": 27
+          "count": 28
         },
         {
           "label": "Assault",
@@ -2677,7 +2677,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 84
+          "count": 85
         },
         {
           "label": "Violent",
@@ -2685,7 +2685,7 @@
         },
         {
           "label": "Court / Supervision",
-          "count": 57
+          "count": 56
         },
         {
           "label": "Property",
@@ -2766,7 +2766,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 558
+        "n": 557
       },
       {
         "charge": "Domestic Violence",
@@ -2787,7 +2787,7 @@
         "avgWeight": 184,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 337
+        "n": 338
       },
       {
         "charge": "Drug Offense",
@@ -3445,9 +3445,9 @@
   ],
   "ftaOriginalCharges": {
     "ftaTotal": 1386,
-    "resolved": 769,
-    "unresolved": 617,
-    "pctResolved": 55.5,
+    "resolved": 770,
+    "unresolved": 616,
+    "pctResolved": 55.6,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
@@ -3459,7 +3459,7 @@
       },
       {
         "label": "Driving While License Suspended",
-        "count": 125
+        "count": 126
       },
       {
         "label": "Theft (3rd Degree)",
