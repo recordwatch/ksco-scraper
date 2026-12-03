@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:55:48.618Z",
+  "generatedAt": "2026-12-03T21:25:51.386Z",
   "bookingCounts": {
     "total": 3764,
     "inCustody": 226,
@@ -84,11 +84,11 @@
   "topCharges": [
     {
       "label": "Domestic Violence",
-      "count": 809
+      "count": 810
     },
     {
       "label": "Failure to Appear",
-      "count": 780
+      "count": 779
     },
     {
       "label": "DUI",
@@ -108,7 +108,7 @@
     },
     {
       "label": "Theft (3rd Degree)",
-      "count": 273
+      "count": 274
     },
     {
       "label": "Criminal Trespass",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3399
+      "count": 3400
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26743.92,
+    "mean": 26733.48,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2464
+    "count": 2465
   },
   "stay": {
     "mean": 21.6,
@@ -424,9 +424,9 @@
     },
     {
       "category": "Domestic Violence",
-      "medianBail": 5050,
-      "meanBail": 42258.11,
-      "count": 222
+      "medianBail": 5000,
+      "meanBail": 42091.03,
+      "count": 223
     },
     {
       "category": "DUI",
@@ -509,8 +509,14 @@
     {
       "category": "Failure to Appear",
       "medianBail": 2500,
-      "meanBail": 8318.21,
-      "count": 413
+      "meanBail": 8326.26,
+      "count": 412
+    },
+    {
+      "category": "Theft (3rd Degree)",
+      "medianBail": 2500,
+      "meanBail": 4048.35,
+      "count": 121
     },
     {
       "category": "Driving While License Suspended",
@@ -523,12 +529,6 @@
       "medianBail": 2500,
       "meanBail": 4282.61,
       "count": 23
-    },
-    {
-      "category": "Theft (3rd Degree)",
-      "medianBail": 2500,
-      "meanBail": 4073.75,
-      "count": 120
     },
     {
       "category": "Drug Offense",
@@ -569,10 +569,11 @@
   ],
   "chargesByRace": {
     "White": {
-      "Domestic Violence": 570,
+      "Domestic Violence": 571,
       "Community Custody Violation": 28,
-      "Failure to Appear": 613,
+      "Failure to Appear": 612,
       "Burglary (2nd Degree)": 61,
+      "Theft (3rd Degree)": 214,
       "DUI": 530,
       "Other": 148,
       "DOC Warrant": 168,
@@ -586,7 +587,6 @@
       "Assault": 179,
       "Malicious Mischief": 59,
       "Weapons": 50,
-      "Theft (3rd Degree)": 213,
       "Hit and Run": 71,
       "Ignition Interlock Violation": 88,
       "Theft (1st Degree)": 24,
@@ -877,22 +877,22 @@
     },
     "Male": {
       "Community Custody Violation": 30,
-      "Failure to Appear": 563,
+      "Failure to Appear": 562,
       "Burglary (2nd Degree)": 56,
+      "Domestic Violence": 521,
+      "Theft (3rd Degree)": 169,
       "DUI": 492,
       "Other": 156,
       "DOC Warrant": 177,
       "Possession of Stolen Property": 23,
       "Driving While License Suspended": 346,
       "Local / Tribal Code": 48,
-      "Domestic Violence": 520,
       "Interference with DV Reporting": 30,
       "Resisting Arrest": 71,
       "Assault": 201,
       "Malicious Mischief": 70,
       "Weapons": 64,
       "Drug Offense": 268,
-      "Theft (3rd Degree)": 168,
       "Criminal Trespass": 191,
       "Theft (2nd Degree)": 67,
       "Robbery": 23,
@@ -1745,12 +1745,12 @@
     },
     {
       "label": "Violent",
-      "count": 1094,
+      "count": 1095,
       "pct": 18.9
     },
     {
       "label": "Court / Supervision",
-      "count": 1089,
+      "count": 1088,
       "pct": 18.8
     },
     {
@@ -1792,7 +1792,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2783,
+      "count": 2784,
       "pct": 33.7
     },
     {
@@ -1911,16 +1911,16 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3415,
+      "count": 3416,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
           "label": "Domestic Violence",
-          "count": 599
+          "count": 600
         },
         {
           "label": "Failure to Appear",
-          "count": 510
+          "count": 509
         },
         {
           "label": "DUI",
@@ -2349,11 +2349,11 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 124
+          "count": 125
         },
         {
           "label": "Failure to Appear",
-          "count": 72
+          "count": 71
         },
         {
           "label": "Driving While License Suspended",
@@ -2501,11 +2501,11 @@
         },
         {
           "label": "Violent",
-          "count": 180
+          "count": 181
         },
         {
           "label": "Court / Supervision",
-          "count": 95
+          "count": 94
         },
         {
           "label": "Other",
@@ -3034,14 +3034,14 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 560
+        "n": 559
       },
       {
         "charge": "Domestic Violence",
         "avgWeight": 189,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 508
+        "n": 509
       },
       {
         "charge": "DUI",
@@ -3097,7 +3097,7 @@
         "avgWeight": 182,
         "avgHeight": "5'11\"",
         "topRace": "White",
-        "n": 168
+        "n": 169
       },
       {
         "charge": "Other",
@@ -3445,13 +3445,13 @@
   ],
   "ftaOriginalCharges": {
     "ftaTotal": 1392,
-    "resolved": 773,
-    "unresolved": 619,
-    "pctResolved": 55.5,
+    "resolved": 774,
+    "unresolved": 618,
+    "pctResolved": 55.6,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
-        "count": 221
+        "count": 222
       },
       {
         "label": "DUI",
