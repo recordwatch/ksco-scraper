@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-03T23:25:53.197Z",
+  "generatedAt": "2026-12-03T23:55:35.397Z",
   "bookingCounts": {
-    "total": 3767,
-    "inCustody": 227,
+    "total": 3768,
+    "inCustody": 228,
     "released": 3540
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2572,
+      "count": 2573,
       "pct": 68.3
     },
     {
@@ -19,13 +19,13 @@
     {
       "label": "Unknown",
       "count": 341,
-      "pct": 9.1
+      "pct": 9
     }
   ],
   "race": [
     {
       "label": "White",
-      "count": 2677,
+      "count": 2678,
       "pct": 71.1
     },
     {
@@ -61,15 +61,15 @@
       },
       {
         "label": "26–35",
-        "count": 1052
+        "count": 1053
       },
       {
         "label": "36–45",
-        "count": 1126
+        "count": 1125
       },
       {
         "label": "46–55",
-        "count": 564
+        "count": 565
       },
       {
         "label": "56–65",
@@ -108,7 +108,7 @@
     },
     {
       "label": "Theft (3rd Degree)",
-      "count": 274
+      "count": 275
     },
     {
       "label": "Criminal Trespass",
@@ -140,13 +140,13 @@
     },
     {
       "label": "Theft (2nd Degree)",
-      "count": 111
+      "count": 112
     }
   ],
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3404
+      "count": 3408
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,7 +186,7 @@
     }
   ],
   "bail": {
-    "mean": 26718.58,
+    "mean": 26709.25,
     "median": 5000,
     "min": 50,
     "max": 4000000,
@@ -321,12 +321,6 @@
       "count": 1
     },
     {
-      "category": "Burglary (2nd Degree)",
-      "medianBail": 30000,
-      "meanBail": 36596.77,
-      "count": 31
-    },
-    {
       "category": "Sex Offense",
       "medianBail": 30000,
       "meanBail": 90555.56,
@@ -351,6 +345,12 @@
       "count": 9
     },
     {
+      "category": "Burglary (2nd Degree)",
+      "medianBail": 20000,
+      "meanBail": 34822.58,
+      "count": 31
+    },
+    {
       "category": "Fugitive from Justice",
       "medianBail": 20000,
       "meanBail": 17500,
@@ -363,16 +363,16 @@
       "count": 6
     },
     {
+      "category": "Theft (2nd Degree)",
+      "medianBail": 10000,
+      "meanBail": 26315.71,
+      "count": 35
+    },
+    {
       "category": "Assault",
       "medianBail": 10000,
       "meanBail": 74415,
       "count": 100
-    },
-    {
-      "category": "Theft (2nd Degree)",
-      "medianBail": 10000,
-      "meanBail": 26001.47,
-      "count": 34
     },
     {
       "category": "Harassment",
@@ -509,8 +509,8 @@
     {
       "category": "Failure to Appear",
       "medianBail": 2500,
-      "meanBail": 8292.08,
-      "count": 414
+      "meanBail": 8300.05,
+      "count": 413
     },
     {
       "category": "Theft (3rd Degree)",
@@ -569,13 +569,16 @@
   ],
   "chargesByRace": {
     "White": {
+      "Theft (2nd Degree)": 87,
+      "Vehicle Prowling": 17,
+      "Theft (3rd Degree)": 215,
+      "Malicious Mischief": 60,
       "Other": 150,
       "Assault (Child)": 8,
       "Failure to Appear": 614,
       "Domestic Violence": 571,
       "Community Custody Violation": 28,
       "Burglary (2nd Degree)": 61,
-      "Theft (3rd Degree)": 214,
       "DUI": 530,
       "DOC Warrant": 168,
       "Resisting Arrest": 71,
@@ -586,14 +589,12 @@
       "Driving While License Suspended": 337,
       "Interference with DV Reporting": 31,
       "Assault": 179,
-      "Malicious Mischief": 59,
       "Weapons": 50,
       "Hit and Run": 71,
       "Ignition Interlock Violation": 88,
       "Theft (1st Degree)": 24,
       "Robbery": 18,
       "Burglary Tools": 9,
-      "Theft (2nd Degree)": 86,
       "Protection Order Violation": 184,
       "Harassment": 108,
       "Public Order": 11,
@@ -620,7 +621,6 @@
       "PR / Bail Revocation": 20,
       "Stalking": 14,
       "Homicide": 20,
-      "Vehicle Prowling": 16,
       "Fugitive from Justice": 17,
       "Child Exploitation / CSAM": 19,
       "Probation Violation": 2,
@@ -819,13 +819,16 @@
   },
   "chargesBySex": {
     "Male": {
+      "Theft (2nd Degree)": 68,
+      "Vehicle Prowling": 20,
+      "Theft (3rd Degree)": 170,
+      "Malicious Mischief": 71,
       "Other": 158,
       "Assault (Child)": 7,
       "Failure to Appear": 563,
       "Community Custody Violation": 30,
       "Burglary (2nd Degree)": 56,
       "Domestic Violence": 521,
-      "Theft (3rd Degree)": 169,
       "DUI": 492,
       "DOC Warrant": 177,
       "Possession of Stolen Property": 23,
@@ -834,11 +837,9 @@
       "Interference with DV Reporting": 30,
       "Resisting Arrest": 71,
       "Assault": 201,
-      "Malicious Mischief": 70,
       "Weapons": 64,
       "Drug Offense": 268,
       "Criminal Trespass": 191,
-      "Theft (2nd Degree)": 67,
       "Robbery": 23,
       "Burglary Tools": 10,
       "Obstruction": 129,
@@ -874,7 +875,6 @@
       "Fugitive from Justice": 13,
       "Child Exploitation / CSAM": 20,
       "Probation Violation": 2,
-      "Vehicle Prowling": 19,
       "Child Sex Offense": 26,
       "Incest": 2,
       "Identity Theft": 5,
@@ -1035,7 +1035,7 @@
   ],
   "recidivism": {
     "rate": 17.5,
-    "repeatBookerCount": 524,
+    "repeatBookerCount": 525,
     "totalIndividuals": 2994,
     "repeatBookers": [
       {
@@ -1734,7 +1734,7 @@
     },
     {
       "month": "2026-12",
-      "count": 33
+      "count": 34
     }
   ],
   "crimeTypes": [
@@ -1755,7 +1755,7 @@
     },
     {
       "label": "Property",
-      "count": 797,
+      "count": 798,
       "pct": 13.7
     },
     {
@@ -1792,17 +1792,17 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2787,
+      "count": 2788,
       "pct": 33.7
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2491,
+      "count": 2493,
       "pct": 30.1
     },
     {
       "label": "Felony",
-      "count": 1690,
+      "count": 1691,
       "pct": 20.4
     },
     {
@@ -1911,7 +1911,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3420,
+      "count": 3424,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -2399,7 +2399,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 254
+          "count": 253
         },
         {
           "label": "DUI",
@@ -2424,7 +2424,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 109
+          "count": 110
         },
         {
           "label": "DUI",
@@ -2554,7 +2554,7 @@
         },
         {
           "label": "Property",
-          "count": 200
+          "count": 201
         },
         {
           "label": "Other",
@@ -2595,7 +2595,7 @@
         },
         {
           "label": "Violent",
-          "count": 322
+          "count": 321
         },
         {
           "label": "Property",
@@ -2640,7 +2640,7 @@
         },
         {
           "label": "Violent",
-          "count": 149
+          "count": 150
         },
         {
           "label": "Property",
@@ -2829,7 +2829,7 @@
         "avgWeight": 182,
         "avgHeight": "5'11\"",
         "topRace": "White",
-        "n": 169
+        "n": 170
       },
       {
         "charge": "Other",
@@ -2875,17 +2875,17 @@
       },
       {
         "charge": "Malicious Mischief",
-        "avgWeight": 187,
+        "avgWeight": 188,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 68
+        "n": 69
       },
       {
         "charge": "Theft (2nd Degree)",
-        "avgWeight": 184,
+        "avgWeight": 186,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 67
+        "n": 68
       },
       {
         "charge": "Weapons",
@@ -2931,7 +2931,7 @@
       },
       {
         "charge": "Community Custody Violation",
-        "avgWeight": 194,
+        "avgWeight": 195,
         "avgHeight": "5'11\"",
         "topRace": "White",
         "n": 30
@@ -3014,6 +3014,13 @@
         "n": 22
       },
       {
+        "charge": "Vehicle Prowling",
+        "avgWeight": 190,
+        "avgHeight": "5'10\"",
+        "topRace": "White",
+        "n": 20
+      },
+      {
         "charge": "PR / Bail Revocation",
         "avgWeight": 183,
         "avgHeight": "5'11\"",
@@ -3026,13 +3033,6 @@
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 20
-      },
-      {
-        "charge": "Vehicle Prowling",
-        "avgWeight": 185,
-        "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 19
       },
       {
         "charge": "Indecent Exposure",
@@ -3440,7 +3440,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3764
+      "count": 3765
     }
   ],
   "ftaOriginalCharges": {
