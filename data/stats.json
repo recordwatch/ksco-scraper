@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:25:53.896Z",
+  "generatedAt": "2026-12-03T06:55:42.914Z",
   "bookingCounts": {
     "total": 3755,
     "inCustody": 218,
@@ -120,7 +120,7 @@
     },
     {
       "label": "DOC Warrant",
-      "count": 214
+      "count": 215
     },
     {
       "label": "Other",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2605
+      "count": 2608
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26759.87,
+    "mean": 26773.38,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2459
+    "count": 2460
   },
   "stay": {
     "mean": 21.7,
@@ -351,16 +351,16 @@
       "count": 1
     },
     {
+      "category": "Possession of Stolen Property",
+      "medianBail": 20000,
+      "meanBail": 27514.29,
+      "count": 7
+    },
+    {
       "category": "Fugitive from Justice",
       "medianBail": 20000,
       "meanBail": 17500,
       "count": 4
-    },
-    {
-      "category": "Possession of Stolen Property",
-      "medianBail": 20000,
-      "meanBail": 22100,
-      "count": 6
     },
     {
       "category": "Assault",
@@ -569,8 +569,10 @@
   ],
   "chargesByRace": {
     "White": {
+      "Possession of Stolen Property": 22,
+      "Burglary (2nd Degree)": 60,
+      "DOC Warrant": 167,
       "Failure to Appear": 610,
-      "DOC Warrant": 166,
       "DUI": 529,
       "Driving While License Suspended": 337,
       "Domestic Violence": 568,
@@ -590,7 +592,6 @@
       "Robbery": 18,
       "Burglary Tools": 9,
       "Theft (2nd Degree)": 86,
-      "Burglary (2nd Degree)": 59,
       "Protection Order Violation": 184,
       "Harassment": 108,
       "Public Order": 11,
@@ -604,7 +605,6 @@
       "Motor Vehicle Theft": 24,
       "Reckless Driving": 31,
       "Failure to Comply (Sentence)": 50,
-      "Possession of Stolen Property": 21,
       "Trafficking Stolen Property": 15,
       "Kidnapping / Unlawful Imprisonment": 10,
       "Court Hold": 9,
@@ -819,8 +819,10 @@
   },
   "chargesBySex": {
     "Male": {
+      "Possession of Stolen Property": 23,
+      "Burglary (2nd Degree)": 55,
+      "DOC Warrant": 176,
       "Failure to Appear": 561,
-      "DOC Warrant": 175,
       "DUI": 491,
       "Driving While License Suspended": 346,
       "Local / Tribal Code": 48,
@@ -839,7 +841,6 @@
       "Robbery": 23,
       "Burglary Tools": 10,
       "Obstruction": 129,
-      "Burglary (2nd Degree)": 54,
       "Harassment": 122,
       "Ignition Interlock Violation": 90,
       "Public Order": 8,
@@ -853,7 +854,6 @@
       "Traffic Violation": 7,
       "Burglary (1st Degree)": 17,
       "Forgery": 8,
-      "Possession of Stolen Property": 22,
       "Trafficking Stolen Property": 15,
       "Kidnapping / Unlawful Imprisonment": 15,
       "Court Hold": 11,
@@ -1750,12 +1750,12 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1083,
+      "count": 1084,
       "pct": 18.7
     },
     {
       "label": "Property",
-      "count": 794,
+      "count": 795,
       "pct": 13.7
     },
     {
@@ -1802,12 +1802,12 @@
     },
     {
       "label": "Felony",
-      "count": 1684,
+      "count": 1686,
       "pct": 20.4
     },
     {
       "label": "Unknown",
-      "count": 1295,
+      "count": 1296,
       "pct": 15.7
     }
   ],
@@ -1938,7 +1938,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2605,
+      "count": 2608,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -2546,7 +2546,7 @@
         },
         {
           "label": "Court / Supervision",
-          "count": 335
+          "count": 336
         },
         {
           "label": "Violent",
@@ -2554,7 +2554,7 @@
         },
         {
           "label": "Property",
-          "count": 199
+          "count": 200
         },
         {
           "label": "Other",
@@ -2822,7 +2822,7 @@
         "avgWeight": 182,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 173
+        "n": 174
       },
       {
         "charge": "Theft (3rd Degree)",
@@ -2902,18 +2902,18 @@
         "n": 59
       },
       {
-        "charge": "Failure to Comply (Sentence)",
-        "avgWeight": 192,
+        "charge": "Burglary (2nd Degree)",
+        "avgWeight": 172,
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 55
       },
       {
-        "charge": "Burglary (2nd Degree)",
-        "avgWeight": 172,
+        "charge": "Failure to Comply (Sentence)",
+        "avgWeight": 192,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 54
+        "n": 55
       },
       {
         "charge": "Local / Tribal Code",
@@ -2979,6 +2979,13 @@
         "n": 24
       },
       {
+        "charge": "Possession of Stolen Property",
+        "avgWeight": 189,
+        "avgHeight": "5'10\"",
+        "topRace": "White",
+        "n": 23
+      },
+      {
         "charge": "Robbery",
         "avgWeight": 184,
         "avgHeight": "5'10\"",
@@ -2998,13 +3005,6 @@
         "avgHeight": "5'9\"",
         "topRace": "White",
         "n": 23
-      },
-      {
-        "charge": "Possession of Stolen Property",
-        "avgWeight": 189,
-        "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 22
       },
       {
         "charge": "Motor Vehicle Theft",
