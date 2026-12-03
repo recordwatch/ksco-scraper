@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-03T18:25:48.015Z",
+  "generatedAt": "2026-12-03T18:55:46.722Z",
   "bookingCounts": {
-    "total": 3761,
+    "total": 3762,
     "inCustody": 225,
-    "released": 3536
+    "released": 3537
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2568,
+      "count": 2569,
       "pct": 68.3
     },
     {
       "label": "Female",
       "count": 852,
-      "pct": 22.7
+      "pct": 22.6
     },
     {
       "label": "Unknown",
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2671,
+      "count": 2672,
       "pct": 71
     },
     {
@@ -57,7 +57,7 @@
     "histogram": [
       {
         "label": "18–25",
-        "count": 540
+        "count": 541
       },
       {
         "label": "26–35",
@@ -88,7 +88,7 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 778
+      "count": 779
     },
     {
       "label": "DUI",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3393
+      "count": 3395
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,18 +186,18 @@
     }
   ],
   "bail": {
-    "mean": 26748.69,
+    "mean": 26733.07,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2463
+    "count": 2465
   },
   "stay": {
     "mean": 21.6,
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3530,
+    "count": 3531,
     "histogram": [
       {
         "label": "< 1 day",
@@ -225,7 +225,7 @@
       },
       {
         "label": "3+ months",
-        "count": 207
+        "count": 208
       }
     ]
   },
@@ -321,12 +321,6 @@
       "count": 1
     },
     {
-      "category": "Burglary (2nd Degree)",
-      "medianBail": 30000,
-      "meanBail": 36706.9,
-      "count": 29
-    },
-    {
       "category": "Sex Offense",
       "medianBail": 30000,
       "meanBail": 90555.56,
@@ -343,6 +337,12 @@
       "medianBail": 30000,
       "meanBail": 30000,
       "count": 1
+    },
+    {
+      "category": "Burglary (2nd Degree)",
+      "medianBail": 25000,
+      "meanBail": 35816.67,
+      "count": 30
     },
     {
       "category": "Burglary (1st Degree)",
@@ -507,6 +507,12 @@
       "count": 10
     },
     {
+      "category": "Failure to Appear",
+      "medianBail": 2500,
+      "meanBail": 8332.33,
+      "count": 412
+    },
+    {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
       "meanBail": 3538.36,
@@ -517,12 +523,6 @@
       "medianBail": 2500,
       "meanBail": 4208.33,
       "count": 24
-    },
-    {
-      "category": "Failure to Appear",
-      "medianBail": 2500,
-      "meanBail": 8340.44,
-      "count": 411
     },
     {
       "category": "Theft (3rd Degree)",
@@ -569,6 +569,8 @@
   ],
   "chargesByRace": {
     "White": {
+      "Burglary (2nd Degree)": 61,
+      "Failure to Appear": 612,
       "Community Custody Violation": 27,
       "DUI": 530,
       "Other": 148,
@@ -576,11 +578,9 @@
       "Domestic Violence": 569,
       "Resisting Arrest": 71,
       "Making False Statements": 64,
-      "Failure to Appear": 611,
       "Drug Offense": 288,
       "Criminal Trespass": 193,
       "Possession of Stolen Property": 22,
-      "Burglary (2nd Degree)": 60,
       "Driving While License Suspended": 337,
       "Interference with DV Reporting": 31,
       "Assault": 179,
@@ -819,13 +819,13 @@
   },
   "chargesBySex": {
     "Male": {
+      "Burglary (2nd Degree)": 56,
+      "Failure to Appear": 562,
       "Community Custody Violation": 29,
       "DUI": 492,
       "Other": 156,
       "DOC Warrant": 177,
       "Possession of Stolen Property": 23,
-      "Burglary (2nd Degree)": 55,
-      "Failure to Appear": 561,
       "Driving While License Suspended": 346,
       "Local / Tribal Code": 48,
       "Domestic Violence": 520,
@@ -990,7 +990,7 @@
   "releaseReasons": [
     {
       "label": "FTA / Contempt Resolved",
-      "count": 1195
+      "count": 1196
     },
     {
       "label": "Released (Unknown Reason)",
@@ -1036,7 +1036,7 @@
   "recidivism": {
     "rate": 17.5,
     "repeatBookerCount": 524,
-    "totalIndividuals": 2990,
+    "totalIndividuals": 2991,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1734,7 +1734,7 @@
     },
     {
       "month": "2026-12",
-      "count": 27
+      "count": 28
     }
   ],
   "crimeTypes": [
@@ -1750,12 +1750,12 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1087,
+      "count": 1088,
       "pct": 18.8
     },
     {
       "label": "Property",
-      "count": 796,
+      "count": 797,
       "pct": 13.7
     },
     {
@@ -1792,7 +1792,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2780,
+      "count": 2781,
       "pct": 33.7
     },
     {
@@ -1802,7 +1802,7 @@
     },
     {
       "label": "Felony",
-      "count": 1688,
+      "count": 1689,
       "pct": 20.4
     },
     {
@@ -1911,7 +1911,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3409,
+      "count": 3411,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1920,7 +1920,7 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 508
+          "count": 509
         },
         {
           "label": "DUI",
@@ -2335,7 +2335,7 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3536,
+    "total": 3537,
     "withBail": 1573,
     "pct": 44.5
   },
@@ -2353,7 +2353,7 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 71
+          "count": 72
         },
         {
           "label": "Driving While License Suspended",
@@ -2505,7 +2505,7 @@
         },
         {
           "label": "Court / Supervision",
-          "count": 94
+          "count": 95
         },
         {
           "label": "Other",
@@ -2513,7 +2513,7 @@
         },
         {
           "label": "Property",
-          "count": 73
+          "count": 74
         },
         {
           "label": "Order Violations",
@@ -2766,7 +2766,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 558
+        "n": 559
       },
       {
         "charge": "Domestic Violence",
@@ -2903,10 +2903,10 @@
       },
       {
         "charge": "Burglary (2nd Degree)",
-        "avgWeight": 172,
+        "avgWeight": 171,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 55
+        "n": 56
       },
       {
         "charge": "Failure to Comply (Sentence)",
@@ -3440,14 +3440,14 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3758
+      "count": 3759
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1389,
+    "ftaTotal": 1390,
     "resolved": 772,
-    "unresolved": 617,
-    "pctResolved": 55.6,
+    "unresolved": 618,
+    "pctResolved": 55.5,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
