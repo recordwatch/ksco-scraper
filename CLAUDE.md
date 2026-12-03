@@ -15,13 +15,12 @@ Hard constraints: no deleting or rewriting stored data and no schema changes wit
 Fix once, check siblings: Clallam and Whatcom came from the same template. Grep them for the readJSON fallback, build-before-commit, firstSeen durations and repeatBookers names before closing those fixes.
 
 ## Pending verification
-- **A1/A2 (merged in PR #3, 2026-11-05): verified 2026-11-12.** 30 runs since merge, all green; 28/28 deploy jobs succeeded; live `status.json` matches main; `change_log.json` grew 3,422 → 3,503 and `roster.json` 3,068 → 3,149 with no drop in any data commit. Remove this item next session.
-- **A3 (merged in PR #2, 2026-10-26):** feed release times now parsed as Pacific. Records from before 2026-10-26 are still 7–8 h early. No backfill done. Check a sample against the XML feed / detail pages before proposing one.
-- **Midnight "24:xx" dates (frontend fixed in PR #5, 2026-11-06; confirmed on iPhone):** 62 stored values (59 `releasedAt` 04/29–10/25, 3 `firstSeen` 05/07) write midnight as hour 24. `frontend/src/dates.js` reads them as 00:xx same date. Still open: `stats.js` can't parse them server-side; the stored values are unchanged (fold into the backfill); the same-date reading isn't checked against the county.
-- **Detail pages survive release?** Reported, not checked by hand.
-- **Inmate IDs alphanumeric?** Regex accepts digits only (`scrapers/kitsap.js`). Check a real detail page.
-- **Receipt font on the live site** (`url('/fonts/...')` under the Pages subpath).
-- **Pages source setting** must be gh-pages branch / GitHub Actions, never "main".
+- **A3 backfill + feed every run (branch `fix/feed-release-times`, not merged):** 189 release times the old parser stored 7 h early are listed in `corrections/release-feed-utc-shift.json` and applied by `scrape.js` while the stored value still matches. They can't be checked at the source (the feed only covers 24 h; detail pages blank the released date), so they were picked from git history: each was first committed 7–24 h after its stated time, which a detection stamp can't be; the 39 other `:00` stamps were committed within 15 min and are left alone. The feed is now read every run and replaces a detected time once the county lists the booking. After merge: wait for the next scrape and confirm "Corrected 189" in the log, then 0 on the run after; `change_log.json` and `roster.json` row counts unchanged; `stay.count` goes up by 75 (56 `24:xx` and 19 release-before-booking stays that `stats.js` used to drop).
+- **Midnight "24:xx" dates (frontend fixed in PR #5, 2026-11-06; confirmed on iPhone):** the backfill rewrites 56 of the 59 `releasedAt` values. Still stored as hour 24: `releasedAt` on 2026002096, 2026001982, 2026001975 and `firstSeen` on 2026002109–2026002111 (04/29–05/07). All six are our own scrape-time stamps, not county values, so 00:xx of the same date is what they mean. `stats.js` still can't parse them.
+- **Detail pages after release: checked 2026-11-12.** The page still loads ("RELEASED as of …"), but booking number, inmate ID, booking date, released date and personal description come back blank. Only the charges survive (clearance, agency, case #).
+- **Inmate IDs: checked 2026-11-12.** A live in-custody page shows a digits-only ID, and all stored IDs are digits. One booking (2026004794) has none; its page is blanked now, so that one can't be explained.
+- **Release feed:** `ReleasedLast24Hours.aspx` shows the same `ReleasedLast24Hours.xml` the scraper reads. The XML is a file the county regenerates (`XMLFILEDATE`), not a live list; how often it is regenerated isn't known yet.
+- **Pages source setting** must be gh-pages branch / GitHub Actions, never "main" (gh-pages as of 2026-11-12).
 
 ## What it is
 A public jail roster monitor for Kitsap County, WA. Scrapes the sheriff's site every 30 minutes, tracks bookings and releases, and displays them on a public website.
