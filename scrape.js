@@ -5,6 +5,7 @@ import { dirname } from 'path';
 import { fetchRosterWithTotal, fetchDetail, fetchRecentReleases, bookingDetailUrl } from './scrapers/kitsap.js';
 import { nowPST } from './utils.js';
 import { buildStats } from './stats.js';
+import { upgradeFromFeed, applyCorrections } from './releaseTimes.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -32,6 +33,11 @@ const ROSTER_FILE  = path.join(STORAGE_DIR, 'roster.json');
 const LOG_FILE     = path.join(STORAGE_DIR, 'change_log.json');
 const STATS_FILE   = path.join(STORAGE_DIR, 'stats.json');
 const STATUS_FILE  = path.join(STORAGE_DIR, 'status.json');
+
+// Release times the old feed parser stored 7 hours early (read in the server's UTC
+// clock, then converted to Pacific; fixed Oct 26). Each entry is only applied while
+// the stored value still matches, so this is safe to run on every scrape.
+const RELEASE_CORRECTIONS_FILE = path.join(__dirname, 'corrections', 'release-feed-utc-shift.json');
 
 // data/roster.json and data/change_log.json are the only copy of the booking
 // history. A file that is present but unreadable must stop the run: falling back
@@ -139,6 +145,12 @@ async function run() {
   let log = readState(LOG_FILE, []);
   checkState(roster, log);
 
+  if (fs.existsSync(RELEASE_CORRECTIONS_FILE)) {
+    const fixes = applyCorrections(roster, log, JSON.parse(fs.readFileSync(RELEASE_CORRECTIONS_FILE, 'utf-8')));
+    if (fixes.applied) console.log(`  Corrected ${fixes.applied} release times stored 7 hours early.`);
+    for (const m of fixes.mismatched) console.warn(`  Release correction skipped for ${m.bookingNumber}: ${m.reason}`);
+  }
+
   let inmates, total;
   try {
     ({ inmates, total } = await fetchRosterWithTotal());
@@ -199,10 +211,10 @@ async function run() {
 
     const released = [...previousIds].filter(id => !currentIds.has(id) && roster[id]?.status === 'in_custody');
 
-    let recentReleases = {};
-    if (released.length > 0) {
-      recentReleases = await fetchRecentReleases();
-    }
+    // Read every run, not only when someone was just released: the county
+    // regenerates the feed on its own schedule, so most releases only show up in
+    // it on a later run.
+    const recentReleases = await fetchRecentReleases();
 
     for (const id of released) {
       const inmate = roster[id];
@@ -224,6 +236,10 @@ async function run() {
         console.log(`    Captured clearance for ${id}`);
       }
     }
+
+    const upgrade = upgradeFromFeed(roster, log, recentReleases);
+    for (const u of upgrade.upgraded) console.log(`  RELEASE TIME from feed: ${u.bookingNumber} ${u.from} -> ${u.to}`);
+    for (const s of upgrade.skipped) console.warn(`  Feed time not used for ${s.bookingNumber} (${s.feedTime}, stored ${s.stored}): ${s.reason}`);
 
     // ── Detail refresh: re-fetch all existing in-custody inmates ─────────────
     // Skips inmates just processed as new bookings (already fetched above).
