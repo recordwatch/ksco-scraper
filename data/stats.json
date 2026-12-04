@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T05:56:02.484Z",
+  "generatedAt": "2026-12-04T06:25:51.914Z",
   "bookingCounts": {
     "total": 3771,
-    "inCustody": 228,
-    "released": 3543
+    "inCustody": 227,
+    "released": 3544
   },
   "gender": [
     {
@@ -96,7 +96,7 @@
     },
     {
       "label": "Driving While License Suspended",
-      "count": 474
+      "count": 475
     },
     {
       "label": "Drug Offense",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3412
+      "count": 3414
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,22 +186,22 @@
     }
   ],
   "bail": {
-    "mean": 26674.1,
+    "mean": 26665.33,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2470
+    "count": 2471
   },
   "stay": {
     "mean": 21.6,
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3537,
+    "count": 3538,
     "histogram": [
       {
         "label": "< 1 day",
-        "count": 1205
+        "count": 1206
       },
       {
         "label": "1–3 days",
@@ -507,6 +507,12 @@
       "count": 10
     },
     {
+      "category": "Driving While License Suspended",
+      "medianBail": 2500,
+      "meanBail": 3547.9,
+      "count": 262
+    },
+    {
       "category": "Failure to Appear",
       "medianBail": 2500,
       "meanBail": 8284.14,
@@ -517,12 +523,6 @@
       "medianBail": 2500,
       "meanBail": 4056.15,
       "count": 122
-    },
-    {
-      "category": "Driving While License Suspended",
-      "medianBail": 2500,
-      "meanBail": 3542.34,
-      "count": 261
     },
     {
       "category": "Making False Statements",
@@ -569,7 +569,7 @@
   ],
   "chargesByRace": {
     "Unknown": {
-      "Driving While License Suspended": 49,
+      "Driving While License Suspended": 50,
       "Robbery": 2,
       "Domestic Violence": 100,
       "DUI": 117,
@@ -622,6 +622,7 @@
     "White": {
       "Failure to Appear": 615,
       "Theft (3rd Degree)": 216,
+      "Fugitive from Justice": 18,
       "DUI": 531,
       "Theft (2nd Degree)": 87,
       "Vehicle Prowling": 17,
@@ -672,7 +673,6 @@
       "PR / Bail Revocation": 20,
       "Stalking": 14,
       "Homicide": 20,
-      "Fugitive from Justice": 17,
       "Child Exploitation / CSAM": 19,
       "Probation Violation": 2,
       "Child Sex Offense": 24,
@@ -819,11 +819,11 @@
   },
   "chargesBySex": {
     "Unknown": {
+      "Driving While License Suspended": 31,
       "Robbery": 2,
       "Domestic Violence": 78,
       "DUI": 90,
       "Assault": 30,
-      "Driving While License Suspended": 30,
       "Traffic Violation": 2,
       "Other": 29,
       "Resisting Arrest": 6,
@@ -868,6 +868,7 @@
     "Male": {
       "Failure to Appear": 564,
       "Theft (3rd Degree)": 171,
+      "Fugitive from Justice": 14,
       "Theft (2nd Degree)": 68,
       "Vehicle Prowling": 20,
       "Malicious Mischief": 71,
@@ -919,7 +920,6 @@
       "PR / Bail Revocation": 20,
       "Stalking": 16,
       "Homicide": 25,
-      "Fugitive from Justice": 13,
       "Child Exploitation / CSAM": 20,
       "Probation Violation": 2,
       "Child Sex Offense": 26,
@@ -993,12 +993,12 @@
       "count": 1200
     },
     {
-      "label": "Released (Unknown Reason)",
+      "label": "Released",
       "count": 873
     },
     {
-      "label": "Released",
-      "count": 872
+      "label": "Released (Unknown Reason)",
+      "count": 873
     },
     {
       "label": "Scheduled Release / Time Served",
@@ -1740,7 +1740,7 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1206,
+      "count": 1207,
       "pct": 20.8
     },
     {
@@ -1797,7 +1797,7 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2494,
+      "count": 2495,
       "pct": 30.1
     },
     {
@@ -1807,7 +1807,7 @@
     },
     {
       "label": "Unknown",
-      "count": 1302,
+      "count": 1303,
       "pct": 15.7
     }
   ],
@@ -1911,7 +1911,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3428,
+      "count": 3430,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1928,7 +1928,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 213
+          "count": 214
         },
         {
           "label": "Assault",
@@ -2335,8 +2335,8 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3543,
-    "withBail": 1574,
+    "total": 3544,
+    "withBail": 1575,
     "pct": 44.4
   },
   "chargesByAgeGroup": [
@@ -2407,7 +2407,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 157
+          "count": 158
         },
         {
           "label": "Drug Offense",
@@ -2591,7 +2591,7 @@
         },
         {
           "label": "Traffic / DUI",
-          "count": 323
+          "count": 324
         },
         {
           "label": "Violent",
@@ -3056,6 +3056,13 @@
         "n": 15
       },
       {
+        "charge": "Fugitive from Justice",
+        "avgWeight": 202,
+        "avgHeight": "5'11\"",
+        "topRace": "White",
+        "n": 14
+      },
+      {
         "charge": "Failure to Register (Sex Offender)",
         "avgWeight": 204,
         "avgHeight": "5'12\"",
@@ -3075,13 +3082,6 @@
         "avgHeight": "5'8\"",
         "topRace": "White",
         "n": 14
-      },
-      {
-        "charge": "Fugitive from Justice",
-        "avgWeight": 207,
-        "avgHeight": "5'11\"",
-        "topRace": "White",
-        "n": 13
       },
       {
         "charge": "Court Hold",
