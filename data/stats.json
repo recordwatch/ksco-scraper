@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:55:49.847Z",
+  "generatedAt": "2026-12-04T19:25:54.364Z",
   "bookingCounts": {
     "total": 3776,
     "inCustody": 229,
@@ -154,7 +154,7 @@
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
-      "count": 425
+      "count": 427
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26605.3,
+    "mean": 26589.82,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2467
+    "count": 2469
   },
   "stay": {
     "mean": 21.6,
@@ -501,6 +501,12 @@
       "count": 3
     },
     {
+      "category": "Making False Statements",
+      "medianBail": 3750,
+      "meanBail": 4208.33,
+      "count": 24
+    },
+    {
       "category": "Indecent Exposure",
       "medianBail": 3250,
       "meanBail": 25550,
@@ -525,16 +531,16 @@
       "count": 121
     },
     {
-      "category": "Making False Statements",
-      "medianBail": 2500,
-      "meanBail": 4173.91,
-      "count": 23
-    },
-    {
       "category": "Drug Offense",
       "medianBail": 2000,
       "meanBail": 5859.49,
       "count": 137
+    },
+    {
+      "category": "Traffic / Obstruction",
+      "medianBail": 1750,
+      "meanBail": 3416.67,
+      "count": 6
     },
     {
       "category": "Local / Tribal Code",
@@ -555,12 +561,6 @@
       "count": 126
     },
     {
-      "category": "Traffic / Obstruction",
-      "medianBail": 1000,
-      "meanBail": 2100,
-      "count": 5
-    },
-    {
       "category": "Failure to Register (Sex Offender)",
       "medianBail": 1000,
       "meanBail": 1000,
@@ -569,6 +569,8 @@
   ],
   "chargesByRace": {
     "Unknown": {
+      "Traffic / Obstruction": 4,
+      "Making False Statements": 10,
       "Driving While License Suspended": 50,
       "Robbery": 2,
       "Domestic Violence": 100,
@@ -597,7 +599,6 @@
       "Weapons": 6,
       "Residential Burglary": 3,
       "Harassment": 12,
-      "Making False Statements": 9,
       "Local / Tribal Code": 6,
       "Reckless Driving": 8,
       "Burglary (1st Degree)": 3,
@@ -613,7 +614,6 @@
       "Homicide": 2,
       "Criminal Impersonation": 1,
       "Kidnapping / Unlawful Imprisonment": 2,
-      "Traffic / Obstruction": 3,
       "Motor Vehicle Theft": 2,
       "PR / Bail Revocation": 1,
       "Failure to Comply (Sentence)": 1,
@@ -819,6 +819,8 @@
   },
   "chargesBySex": {
     "Unknown": {
+      "Traffic / Obstruction": 4,
+      "Making False Statements": 8,
       "Driving While License Suspended": 31,
       "Robbery": 2,
       "Domestic Violence": 78,
@@ -845,7 +847,6 @@
       "Weapons": 6,
       "DOC Warrant": 9,
       "Harassment": 10,
-      "Making False Statements": 7,
       "Burglary (1st Degree)": 1,
       "Burglary (2nd Degree)": 3,
       "Reckless Driving": 6,
@@ -860,7 +861,6 @@
       "Ignition Interlock Violation": 5,
       "Homicide": 1,
       "Criminal Impersonation": 1,
-      "Traffic / Obstruction": 3,
       "Motor Vehicle Theft": 2,
       "PR / Bail Revocation": 1,
       "Failure to Comply (Sentence)": 1
@@ -1745,7 +1745,7 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1208,
+      "count": 1209,
       "pct": 20.8
     },
     {
@@ -1780,7 +1780,7 @@
     },
     {
       "label": "Fraud / Identity",
-      "count": 105,
+      "count": 106,
       "pct": 1.8
     },
     {
@@ -1797,7 +1797,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2791,
+      "count": 2792,
       "pct": 33.7
     },
     {
@@ -1812,7 +1812,7 @@
     },
     {
       "label": "Unknown",
-      "count": 1303,
+      "count": 1304,
       "pct": 15.7
     }
   ],
@@ -1970,7 +1970,7 @@
     },
     {
       "name": "Port Orchard PD",
-      "count": 426,
+      "count": 428,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -2596,7 +2596,7 @@
         },
         {
           "label": "Traffic / DUI",
-          "count": 325
+          "count": 326
         },
         {
           "label": "Violent",
@@ -2620,7 +2620,7 @@
         },
         {
           "label": "Fraud / Identity",
-          "count": 39
+          "count": 40
         },
         {
           "label": "Sex Offense",
@@ -3449,8 +3449,8 @@
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1395,
-    "resolved": 774,
+    "ftaTotal": 1396,
+    "resolved": 775,
     "unresolved": 621,
     "pctResolved": 55.5,
     "topOriginalCharges": [
