@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:25:57.231Z",
+  "generatedAt": "2026-12-04T13:55:56.457Z",
   "bookingCounts": {
     "total": 3772,
     "inCustody": 226,
@@ -119,11 +119,11 @@
       "count": 252
     },
     {
-      "label": "Other",
-      "count": 216
+      "label": "DOC Warrant",
+      "count": 218
     },
     {
-      "label": "DOC Warrant",
+      "label": "Other",
       "count": 216
     },
     {
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26647.8,
+    "mean": 26658.58,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2473
+    "count": 2472
   },
   "stay": {
     "mean": 21.6,
@@ -425,14 +425,8 @@
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 17033.53,
+      "meanBail": 17047.98,
       "count": 346
-    },
-    {
-      "category": "Obstruction",
-      "medianBail": 5000,
-      "meanBail": 5147.73,
-      "count": 44
     },
     {
       "category": "Domestic Violence",
@@ -463,6 +457,12 @@
       "medianBail": 5000,
       "meanBail": 5416.67,
       "count": 6
+    },
+    {
+      "category": "Obstruction",
+      "medianBail": 5000,
+      "meanBail": 5151.16,
+      "count": 43
     },
     {
       "category": "Traffic Violation",
@@ -580,9 +580,8 @@
       "Other": 150,
       "Assault (Child)": 8,
       "Domestic Violence": 571,
-      "Community Custody Violation": 28,
+      "DOC Warrant": 170,
       "Burglary (2nd Degree)": 61,
-      "DOC Warrant": 168,
       "Resisting Arrest": 71,
       "Making False Statements": 64,
       "Drug Offense": 288,
@@ -594,6 +593,7 @@
       "Weapons": 50,
       "Hit and Run": 71,
       "Ignition Interlock Violation": 88,
+      "Community Custody Violation": 26,
       "Theft (1st Degree)": 24,
       "Robbery": 18,
       "Burglary Tools": 9,
@@ -931,11 +931,10 @@
       "Malicious Mischief": 71,
       "Other": 158,
       "Assault (Child)": 7,
-      "Community Custody Violation": 30,
+      "DOC Warrant": 179,
       "Burglary (2nd Degree)": 56,
       "Domestic Violence": 521,
       "DUI": 492,
-      "DOC Warrant": 177,
       "Possession of Stolen Property": 23,
       "Driving While License Suspended": 346,
       "Local / Tribal Code": 48,
@@ -945,6 +944,7 @@
       "Weapons": 64,
       "Drug Offense": 268,
       "Criminal Trespass": 191,
+      "Community Custody Violation": 28,
       "Robbery": 23,
       "Burglary Tools": 10,
       "Obstruction": 129,
@@ -3087,10 +3087,10 @@
       },
       {
         "charge": "DOC Warrant",
-        "avgWeight": 183,
+        "avgWeight": 182,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 175
+        "n": 177
       },
       {
         "charge": "Theft (3rd Degree)",
@@ -3198,13 +3198,6 @@
         "n": 37
       },
       {
-        "charge": "Community Custody Violation",
-        "avgWeight": 195,
-        "avgHeight": "5'11\"",
-        "topRace": "White",
-        "n": 30
-      },
-      {
         "charge": "Interference with DV Reporting",
         "avgWeight": 186,
         "avgHeight": "5'9\"",
@@ -3217,6 +3210,13 @@
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 30
+      },
+      {
+        "charge": "Community Custody Violation",
+        "avgWeight": 197,
+        "avgHeight": "5'11\"",
+        "topRace": "White",
+        "n": 28
       },
       {
         "charge": "Possession of Stolen Vehicle",
