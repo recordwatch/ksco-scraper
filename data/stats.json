@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:55:31.863Z",
+  "generatedAt": "2026-12-05T05:25:45.537Z",
   "bookingCounts": {
     "total": 3787,
     "inCustody": 230,
@@ -65,11 +65,11 @@
       },
       {
         "label": "36–45",
-        "count": 1135
+        "count": 1134
       },
       {
         "label": "46–55",
-        "count": 567
+        "count": 568
       },
       {
         "label": "56–65",
@@ -88,7 +88,7 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 785
+      "count": 784
     },
     {
       "label": "DUI",
@@ -140,7 +140,7 @@
     },
     {
       "label": "Theft (2nd Degree)",
-      "count": 112
+      "count": 113
     }
   ],
   "topAgencies": [
@@ -369,6 +369,12 @@
       "count": 6
     },
     {
+      "category": "Theft (2nd Degree)",
+      "medianBail": 10000,
+      "meanBail": 25251.39,
+      "count": 36
+    },
+    {
       "category": "Assault",
       "medianBail": 10000,
       "meanBail": 73876.24,
@@ -385,12 +391,6 @@
       "medianBail": 10000,
       "meanBail": 27906.25,
       "count": 16
-    },
-    {
-      "category": "Theft (2nd Degree)",
-      "medianBail": 10000,
-      "meanBail": 25544.29,
-      "count": 35
     },
     {
       "category": "Attempt to Elude",
@@ -515,8 +515,8 @@
     {
       "category": "Failure to Appear",
       "medianBail": 2500,
-      "meanBail": 8271.34,
-      "count": 418
+      "meanBail": 8255.2,
+      "count": 417
     },
     {
       "category": "Driving While License Suspended",
@@ -570,8 +570,9 @@
   "chargesByRace": {
     "White": {
       "Possession of Stolen Vehicle": 32,
-      "Failure to Appear": 618,
+      "Theft (2nd Degree)": 88,
       "Protection Order Violation": 186,
+      "Failure to Appear": 617,
       "Driving While License Suspended": 340,
       "Domestic Violence": 573,
       "Motor Vehicle Theft": 25,
@@ -582,7 +583,6 @@
       "Weapons": 51,
       "Obstruction": 132,
       "Fugitive from Justice": 18,
-      "Theft (2nd Degree)": 87,
       "Vehicle Prowling": 17,
       "Malicious Mischief": 60,
       "Failure to Comply (Sentence)": 51,
@@ -876,8 +876,9 @@
       "Bribery": 1
     },
     "Male": {
-      "Failure to Appear": 567,
+      "Theft (2nd Degree)": 69,
       "Protection Order Violation": 186,
+      "Failure to Appear": 566,
       "Driving While License Suspended": 349,
       "Domestic Violence": 524,
       "Motor Vehicle Theft": 23,
@@ -886,7 +887,6 @@
       "DUI": 493,
       "Weapons": 65,
       "Fugitive from Justice": 14,
-      "Theft (2nd Degree)": 68,
       "Vehicle Prowling": 20,
       "Malicious Mischief": 71,
       "Failure to Comply (Sentence)": 56,
@@ -1755,12 +1755,12 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1096,
+      "count": 1095,
       "pct": 18.8
     },
     {
       "label": "Property",
-      "count": 801,
+      "count": 802,
       "pct": 13.7
     },
     {
@@ -1925,7 +1925,7 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 517
+          "count": 516
         },
         {
           "label": "DUI",
@@ -2379,7 +2379,7 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 229
+          "count": 228
         },
         {
           "label": "DUI",
@@ -2400,7 +2400,7 @@
       "topCharges": [
         {
           "label": "Failure to Appear",
-          "count": 306
+          "count": 305
         },
         {
           "label": "Domestic Violence",
@@ -2425,7 +2425,7 @@
       "topCharges": [
         {
           "label": "Failure to Appear",
-          "count": 129
+          "count": 130
         },
         {
           "label": "Domestic Violence",
@@ -2551,7 +2551,7 @@
         },
         {
           "label": "Court / Supervision",
-          "count": 341
+          "count": 340
         },
         {
           "label": "Violent",
@@ -2559,7 +2559,7 @@
         },
         {
           "label": "Property",
-          "count": 201
+          "count": 202
         },
         {
           "label": "Other",
@@ -2592,7 +2592,7 @@
       "crimeTypes": [
         {
           "label": "Court / Supervision",
-          "count": 412
+          "count": 411
         },
         {
           "label": "Traffic / DUI",
@@ -2604,7 +2604,7 @@
         },
         {
           "label": "Property",
-          "count": 298
+          "count": 297
         },
         {
           "label": "Other",
@@ -2637,7 +2637,7 @@
       "crimeTypes": [
         {
           "label": "Court / Supervision",
-          "count": 169
+          "count": 170
         },
         {
           "label": "Traffic / DUI",
@@ -2649,7 +2649,7 @@
         },
         {
           "label": "Property",
-          "count": 148
+          "count": 149
         },
         {
           "label": "Other",
@@ -3039,7 +3039,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 564
+        "n": 563
       },
       {
         "charge": "Domestic Violence",
@@ -3147,18 +3147,18 @@
         "n": 70
       },
       {
-        "charge": "Malicious Mischief",
-        "avgWeight": 189,
+        "charge": "Theft (2nd Degree)",
+        "avgWeight": 186,
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 69
       },
       {
-        "charge": "Theft (2nd Degree)",
-        "avgWeight": 186,
+        "charge": "Malicious Mischief",
+        "avgWeight": 189,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 68
+        "n": 69
       },
       {
         "charge": "Weapons",
@@ -3450,9 +3450,9 @@
   ],
   "ftaOriginalCharges": {
     "ftaTotal": 1400,
-    "resolved": 776,
-    "unresolved": 624,
-    "pctResolved": 55.4,
+    "resolved": 777,
+    "unresolved": 623,
+    "pctResolved": 55.5,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
@@ -3476,7 +3476,7 @@
       },
       {
         "label": "Theft (2nd Degree)",
-        "count": 27
+        "count": 28
       },
       {
         "label": "Assault",
