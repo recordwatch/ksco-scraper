@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:25:54.012Z",
+  "generatedAt": "2026-12-05T09:55:53.039Z",
   "bookingCounts": {
     "total": 3792,
     "inCustody": 235,
@@ -104,7 +104,7 @@
     },
     {
       "label": "Assault",
-      "count": 287
+      "count": 288
     },
     {
       "label": "Theft (3rd Degree)",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2617
+      "count": 2618
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26471.54,
+    "mean": 26462.9,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2485
+    "count": 2486
   },
   "stay": {
     "mean": 21.6,
@@ -369,16 +369,16 @@
       "count": 6
     },
     {
+      "category": "Assault",
+      "medianBail": 10000,
+      "meanBail": 73200.98,
+      "count": 102
+    },
+    {
       "category": "Theft (2nd Degree)",
       "medianBail": 10000,
       "meanBail": 25251.39,
       "count": 36
-    },
-    {
-      "category": "Assault",
-      "medianBail": 10000,
-      "meanBail": 73876.24,
-      "count": 101
     },
     {
       "category": "Harassment",
@@ -620,6 +620,7 @@
       "Public Order": 1
     },
     "Black": {
+      "Assault": 46,
       "DUI": 50,
       "Drug Offense": 37,
       "Resisting Arrest": 18,
@@ -630,7 +631,6 @@
       "Theft (3rd Degree)": 25,
       "Theft (2nd Degree)": 12,
       "Driving While License Suspended": 57,
-      "Assault": 45,
       "DOC Warrant": 26,
       "Reckless Driving": 5,
       "Hit and Run": 11,
@@ -820,6 +820,7 @@
   "chargesBySex": {
     "Male": {
       "Domestic Violence": 525,
+      "Assault": 202,
       "Obstruction": 130,
       "Criminal Trespass": 192,
       "DUI": 494,
@@ -843,7 +844,6 @@
       "Possession of Stolen Property": 23,
       "Local / Tribal Code": 48,
       "Interference with DV Reporting": 30,
-      "Assault": 201,
       "Community Custody Violation": 28,
       "Robbery": 23,
       "Burglary Tools": 10,
@@ -1750,7 +1750,7 @@
     },
     {
       "label": "Violent",
-      "count": 1102,
+      "count": 1103,
       "pct": 18.9
     },
     {
@@ -1798,11 +1798,11 @@
     {
       "label": "Misdemeanor",
       "count": 2801,
-      "pct": 33.7
+      "pct": 33.6
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2513,
+      "count": 2514,
       "pct": 30.2
     },
     {
@@ -1943,7 +1943,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2617,
+      "count": 2618,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -2361,12 +2361,12 @@
           "count": 71
         },
         {
-          "label": "Driving While License Suspended",
+          "label": "Assault",
           "count": 53
         },
         {
-          "label": "Assault",
-          "count": 52
+          "label": "Driving While License Suspended",
+          "count": 53
         }
       ]
     },
@@ -2506,7 +2506,7 @@
         },
         {
           "label": "Violent",
-          "count": 182
+          "count": 183
         },
         {
           "label": "Court / Supervision",
@@ -2806,7 +2806,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 196
+        "n": 197
       },
       {
         "charge": "Criminal Trespass",
