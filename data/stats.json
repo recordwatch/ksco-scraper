@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:25:49.111Z",
+  "generatedAt": "2026-12-05T10:56:07.367Z",
   "bookingCounts": {
     "total": 3795,
     "inCustody": 238,
@@ -61,7 +61,7 @@
       },
       {
         "label": "26–35",
-        "count": 1057
+        "count": 1058
       },
       {
         "label": "36–45",
@@ -92,11 +92,11 @@
     },
     {
       "label": "DUI",
-      "count": 751
+      "count": 752
     },
     {
       "label": "Driving While License Suspended",
-      "count": 479
+      "count": 480
     },
     {
       "label": "Drug Offense",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3444
+      "count": 3446
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -158,7 +158,7 @@
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
-      "count": 319
+      "count": 320
     },
     {
       "label": "WASHINGTON STATE PATROL",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26426.61,
+    "mean": 26396.62,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2490
+    "count": 2493
   },
   "stay": {
     "mean": 21.6,
@@ -425,8 +425,8 @@
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 16883.91,
-      "count": 348
+      "meanBail": 16842.69,
+      "count": 349
     },
     {
       "category": "Obstruction",
@@ -501,12 +501,6 @@
       "count": 3
     },
     {
-      "category": "Making False Statements",
-      "medianBail": 3750,
-      "meanBail": 4208.33,
-      "count": 24
-    },
-    {
       "category": "Indecent Exposure",
       "medianBail": 3250,
       "meanBail": 25550,
@@ -515,8 +509,14 @@
     {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
-      "meanBail": 3669.33,
-      "count": 269
+      "meanBail": 3659.44,
+      "count": 270
+    },
+    {
+      "category": "Making False Statements",
+      "medianBail": 2500,
+      "meanBail": 4080,
+      "count": 25
     },
     {
       "category": "Failure to Appear",
@@ -569,13 +569,14 @@
   ],
   "chargesByRace": {
     "White": {
+      "Driving While License Suspended": 341,
+      "Making False Statements": 65,
       "Obstruction": 133,
       "Criminal Trespass": 194,
       "Possession of Stolen Vehicle": 32,
       "Theft (2nd Degree)": 88,
       "Protection Order Violation": 186,
       "Failure to Appear": 617,
-      "Driving While License Suspended": 340,
       "Domestic Violence": 573,
       "Motor Vehicle Theft": 25,
       "Theft (3rd Degree)": 217,
@@ -591,7 +592,6 @@
       "Assault (Child)": 8,
       "Burglary (2nd Degree)": 61,
       "Resisting Arrest": 71,
-      "Making False Statements": 64,
       "Possession of Stolen Property": 22,
       "Interference with DV Reporting": 31,
       "Assault": 179,
@@ -634,7 +634,7 @@
       "Bribery": 1
     },
     "Unknown": {
-      "DUI": 119,
+      "DUI": 120,
       "Driving While License Suspended": 51,
       "Resisting Arrest": 8,
       "Domestic Violence": 101,
@@ -819,6 +819,8 @@
   },
   "chargesBySex": {
     "Male": {
+      "Driving While License Suspended": 350,
+      "Making False Statements": 62,
       "Domestic Violence": 525,
       "Assault": 202,
       "Obstruction": 130,
@@ -830,7 +832,6 @@
       "Failure to Appear": 567,
       "Theft (2nd Degree)": 69,
       "Protection Order Violation": 186,
-      "Driving While License Suspended": 349,
       "Motor Vehicle Theft": 23,
       "Theft (3rd Degree)": 172,
       "Weapons": 65,
@@ -850,7 +851,6 @@
       "Harassment": 122,
       "Ignition Interlock Violation": 90,
       "Public Order": 8,
-      "Making False Statements": 61,
       "Hit and Run": 75,
       "Reckless Driving": 32,
       "Attempt to Elude": 37,
@@ -883,7 +883,7 @@
       "Theft": 1
     },
     "Unknown": {
-      "DUI": 92,
+      "DUI": 93,
       "Driving While License Suspended": 32,
       "Resisting Arrest": 7,
       "Assault": 31,
@@ -1745,7 +1745,7 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1216,
+      "count": 1218,
       "pct": 20.8
     },
     {
@@ -1756,7 +1756,7 @@
     {
       "label": "Court / Supervision",
       "count": 1096,
-      "pct": 18.8
+      "pct": 18.7
     },
     {
       "label": "Property",
@@ -1780,7 +1780,7 @@
     },
     {
       "label": "Fraud / Identity",
-      "count": 106,
+      "count": 107,
       "pct": 1.8
     },
     {
@@ -1797,12 +1797,12 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2802,
+      "count": 2803,
       "pct": 33.6
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2516,
+      "count": 2517,
       "pct": 30.2
     },
     {
@@ -1812,7 +1812,7 @@
     },
     {
       "label": "Unknown",
-      "count": 1310,
+      "count": 1311,
       "pct": 15.7
     }
   ],
@@ -1916,7 +1916,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3460,
+      "count": 3462,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1933,7 +1933,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 221
+          "count": 222
         },
         {
           "label": "Assault",
@@ -1997,12 +1997,12 @@
     },
     {
       "name": "Poulsbo PD",
-      "count": 324,
+      "count": 325,
       "topCharge": "DUI",
       "chargeBreakdown": [
         {
           "label": "DUI",
-          "count": 64
+          "count": 65
         },
         {
           "label": "Driving While License Suspended",
@@ -2383,7 +2383,7 @@
         },
         {
           "label": "DUI",
-          "count": 216
+          "count": 217
         },
         {
           "label": "Driving While License Suspended",
@@ -2437,7 +2437,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 68
+          "count": 69
         },
         {
           "label": "Drug Offense",
@@ -2547,7 +2547,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 348
+          "count": 349
         },
         {
           "label": "Court / Supervision",
@@ -2641,7 +2641,7 @@
         },
         {
           "label": "Traffic / DUI",
-          "count": 155
+          "count": 156
         },
         {
           "label": "Violent",
@@ -2669,7 +2669,7 @@
         },
         {
           "label": "Fraud / Identity",
-          "count": 9
+          "count": 10
         },
         {
           "label": "Weapons",
@@ -2792,7 +2792,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 341
+        "n": 342
       },
       {
         "charge": "Drug Offense",
@@ -2904,7 +2904,7 @@
         "avgWeight": 177,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 59
+        "n": 60
       },
       {
         "charge": "Failure to Comply (Sentence)",
