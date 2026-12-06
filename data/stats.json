@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:27:21.097Z",
+  "generatedAt": "2026-12-06T16:56:41.422Z",
   "bookingCounts": {
     "total": 3802,
     "inCustody": 239,
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3449
+      "count": 3452
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26524.81,
+    "mean": 26553.06,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2490
+    "count": 2493
   },
   "stay": {
     "mean": 21.6,
@@ -303,16 +303,16 @@
       "count": 7
     },
     {
+      "category": "Motor Vehicle Theft",
+      "medianBail": 50000,
+      "meanBail": 56875,
+      "count": 8
+    },
+    {
       "category": "Theft (1st Degree)",
       "medianBail": 50000,
       "meanBail": 45545.45,
       "count": 11
-    },
-    {
-      "category": "Motor Vehicle Theft",
-      "medianBail": 50000,
-      "meanBail": 57857.14,
-      "count": 7
     },
     {
       "category": "Witness Tampering",
@@ -345,16 +345,16 @@
       "count": 12
     },
     {
+      "category": "Burglary (2nd Degree)",
+      "medianBail": 25000,
+      "meanBail": 35046.88,
+      "count": 32
+    },
+    {
       "category": "Burglary (1st Degree)",
       "medianBail": 25000,
       "meanBail": 73888.89,
       "count": 9
-    },
-    {
-      "category": "Burglary (2nd Degree)",
-      "medianBail": 20000,
-      "meanBail": 34564.52,
-      "count": 31
     },
     {
       "category": "Fugitive from Justice",
@@ -423,6 +423,12 @@
       "count": 4
     },
     {
+      "category": "Malicious Mischief",
+      "medianBail": 5500,
+      "meanBail": 10205.88,
+      "count": 34
+    },
+    {
       "category": "DUI",
       "medianBail": 5000,
       "meanBail": 16851.29,
@@ -439,12 +445,6 @@
       "medianBail": 5000,
       "meanBail": 42073.09,
       "count": 223
-    },
-    {
-      "category": "Malicious Mischief",
-      "medianBail": 5000,
-      "meanBail": 9000,
-      "count": 33
     },
     {
       "category": "Hit and Run",
@@ -569,6 +569,9 @@
   ],
   "chargesByRace": {
     "Unknown": {
+      "Motor Vehicle Theft": 3,
+      "Burglary (2nd Degree)": 4,
+      "Malicious Mischief": 13,
       "DUI": 122,
       "Domestic Violence": 102,
       "Driving While License Suspended": 51,
@@ -587,7 +590,6 @@
       "Child Exploitation / CSAM": 4,
       "Child Sex Offense": 5,
       "Criminal Trespass": 17,
-      "Malicious Mischief": 12,
       "Obstruction": 19,
       "Theft (3rd Degree)": 15,
       "Trafficking Stolen Property": 1,
@@ -602,7 +604,6 @@
       "Local / Tribal Code": 6,
       "Reckless Driving": 8,
       "Burglary (1st Degree)": 3,
-      "Burglary (2nd Degree)": 3,
       "Attempt to Elude": 8,
       "Theft (1st Degree)": 2,
       "Incest": 1,
@@ -614,7 +615,6 @@
       "Homicide": 2,
       "Criminal Impersonation": 1,
       "Kidnapping / Unlawful Imprisonment": 2,
-      "Motor Vehicle Theft": 2,
       "PR / Bail Revocation": 1,
       "Failure to Comply (Sentence)": 1,
       "Public Order": 1
@@ -819,6 +819,9 @@
   },
   "chargesBySex": {
     "Unknown": {
+      "Motor Vehicle Theft": 3,
+      "Burglary (2nd Degree)": 4,
+      "Malicious Mischief": 12,
       "DUI": 95,
       "Domestic Violence": 79,
       "Driving While License Suspended": 32,
@@ -835,7 +838,6 @@
       "Failure to Appear": 19,
       "Child Sex Offense": 4,
       "Criminal Trespass": 11,
-      "Malicious Mischief": 11,
       "Obstruction": 18,
       "Protection Order Violation": 11,
       "Theft (3rd Degree)": 12,
@@ -848,7 +850,6 @@
       "Weapons": 6,
       "DOC Warrant": 9,
       "Burglary (1st Degree)": 1,
-      "Burglary (2nd Degree)": 3,
       "Reckless Driving": 6,
       "Attempt to Elude": 7,
       "Theft (1st Degree)": 3,
@@ -861,7 +862,6 @@
       "Ignition Interlock Violation": 5,
       "Homicide": 1,
       "Criminal Impersonation": 1,
-      "Motor Vehicle Theft": 2,
       "PR / Bail Revocation": 1,
       "Failure to Comply (Sentence)": 1
     },
@@ -1760,7 +1760,7 @@
     },
     {
       "label": "Property",
-      "count": 803,
+      "count": 804,
       "pct": 13.7
     },
     {
@@ -1802,17 +1802,17 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2522,
+      "count": 2523,
       "pct": 30.2
     },
     {
       "label": "Felony",
-      "count": 1702,
+      "count": 1703,
       "pct": 20.4
     },
     {
       "label": "Unknown",
-      "count": 1311,
+      "count": 1312,
       "pct": 15.7
     }
   ],
@@ -1916,7 +1916,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3465,
+      "count": 3468,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -2518,7 +2518,7 @@
         },
         {
           "label": "Property",
-          "count": 74
+          "count": 75
         },
         {
           "label": "Order Violations",
