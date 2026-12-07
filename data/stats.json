@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-07T09:56:01.512Z",
+  "generatedAt": "2026-12-07T10:26:10.191Z",
   "bookingCounts": {
-    "total": 3808,
-    "inCustody": 242,
+    "total": 3809,
+    "inCustody": 243,
     "released": 3566
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2595,
-      "pct": 68.1
+      "count": 2596,
+      "pct": 68.2
     },
     {
       "label": "Female",
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2703,
+      "count": 2704,
       "pct": 71
     },
     {
@@ -36,7 +36,7 @@
     {
       "label": "Black",
       "count": 417,
-      "pct": 11
+      "pct": 10.9
     },
     {
       "label": "Asian / Pacific Islander",
@@ -69,7 +69,7 @@
       },
       {
         "label": "46–55",
-        "count": 570
+        "count": 571
       },
       {
         "label": "56–65",
@@ -92,7 +92,7 @@
     },
     {
       "label": "DUI",
-      "count": 754
+      "count": 755
     },
     {
       "label": "Driving While License Suspended",
@@ -154,7 +154,7 @@
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
-      "count": 433
+      "count": 434
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26528.84,
+    "mean": 26520.22,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2497
+    "count": 2498
   },
   "stay": {
     "mean": 21.6,
@@ -423,16 +423,16 @@
       "count": 4
     },
     {
+      "category": "DUI",
+      "medianBail": 5000,
+      "meanBail": 16817.43,
+      "count": 350
+    },
+    {
       "category": "Other",
       "medianBail": 5000,
       "meanBail": 7878.13,
       "count": 80
-    },
-    {
-      "category": "DUI",
-      "medianBail": 5000,
-      "meanBail": 16851.29,
-      "count": 349
     },
     {
       "category": "Obstruction",
@@ -569,6 +569,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "DUI": 534,
       "Protection Order Violation": 187,
       "Other": 151,
       "Driving While License Suspended": 342,
@@ -585,7 +586,6 @@
       "Possession of Stolen Vehicle": 32,
       "Theft (2nd Degree)": 88,
       "Drug Offense": 289,
-      "DUI": 533,
       "Weapons": 51,
       "Fugitive from Justice": 18,
       "Vehicle Prowling": 17,
@@ -819,6 +819,7 @@
   },
   "chargesBySex": {
     "Male": {
+      "DUI": 495,
       "Protection Order Violation": 187,
       "Other": 160,
       "Motor Vehicle Theft": 24,
@@ -831,7 +832,6 @@
       "Domestic Violence": 525,
       "Obstruction": 130,
       "Criminal Trespass": 192,
-      "DUI": 494,
       "Drug Offense": 270,
       "Resisting Arrest": 72,
       "Theft (2nd Degree)": 69,
@@ -1036,7 +1036,7 @@
   "recidivism": {
     "rate": 17.7,
     "repeatBookerCount": 535,
-    "totalIndividuals": 3019,
+    "totalIndividuals": 3020,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1744,13 +1744,13 @@
     },
     {
       "month": "2026-12",
-      "count": 74
+      "count": 75
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1221,
+      "count": 1222,
       "pct": 20.8
     },
     {
@@ -1802,7 +1802,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2807,
+      "count": 2808,
       "pct": 33.6
     },
     {
@@ -1975,7 +1975,7 @@
     },
     {
       "name": "Port Orchard PD",
-      "count": 434,
+      "count": 435,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1988,7 +1988,7 @@
         },
         {
           "label": "DUI",
-          "count": 32
+          "count": 33
         },
         {
           "label": "Assault",
@@ -2438,7 +2438,7 @@
         },
         {
           "label": "DUI",
-          "count": 83
+          "count": 84
         },
         {
           "label": "Driving While License Suspended",
@@ -2646,7 +2646,7 @@
         },
         {
           "label": "Traffic / DUI",
-          "count": 156
+          "count": 157
         },
         {
           "label": "Violent",
@@ -2790,7 +2790,7 @@
         "avgWeight": 181,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 470
+        "n": 471
       },
       {
         "charge": "Driving While License Suspended",
@@ -3450,12 +3450,12 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3805
+      "count": 3806
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1403,
-    "resolved": 777,
+    "ftaTotal": 1404,
+    "resolved": 778,
     "unresolved": 626,
     "pctResolved": 55.4,
     "topOriginalCharges": [
@@ -3465,7 +3465,7 @@
       },
       {
         "label": "DUI",
-        "count": 158
+        "count": 159
       },
       {
         "label": "Driving While License Suspended",
