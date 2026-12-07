@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T04:57:03.552Z",
+  "generatedAt": "2026-12-07T05:25:56.059Z",
   "bookingCounts": {
-    "total": 3804,
-    "inCustody": 239,
+    "total": 3805,
+    "inCustody": 240,
     "released": 3565
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2592,
+      "count": 2593,
       "pct": 68.1
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2699,
+      "count": 2700,
       "pct": 71
     },
     {
@@ -51,7 +51,7 @@
   ],
   "age": {
     "mean": 38.7,
-    "median": 37.5,
+    "median": 37,
     "min": 18,
     "max": 87,
     "histogram": [
@@ -61,7 +61,7 @@
       },
       {
         "label": "26–35",
-        "count": 1063
+        "count": 1064
       },
       {
         "label": "36–45",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3452
+      "count": 3453
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26549.85,
+    "mean": 26559.25,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2493
+    "count": 2494
   },
   "stay": {
     "mean": 21.6,
@@ -304,9 +304,9 @@
     },
     {
       "category": "Motor Vehicle Theft",
-      "medianBail": 62500,
-      "meanBail": 69375,
-      "count": 8
+      "medianBail": 50000,
+      "meanBail": 67222.22,
+      "count": 9
     },
     {
       "category": "Theft (1st Degree)",
@@ -569,6 +569,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "Motor Vehicle Theft": 26,
       "Harassment": 109,
       "Failure to Appear": 618,
       "Theft (3rd Degree)": 218,
@@ -582,7 +583,6 @@
       "Possession of Stolen Vehicle": 32,
       "Theft (2nd Degree)": 88,
       "Protection Order Violation": 186,
-      "Motor Vehicle Theft": 25,
       "Drug Offense": 289,
       "DUI": 533,
       "Weapons": 51,
@@ -819,6 +819,7 @@
   },
   "chargesBySex": {
     "Male": {
+      "Motor Vehicle Theft": 24,
       "Harassment": 123,
       "Failure to Appear": 568,
       "Theft (3rd Degree)": 173,
@@ -834,7 +835,6 @@
       "Other": 159,
       "Theft (2nd Degree)": 69,
       "Protection Order Violation": 186,
-      "Motor Vehicle Theft": 23,
       "Weapons": 65,
       "Fugitive from Justice": 14,
       "Vehicle Prowling": 20,
@@ -1342,6 +1342,37 @@
         ]
       },
       {
+        "name": "DUKET, JEFFREY RYAN",
+        "count": 5,
+        "bookings": [
+          {
+            "bookingNumber": "2026005297",
+            "firstSeen": "12/06/2026, 21:23:32",
+            "status": "in_custody"
+          },
+          {
+            "bookingNumber": "2026005121",
+            "firstSeen": "11/22/2026, 14:23:12",
+            "status": "released"
+          },
+          {
+            "bookingNumber": "2026003790",
+            "firstSeen": "08/24/2026, 20:50:45",
+            "status": "released"
+          },
+          {
+            "bookingNumber": "2026002810",
+            "firstSeen": "06/22/2026, 07:44:16",
+            "status": "released"
+          },
+          {
+            "bookingNumber": "2026001615",
+            "firstSeen": "04/07/2026, 08:30:22",
+            "status": "released"
+          }
+        ]
+      },
+      {
         "name": "COBB, RYAN BELMONT",
         "count": 5,
         "bookings": [
@@ -1671,32 +1702,6 @@
             "status": "released"
           }
         ]
-      },
-      {
-        "name": "SHERIDAN, DAVID L",
-        "count": 4,
-        "bookings": [
-          {
-            "bookingNumber": "2026005181",
-            "firstSeen": "11/27/2026, 23:53:29",
-            "status": "in_custody"
-          },
-          {
-            "bookingNumber": "2026003218",
-            "firstSeen": "07/16/2026, 23:19:32",
-            "status": "released"
-          },
-          {
-            "bookingNumber": "2026003103",
-            "firstSeen": "07/10/2026, 22:45:47",
-            "status": "released"
-          },
-          {
-            "bookingNumber": "2026002135",
-            "firstSeen": "05/08/2026, 21:04:18",
-            "status": "released"
-          }
-        ]
       }
     ]
   },
@@ -1739,7 +1744,7 @@
     },
     {
       "month": "2026-12",
-      "count": 70
+      "count": 71
     }
   ],
   "crimeTypes": [
@@ -1760,8 +1765,8 @@
     },
     {
       "label": "Property",
-      "count": 805,
-      "pct": 13.7
+      "count": 806,
+      "pct": 13.8
     },
     {
       "label": "Other",
@@ -1812,7 +1817,7 @@
     },
     {
       "label": "Unknown",
-      "count": 1312,
+      "count": 1313,
       "pct": 15.7
     }
   ],
@@ -1916,7 +1921,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3468,
+      "count": 3469,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -2559,7 +2564,7 @@
         },
         {
           "label": "Property",
-          "count": 203
+          "count": 204
         },
         {
           "label": "Other",
@@ -2977,18 +2982,18 @@
         "n": 25
       },
       {
+        "charge": "Motor Vehicle Theft",
+        "avgWeight": 187,
+        "avgHeight": "5'9\"",
+        "topRace": "White",
+        "n": 24
+      },
+      {
         "charge": "Residential Burglary",
         "avgWeight": 188,
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 24
-      },
-      {
-        "charge": "Motor Vehicle Theft",
-        "avgWeight": 186,
-        "avgHeight": "5'9\"",
-        "topRace": "White",
-        "n": 23
       },
       {
         "charge": "Possession of Stolen Property",
@@ -3445,7 +3450,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3801
+      "count": 3802
     }
   ],
   "ftaOriginalCharges": {
