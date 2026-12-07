@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T12:55:58.381Z",
+  "generatedAt": "2026-12-07T13:26:10.107Z",
   "bookingCounts": {
-    "total": 3809,
-    "inCustody": 242,
+    "total": 3810,
+    "inCustody": 243,
     "released": 3567
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2596,
+      "count": 2597,
       "pct": 68.2
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2704,
+      "count": 2705,
       "pct": 71
     },
     {
@@ -51,7 +51,7 @@
   ],
   "age": {
     "mean": 38.7,
-    "median": 37,
+    "median": 37.5,
     "min": 18,
     "max": 87,
     "histogram": [
@@ -69,7 +69,7 @@
       },
       {
         "label": "46–55",
-        "count": 571
+        "count": 572
       },
       {
         "label": "56–65",
@@ -88,7 +88,7 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 787
+      "count": 788
     },
     {
       "label": "DUI",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2625
+      "count": 2627
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26520.22,
+    "mean": 26500.21,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2498
+    "count": 2500
   },
   "stay": {
     "mean": 21.6,
@@ -507,16 +507,16 @@
       "count": 10
     },
     {
+      "category": "Failure to Appear",
+      "medianBail": 2500,
+      "meanBail": 8204.79,
+      "count": 422
+    },
+    {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
       "meanBail": 3640.93,
       "count": 270
-    },
-    {
-      "category": "Failure to Appear",
-      "medianBail": 2500,
-      "meanBail": 8236.71,
-      "count": 420
     },
     {
       "category": "Theft (3rd Degree)",
@@ -569,11 +569,11 @@
   ],
   "chargesByRace": {
     "White": {
+      "Failure to Appear": 620,
       "DUI": 534,
       "Protection Order Violation": 187,
       "Other": 151,
       "Driving While License Suspended": 342,
-      "Failure to Appear": 619,
       "Motor Vehicle Theft": 26,
       "Harassment": 109,
       "Theft (3rd Degree)": 218,
@@ -819,12 +819,12 @@
   },
   "chargesBySex": {
     "Male": {
+      "Failure to Appear": 569,
       "DUI": 495,
       "Protection Order Violation": 187,
       "Other": 160,
       "Motor Vehicle Theft": 24,
       "Harassment": 123,
-      "Failure to Appear": 568,
       "Theft (3rd Degree)": 173,
       "Assault": 204,
       "Driving While License Suspended": 350,
@@ -1036,7 +1036,7 @@
   "recidivism": {
     "rate": 17.7,
     "repeatBookerCount": 535,
-    "totalIndividuals": 3020,
+    "totalIndividuals": 3021,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1744,7 +1744,7 @@
     },
     {
       "month": "2026-12",
-      "count": 75
+      "count": 76
     }
   ],
   "crimeTypes": [
@@ -1760,8 +1760,8 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1099,
-      "pct": 18.7
+      "count": 1100,
+      "pct": 18.8
     },
     {
       "label": "Property",
@@ -1802,7 +1802,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2808,
+      "count": 2810,
       "pct": 33.6
     },
     {
@@ -1948,12 +1948,12 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2625,
+      "count": 2627,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
           "label": "Failure to Appear",
-          "count": 373
+          "count": 375
         },
         {
           "label": "Domestic Violence",
@@ -2430,7 +2430,7 @@
       "topCharges": [
         {
           "label": "Failure to Appear",
-          "count": 131
+          "count": 132
         },
         {
           "label": "Domestic Violence",
@@ -2642,7 +2642,7 @@
       "crimeTypes": [
         {
           "label": "Court / Supervision",
-          "count": 171
+          "count": 172
         },
         {
           "label": "Traffic / DUI",
@@ -2776,7 +2776,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 565
+        "n": 566
       },
       {
         "charge": "Domestic Violence",
@@ -3450,13 +3450,13 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3806
+      "count": 3807
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1404,
+    "ftaTotal": 1405,
     "resolved": 778,
-    "unresolved": 626,
+    "unresolved": 627,
     "pctResolved": 55.4,
     "topOriginalCharges": [
       {
