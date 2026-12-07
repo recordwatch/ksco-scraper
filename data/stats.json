@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:25:53.409Z",
+  "generatedAt": "2026-12-07T14:56:07.892Z",
   "bookingCounts": {
     "total": 3810,
     "inCustody": 243,
@@ -84,11 +84,11 @@
   "topCharges": [
     {
       "label": "Domestic Violence",
-      "count": 817
+      "count": 818
     },
     {
       "label": "Failure to Appear",
-      "count": 788
+      "count": 787
     },
     {
       "label": "DUI",
@@ -423,6 +423,12 @@
       "count": 4
     },
     {
+      "category": "Domestic Violence",
+      "medianBail": 5000,
+      "meanBail": 41712.44,
+      "count": 225
+    },
+    {
       "category": "DUI",
       "medianBail": 5000,
       "meanBail": 16817.43,
@@ -439,12 +445,6 @@
       "medianBail": 5000,
       "meanBail": 5147.73,
       "count": 44
-    },
-    {
-      "category": "Domestic Violence",
-      "medianBail": 5000,
-      "meanBail": 42073.09,
-      "count": 223
     },
     {
       "category": "Malicious Mischief",
@@ -507,16 +507,16 @@
       "count": 10
     },
     {
-      "category": "Failure to Appear",
-      "medianBail": 2500,
-      "meanBail": 8204.79,
-      "count": 422
-    },
-    {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
       "meanBail": 3640.93,
       "count": 270
+    },
+    {
+      "category": "Failure to Appear",
+      "medianBail": 2500,
+      "meanBail": 8236.71,
+      "count": 420
     },
     {
       "category": "Theft (3rd Degree)",
@@ -569,15 +569,15 @@
   ],
   "chargesByRace": {
     "White": {
-      "Failure to Appear": 620,
+      "Domestic Violence": 575,
       "DUI": 534,
       "Protection Order Violation": 187,
       "Other": 151,
       "Driving While License Suspended": 342,
+      "Failure to Appear": 619,
       "Motor Vehicle Theft": 26,
       "Harassment": 109,
       "Theft (3rd Degree)": 218,
-      "Domestic Violence": 574,
       "Assault": 180,
       "DOC Warrant": 172,
       "Making False Statements": 65,
@@ -819,17 +819,17 @@
   },
   "chargesBySex": {
     "Male": {
-      "Failure to Appear": 569,
+      "Domestic Violence": 526,
       "DUI": 495,
       "Protection Order Violation": 187,
       "Other": 160,
       "Motor Vehicle Theft": 24,
       "Harassment": 123,
+      "Failure to Appear": 568,
       "Theft (3rd Degree)": 173,
       "Assault": 204,
       "Driving While License Suspended": 350,
       "Making False Statements": 62,
-      "Domestic Violence": 525,
       "Obstruction": 131,
       "Criminal Trespass": 193,
       "Drug Offense": 270,
@@ -1755,13 +1755,13 @@
     },
     {
       "label": "Violent",
-      "count": 1106,
+      "count": 1107,
       "pct": 18.9
     },
     {
       "label": "Court / Supervision",
-      "count": 1100,
-      "pct": 18.8
+      "count": 1099,
+      "pct": 18.7
     },
     {
       "label": "Property",
@@ -1953,11 +1953,11 @@
       "chargeBreakdown": [
         {
           "label": "Failure to Appear",
-          "count": 375
+          "count": 373
         },
         {
           "label": "Domestic Violence",
-          "count": 290
+          "count": 292
         },
         {
           "label": "Driving While License Suspended",
@@ -2430,11 +2430,11 @@
       "topCharges": [
         {
           "label": "Failure to Appear",
-          "count": 132
+          "count": 131
         },
         {
           "label": "Domestic Violence",
-          "count": 110
+          "count": 111
         },
         {
           "label": "DUI",
@@ -2642,7 +2642,7 @@
       "crimeTypes": [
         {
           "label": "Court / Supervision",
-          "count": 172
+          "count": 171
         },
         {
           "label": "Traffic / DUI",
@@ -2650,7 +2650,7 @@
         },
         {
           "label": "Violent",
-          "count": 150
+          "count": 151
         },
         {
           "label": "Property",
@@ -2776,14 +2776,14 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 566
+        "n": 565
       },
       {
         "charge": "Domestic Violence",
         "avgWeight": 189,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 513
+        "n": 514
       },
       {
         "charge": "DUI",
@@ -3455,13 +3455,13 @@
   ],
   "ftaOriginalCharges": {
     "ftaTotal": 1405,
-    "resolved": 778,
-    "unresolved": 627,
+    "resolved": 779,
+    "unresolved": 626,
     "pctResolved": 55.4,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
-        "count": 222
+        "count": 223
       },
       {
         "label": "DUI",
