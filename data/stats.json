@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-08T19:56:13.260Z",
+  "generatedAt": "2026-12-08T20:26:14.576Z",
   "bookingCounts": {
-    "total": 3839,
-    "inCustody": 241,
+    "total": 3841,
+    "inCustody": 243,
     "released": 3598
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2616,
-      "pct": 68.1
+      "count": 2618,
+      "pct": 68.2
     },
     {
       "label": "Female",
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2727,
+      "count": 2729,
       "pct": 71
     },
     {
@@ -65,7 +65,7 @@
       },
       {
         "label": "36–45",
-        "count": 1144
+        "count": 1145
       },
       {
         "label": "46–55",
@@ -73,7 +73,7 @@
       },
       {
         "label": "56–65",
-        "count": 276
+        "count": 277
       },
       {
         "label": "65+",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3488
+      "count": 3491
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,7 +186,7 @@
     }
   ],
   "bail": {
-    "mean": 26454.47,
+    "mean": 26458.44,
     "median": 5000,
     "min": 50,
     "max": 4000000,
@@ -309,16 +309,16 @@
       "count": 8
     },
     {
-      "category": "Theft (1st Degree)",
-      "medianBail": 50000,
-      "meanBail": 45545.45,
-      "count": 11
-    },
-    {
       "category": "Witness Tampering",
       "medianBail": 50000,
       "meanBail": 50000,
       "count": 1
+    },
+    {
+      "category": "Theft (1st Degree)",
+      "medianBail": 37500,
+      "meanBail": 43000,
+      "count": 12
     },
     {
       "category": "Sex Offense",
@@ -431,8 +431,8 @@
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 16698.58,
-      "count": 353
+      "meanBail": 16731.82,
+      "count": 352
     },
     {
       "category": "Other",
@@ -569,6 +569,9 @@
   ],
   "chargesByRace": {
     "White": {
+      "Theft (1st Degree)": 25,
+      "Malicious Mischief": 61,
+      "Burglary (2nd Degree)": 62,
       "Community Custody Violation": 26,
       "PR / Bail Revocation": 21,
       "Failure to Appear": 625,
@@ -595,13 +598,10 @@
       "Obstruction": 133,
       "Fugitive from Justice": 18,
       "Vehicle Prowling": 17,
-      "Malicious Mischief": 60,
       "Assault (Child)": 8,
-      "Burglary (2nd Degree)": 61,
       "Possession of Stolen Property": 22,
       "Interference with DV Reporting": 31,
       "Hit and Run": 71,
-      "Theft (1st Degree)": 24,
       "Robbery": 18,
       "Burglary Tools": 9,
       "Public Order": 11,
@@ -819,6 +819,9 @@
   },
   "chargesBySex": {
     "Male": {
+      "Theft (1st Degree)": 24,
+      "Malicious Mischief": 73,
+      "Burglary (2nd Degree)": 57,
       "Community Custody Violation": 28,
       "PR / Bail Revocation": 21,
       "Failure to Appear": 573,
@@ -835,7 +838,6 @@
       "Robbery": 24,
       "Failure to Comply (Sentence)": 57,
       "DOC Warrant": 180,
-      "Malicious Mischief": 72,
       "Protection Order Violation": 187,
       "Motor Vehicle Theft": 24,
       "Assault": 205,
@@ -846,7 +848,6 @@
       "Fugitive from Justice": 14,
       "Vehicle Prowling": 20,
       "Assault (Child)": 7,
-      "Burglary (2nd Degree)": 56,
       "Possession of Stolen Property": 23,
       "Local / Tribal Code": 48,
       "Interference with DV Reporting": 30,
@@ -866,7 +867,6 @@
       "Witness Tampering": 8,
       "Sex Offense": 25,
       "Indecent Exposure": 17,
-      "Theft (1st Degree)": 23,
       "Possession of Stolen Vehicle": 29,
       "Residential Burglary": 24,
       "Tampering with Evidence": 4,
@@ -1036,7 +1036,7 @@
   "recidivism": {
     "rate": 17.8,
     "repeatBookerCount": 542,
-    "totalIndividuals": 3041,
+    "totalIndividuals": 3043,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1744,7 +1744,7 @@
     },
     {
       "month": "2026-12",
-      "count": 105
+      "count": 107
     }
   ],
   "crimeTypes": [
@@ -1765,8 +1765,8 @@
     },
     {
       "label": "Property",
-      "count": 812,
-      "pct": 13.7
+      "count": 813,
+      "pct": 13.8
     },
     {
       "label": "Other",
@@ -1807,12 +1807,12 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2552,
+      "count": 2553,
       "pct": 30.3
     },
     {
       "label": "Felony",
-      "count": 1712,
+      "count": 1714,
       "pct": 20.3
     },
     {
@@ -1921,7 +1921,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3504,
+      "count": 3507,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -2609,7 +2609,7 @@
         },
         {
           "label": "Property",
-          "count": 298
+          "count": 299
         },
         {
           "label": "Other",
@@ -2885,10 +2885,10 @@
       },
       {
         "charge": "Malicious Mischief",
-        "avgWeight": 188,
+        "avgWeight": 187,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 70
+        "n": 71
       },
       {
         "charge": "Theft (2nd Degree)",
@@ -2912,18 +2912,18 @@
         "n": 61
       },
       {
+        "charge": "Burglary (2nd Degree)",
+        "avgWeight": 171,
+        "avgHeight": "5'10\"",
+        "topRace": "White",
+        "n": 57
+      },
+      {
         "charge": "Failure to Comply (Sentence)",
         "avgWeight": 194,
         "avgHeight": "5'11\"",
         "topRace": "White",
         "n": 57
-      },
-      {
-        "charge": "Burglary (2nd Degree)",
-        "avgWeight": 172,
-        "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 56
       },
       {
         "charge": "Local / Tribal Code",
@@ -2982,6 +2982,13 @@
         "n": 25
       },
       {
+        "charge": "Theft (1st Degree)",
+        "avgWeight": 181,
+        "avgHeight": "5'9\"",
+        "topRace": "White",
+        "n": 24
+      },
+      {
         "charge": "Robbery",
         "avgWeight": 185,
         "avgHeight": "5'10\"",
@@ -3013,13 +3020,6 @@
         "charge": "Sex Offense",
         "avgWeight": 186,
         "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 23
-      },
-      {
-        "charge": "Theft (1st Degree)",
-        "avgWeight": 183,
-        "avgHeight": "5'9\"",
         "topRace": "White",
         "n": 23
       },
@@ -3450,7 +3450,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3836
+      "count": 3838
     }
   ],
   "ftaOriginalCharges": {
