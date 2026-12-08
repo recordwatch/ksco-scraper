@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T22:26:04.154Z",
+  "generatedAt": "2026-12-08T22:55:56.076Z",
   "bookingCounts": {
-    "total": 3843,
-    "inCustody": 244,
+    "total": 3844,
+    "inCustody": 245,
     "released": 3599
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2620,
+      "count": 2621,
       "pct": 68.2
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2730,
+      "count": 2731,
       "pct": 71
     },
     {
@@ -61,7 +61,7 @@
       },
       {
         "label": "26–35",
-        "count": 1078
+        "count": 1079
       },
       {
         "label": "36–45",
@@ -84,7 +84,7 @@
   "topCharges": [
     {
       "label": "Domestic Violence",
-      "count": 826
+      "count": 827
     },
     {
       "label": "Failure to Appear",
@@ -96,7 +96,7 @@
     },
     {
       "label": "Driving While License Suspended",
-      "count": 484
+      "count": 485
     },
     {
       "label": "Drug Offense",
@@ -136,7 +136,7 @@
     },
     {
       "label": "Ignition Interlock Violation",
-      "count": 115
+      "count": 116
     },
     {
       "label": "Theft (2nd Degree)",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3491
+      "count": 3494
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26402.9,
+    "mean": 26392.84,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2525
+    "count": 2526
   },
   "stay": {
     "mean": 21.6,
@@ -423,6 +423,12 @@
       "count": 12
     },
     {
+      "category": "Domestic Violence",
+      "medianBail": 5000,
+      "meanBail": 37676.11,
+      "count": 226
+    },
+    {
       "category": "DUI",
       "medianBail": 5000,
       "meanBail": 16731.82,
@@ -445,12 +451,6 @@
       "medianBail": 5000,
       "meanBail": 5361.11,
       "count": 18
-    },
-    {
-      "category": "Domestic Violence",
-      "medianBail": 5000,
-      "meanBail": 37839.11,
-      "count": 225
     },
     {
       "category": "Malicious Mischief",
@@ -569,6 +569,9 @@
   ],
   "chargesByRace": {
     "White": {
+      "Ignition Interlock Violation": 90,
+      "Driving While License Suspended": 346,
+      "Domestic Violence": 582,
       "Theft (1st Degree)": 25,
       "Malicious Mischief": 61,
       "Burglary (2nd Degree)": 62,
@@ -580,10 +583,7 @@
       "Making False Statements": 66,
       "Harassment": 110,
       "Theft (3rd Degree)": 221,
-      "Ignition Interlock Violation": 89,
-      "Driving While License Suspended": 345,
       "Protection Order Violation": 189,
-      "Domestic Violence": 581,
       "Criminal Trespass": 196,
       "Reckless Driving": 32,
       "Failure to Comply (Sentence)": 52,
@@ -819,6 +819,9 @@
   },
   "chargesBySex": {
     "Male": {
+      "Ignition Interlock Violation": 92,
+      "Driving While License Suspended": 354,
+      "Domestic Violence": 532,
       "PR / Bail Revocation": 22,
       "Local / Tribal Code": 49,
       "Theft (1st Degree)": 24,
@@ -831,9 +834,6 @@
       "Making False Statements": 63,
       "Harassment": 124,
       "Theft (3rd Degree)": 176,
-      "Ignition Interlock Violation": 91,
-      "Driving While License Suspended": 353,
-      "Domestic Violence": 531,
       "Criminal Trespass": 195,
       "Reckless Driving": 33,
       "Robbery": 24,
@@ -1036,7 +1036,7 @@
   "recidivism": {
     "rate": 17.8,
     "repeatBookerCount": 543,
-    "totalIndividuals": 3043,
+    "totalIndividuals": 3044,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1749,18 +1749,18 @@
     },
     {
       "month": "2026-12",
-      "count": 109
+      "count": 110
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1233,
+      "count": 1234,
       "pct": 20.9
     },
     {
       "label": "Violent",
-      "count": 1116,
+      "count": 1117,
       "pct": 18.9
     },
     {
@@ -1771,7 +1771,7 @@
     {
       "label": "Property",
       "count": 813,
-      "pct": 13.8
+      "pct": 13.7
     },
     {
       "label": "Other",
@@ -1807,7 +1807,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2837,
+      "count": 2840,
       "pct": 33.7
     },
     {
@@ -1926,12 +1926,12 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3507,
+      "count": 3510,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
           "label": "Domestic Violence",
-          "count": 611
+          "count": 612
         },
         {
           "label": "Failure to Appear",
@@ -1943,7 +1943,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 228
+          "count": 229
         },
         {
           "label": "Assault",
@@ -2397,7 +2397,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 152
+          "count": 153
         },
         {
           "label": "Drug Offense",
@@ -2414,7 +2414,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 258
+          "count": 259
         },
         {
           "label": "DUI",
@@ -2557,7 +2557,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 353
+          "count": 354
         },
         {
           "label": "Court / Supervision",
@@ -2610,7 +2610,7 @@
         },
         {
           "label": "Violent",
-          "count": 328
+          "count": 329
         },
         {
           "label": "Property",
@@ -2788,7 +2788,7 @@
         "avgWeight": 189,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 519
+        "n": 520
       },
       {
         "charge": "DUI",
@@ -3455,18 +3455,18 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3840
+      "count": 3841
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1420,
-    "resolved": 787,
+    "ftaTotal": 1421,
+    "resolved": 788,
     "unresolved": 633,
-    "pctResolved": 55.4,
+    "pctResolved": 55.5,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
-        "count": 224
+        "count": 225
       },
       {
         "label": "DUI",
