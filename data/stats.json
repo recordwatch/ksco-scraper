@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T17:56:12.294Z",
+  "generatedAt": "2026-12-08T18:26:14.399Z",
   "bookingCounts": {
-    "total": 3837,
+    "total": 3838,
     "inCustody": 241,
-    "released": 3596
+    "released": 3597
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2614,
+      "count": 2615,
       "pct": 68.1
     },
     {
@@ -19,13 +19,13 @@
     {
       "label": "Unknown",
       "count": 355,
-      "pct": 9.3
+      "pct": 9.2
     }
   ],
   "race": [
     {
       "label": "White",
-      "count": 2725,
+      "count": 2726,
       "pct": 71
     },
     {
@@ -61,7 +61,7 @@
       },
       {
         "label": "26–35",
-        "count": 1076
+        "count": 1077
       },
       {
         "label": "36–45",
@@ -88,7 +88,7 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 794
+      "count": 795
     },
     {
       "label": "DUI",
@@ -132,7 +132,7 @@
     },
     {
       "label": "Harassment",
-      "count": 157
+      "count": 156
     },
     {
       "label": "Ignition Interlock Violation",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3486
+      "count": 3487
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -154,7 +154,7 @@
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
-      "count": 437
+      "count": 438
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
@@ -186,22 +186,22 @@
     }
   ],
   "bail": {
-    "mean": 26433.71,
+    "mean": 26416.73,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2522
+    "count": 2524
   },
   "stay": {
     "mean": 21.6,
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3590,
+    "count": 3591,
     "histogram": [
       {
         "label": "< 1 day",
-        "count": 1228
+        "count": 1229
       },
       {
         "label": "1–3 days",
@@ -363,16 +363,16 @@
       "count": 6
     },
     {
+      "category": "Protection Order Violation",
+      "medianBail": 10000,
+      "meanBail": 25207.79,
+      "count": 77
+    },
+    {
       "category": "Theft (2nd Degree)",
       "medianBail": 10000,
       "meanBail": 24704.05,
       "count": 37
-    },
-    {
-      "category": "Protection Order Violation",
-      "medianBail": 10000,
-      "meanBail": 25746.67,
-      "count": 75
     },
     {
       "category": "Assault",
@@ -569,11 +569,12 @@
   ],
   "chargesByRace": {
     "White": {
-      "Failure to Appear": 625,
+      "PR / Bail Revocation": 21,
+      "Failure to Appear": 626,
       "DUI": 538,
       "Other": 153,
       "Making False Statements": 66,
-      "Harassment": 111,
+      "Harassment": 110,
       "Theft (3rd Degree)": 221,
       "Ignition Interlock Violation": 89,
       "Driving While License Suspended": 345,
@@ -619,7 +620,6 @@
       "Residential Burglary": 24,
       "Tampering with Evidence": 5,
       "Arson": 11,
-      "PR / Bail Revocation": 20,
       "Stalking": 14,
       "Homicide": 20,
       "Child Exploitation / CSAM": 19,
@@ -819,7 +819,8 @@
   },
   "chargesBySex": {
     "Male": {
-      "Failure to Appear": 573,
+      "PR / Bail Revocation": 21,
+      "Failure to Appear": 574,
       "DUI": 499,
       "Other": 162,
       "Making False Statements": 63,
@@ -870,7 +871,6 @@
       "Residential Burglary": 24,
       "Tampering with Evidence": 4,
       "Arson": 11,
-      "PR / Bail Revocation": 20,
       "Stalking": 16,
       "Homicide": 25,
       "Child Exploitation / CSAM": 20,
@@ -932,7 +932,6 @@
     "Female": {
       "Protection Order Violation": 59,
       "Domestic Violence": 214,
-      "Harassment": 22,
       "Failure to Appear": 202,
       "DUI": 166,
       "Driving While License Suspended": 99,
@@ -952,6 +951,7 @@
       "Theft (2nd Degree)": 35,
       "Assault": 55,
       "Arson": 2,
+      "Harassment": 21,
       "Residential Burglary": 6,
       "Motor Vehicle Theft": 8,
       "Failure to Comply (Sentence)": 10,
@@ -994,7 +994,7 @@
     },
     {
       "label": "Released (Unknown Reason)",
-      "count": 888
+      "count": 889
     },
     {
       "label": "Released",
@@ -1035,7 +1035,7 @@
   ],
   "recidivism": {
     "rate": 17.8,
-    "repeatBookerCount": 541,
+    "repeatBookerCount": 542,
     "totalIndividuals": 3040,
     "repeatBookers": [
       {
@@ -1744,7 +1744,7 @@
     },
     {
       "month": "2026-12",
-      "count": 103
+      "count": 104
     }
   ],
   "crimeTypes": [
@@ -1760,7 +1760,7 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1108,
+      "count": 1110,
       "pct": 18.8
     },
     {
@@ -1775,7 +1775,7 @@
     },
     {
       "label": "Order Violations",
-      "count": 444,
+      "count": 443,
       "pct": 7.5
     },
     {
@@ -1802,7 +1802,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2835,
+      "count": 2836,
       "pct": 33.7
     },
     {
@@ -1817,7 +1817,7 @@
     },
     {
       "label": "Unknown",
-      "count": 1320,
+      "count": 1321,
       "pct": 15.7
     }
   ],
@@ -1921,16 +1921,16 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3502,
+      "count": 3503,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
           "label": "Domestic Violence",
-          "count": 610
+          "count": 611
         },
         {
           "label": "Failure to Appear",
-          "count": 520
+          "count": 521
         },
         {
           "label": "DUI",
@@ -1975,7 +1975,7 @@
     },
     {
       "name": "Port Orchard PD",
-      "count": 438,
+      "count": 439,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -2345,9 +2345,9 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3596,
+    "total": 3597,
     "withBail": 1595,
-    "pct": 44.4
+    "pct": 44.3
   },
   "chargesByAgeGroup": [
     {
@@ -2384,7 +2384,7 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 235
+          "count": 236
         },
         {
           "label": "DUI",
@@ -2527,7 +2527,7 @@
         },
         {
           "label": "Order Violations",
-          "count": 58
+          "count": 57
         },
         {
           "label": "Drug",
@@ -2556,7 +2556,7 @@
         },
         {
           "label": "Court / Supervision",
-          "count": 349
+          "count": 351
         },
         {
           "label": "Violent",
@@ -2776,7 +2776,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 569
+        "n": 570
       },
       {
         "charge": "Domestic Violence",
@@ -3024,16 +3024,16 @@
         "n": 23
       },
       {
+        "charge": "PR / Bail Revocation",
+        "avgWeight": 182,
+        "avgHeight": "5'10\"",
+        "topRace": "White",
+        "n": 21
+      },
+      {
         "charge": "Vehicle Prowling",
         "avgWeight": 193,
         "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 20
-      },
-      {
-        "charge": "PR / Bail Revocation",
-        "avgWeight": 183,
-        "avgHeight": "5'11\"",
         "topRace": "White",
         "n": 20
       },
@@ -3279,10 +3279,10 @@
       },
       {
         "charge": "Harassment",
-        "avgWeight": 146,
+        "avgWeight": 147,
         "avgHeight": "5'5\"",
         "topRace": "White",
-        "n": 21
+        "n": 20
       },
       {
         "charge": "Ignition Interlock Violation",
@@ -3450,13 +3450,13 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3834
+      "count": 3835
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1418,
+    "ftaTotal": 1419,
     "resolved": 786,
-    "unresolved": 632,
+    "unresolved": 633,
     "pctResolved": 55.4,
     "topOriginalCharges": [
       {
