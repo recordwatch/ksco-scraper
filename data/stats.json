@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:26:10.200Z",
+  "generatedAt": "2026-12-08T13:55:57.085Z",
   "bookingCounts": {
     "total": 3834,
     "inCustody": 241,
@@ -119,11 +119,11 @@
       "count": 257
     },
     {
-      "label": "Other",
-      "count": 220
+      "label": "DOC Warrant",
+      "count": 221
     },
     {
-      "label": "DOC Warrant",
+      "label": "Other",
       "count": 220
     },
     {
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26423.1,
+    "mean": 26444.09,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2520
+    "count": 2518
   },
   "stay": {
     "mean": 21.5,
@@ -437,20 +437,8 @@
     {
       "category": "Hit and Run",
       "medianBail": 5000,
-      "meanBail": 23554.88,
+      "meanBail": 23798.78,
       "count": 41
-    },
-    {
-      "category": "Obstruction",
-      "medianBail": 5000,
-      "meanBail": 5147.73,
-      "count": 44
-    },
-    {
-      "category": "Other",
-      "medianBail": 5000,
-      "meanBail": 7842.59,
-      "count": 81
     },
     {
       "category": "Reckless Driving",
@@ -465,6 +453,12 @@
       "count": 224
     },
     {
+      "category": "Other",
+      "medianBail": 5000,
+      "meanBail": 7878.13,
+      "count": 80
+    },
+    {
       "category": "Ignition Interlock Violation",
       "medianBail": 5000,
       "meanBail": 6232.76,
@@ -475,6 +469,12 @@
       "medianBail": 5000,
       "meanBail": 5416.67,
       "count": 6
+    },
+    {
+      "category": "Obstruction",
+      "medianBail": 5000,
+      "meanBail": 5151.16,
+      "count": 43
     },
     {
       "category": "Traffic Violation",
@@ -580,10 +580,9 @@
       "Theft (3rd Degree)": 220,
       "Failure to Comply (Sentence)": 52,
       "Other": 152,
-      "Community Custody Violation": 27,
+      "DOC Warrant": 173,
       "Motor Vehicle Theft": 26,
       "Assault": 181,
-      "DOC Warrant": 172,
       "Making False Statements": 65,
       "Resisting Arrest": 72,
       "Possession of Stolen Vehicle": 32,
@@ -600,6 +599,7 @@
       "Interference with DV Reporting": 31,
       "Hit and Run": 71,
       "Ignition Interlock Violation": 88,
+      "Community Custody Violation": 26,
       "Theft (1st Degree)": 24,
       "Robbery": 18,
       "Burglary Tools": 9,
@@ -829,7 +829,7 @@
       "Failure to Appear": 572,
       "Failure to Comply (Sentence)": 57,
       "Other": 161,
-      "Community Custody Violation": 29,
+      "DOC Warrant": 180,
       "Malicious Mischief": 72,
       "Protection Order Violation": 187,
       "Motor Vehicle Theft": 24,
@@ -843,12 +843,12 @@
       "Fugitive from Justice": 14,
       "Vehicle Prowling": 20,
       "Assault (Child)": 7,
-      "DOC Warrant": 179,
       "Burglary (2nd Degree)": 56,
       "Possession of Stolen Property": 23,
       "Local / Tribal Code": 48,
       "Interference with DV Reporting": 30,
       "Obstruction": 130,
+      "Community Custody Violation": 28,
       "Burglary Tools": 10,
       "Ignition Interlock Violation": 90,
       "Public Order": 8,
@@ -2832,7 +2832,7 @@
         "avgWeight": 182,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 177
+        "n": 178
       },
       {
         "charge": "Theft (3rd Degree)",
@@ -2955,10 +2955,10 @@
       },
       {
         "charge": "Community Custody Violation",
-        "avgWeight": 196,
+        "avgWeight": 197,
         "avgHeight": "5'11\"",
         "topRace": "White",
-        "n": 29
+        "n": 28
       },
       {
         "charge": "Possession of Stolen Vehicle",
