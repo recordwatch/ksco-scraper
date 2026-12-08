@@ -1,10 +1,72 @@
 [
   {
     "type": "BOOKED",
+    "bookingNumber": "2026005336",
+    "name": "SIMMONS, MONTY D",
+    "bookingDate": "",
+    "charges": [],
+    "age": "36",
+    "sex": "M",
+    "race": "W",
+    "height": "600",
+    "weight": "200",
+    "hair": "BRO",
+    "eyes": "HAZ",
+    "inmateId": "50001603",
+    "schedRelease": null,
+    "firstSeen": "12/08/2026, 14:23:36",
+    "releasedAt": null,
+    "status": "in_custody"
+  },
+  {
+    "type": "BOOKED",
     "bookingNumber": "2026005335",
     "name": "COBB, RYAN BELMONT",
     "bookingDate": "",
-    "charges": [],
+    "charges": [
+      {
+        "violation": "NONE - REVOCATION OF PR/BAIL",
+        "cleared": false,
+        "addDesc": null,
+        "clearance": null,
+        "bondBailType": "C/B",
+        "bondAmount": 1000,
+        "cashAmount": null,
+        "courtCase": null,
+        "nextCourtDate": "12/09/2026",
+        "arrestAgency": "SUQUAMISH TRIBAL POLICE DEPARTMENT",
+        "arrestDate": "12/08/2026",
+        "courtType": "SUQ"
+      },
+      {
+        "violation": "STC - 7.14.18",
+        "cleared": false,
+        "addDesc": null,
+        "clearance": null,
+        "bondBailType": "C/B",
+        "bondAmount": 2500,
+        "cashAmount": null,
+        "courtCase": null,
+        "nextCourtDate": "12/09/2026",
+        "arrestAgency": "SUQUAMISH TRIBAL POLICE DEPARTMENT",
+        "arrestDate": "12/08/2026",
+        "courtType": "SUQ"
+      },
+      {
+        "violation": "STC - 7.16.5",
+        "cleared": false,
+        "addDesc": null,
+        "clearance": null,
+        "bondBailType": "C/B",
+        "bondAmount": 2500,
+        "cashAmount": null,
+        "courtCase": null,
+        "nextCourtDate": "12/09/2026",
+        "arrestAgency": "SUQUAMISH TRIBAL POLICE DEPARTMENT",
+        "arrestDate": "12/08/2026",
+        "courtType": "SUQ"
+      }
+    ],
     "age": "36",
     "sex": "M",
     "race": "I",
@@ -560,31 +622,31 @@
     "charges": [
       {
         "violation": "9A.36.041(2) - ASSAULT-4 - DV",
-        "cleared": false,
+        "cleared": true,
         "addDesc": null,
-        "clearance": null,
-        "bondBailType": "NOBD",
+        "clearance": "PR",
+        "bondBailType": "PR",
         "bondAmount": null,
         "cashAmount": null,
         "courtCase": "350444707",
-        "nextCourtDate": null,
+        "nextCourtDate": "01/04/2027",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/07/2026",
-        "courtType": null
+        "courtType": "DS"
       },
       {
         "violation": "9A.76.190(3)(B) - FAILURE TO APPEAR / CONTEMPT OF COURT - MISD",
         "cleared": true,
         "addDesc": "DUI",
-        "clearance": "RL",
-        "bondBailType": "OOC",
+        "clearance": "PR",
+        "bondBailType": "PR",
         "bondAmount": null,
         "cashAmount": null,
         "courtCase": "350414874",
-        "nextCourtDate": null,
+        "nextCourtDate": "01/04/2027",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/08/2026",
-        "courtType": null
+        "courtType": "DS"
       }
     ],
     "age": "32",
@@ -1011,14 +1073,14 @@
       },
       {
         "violation": "7.105.450(1) - PROTECTION ORDER VIOLATION",
-        "cleared": true,
+        "cleared": false,
         "addDesc": null,
-        "clearance": "RL",
-        "bondBailType": "OOC",
-        "bondAmount": null,
+        "clearance": null,
+        "bondBailType": "C/B",
+        "bondAmount": 5000,
         "cashAmount": null,
         "courtCase": "350443765",
-        "nextCourtDate": "12/08/2026",
+        "nextCourtDate": "01/05/2027",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/08/2026",
         "courtType": "DS"
@@ -1374,7 +1436,7 @@
         "bondAmount": 2500,
         "cashAmount": null,
         "courtCase": "350443772",
-        "nextCourtDate": "12/08/2026",
+        "nextCourtDate": "12/10/2026",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "12/07/2026",
         "courtType": "DS"
@@ -1395,14 +1457,14 @@
       },
       {
         "violation": "9A.48.090(2) - MALICIOUS MISCHIEF-3",
-        "cleared": true,
+        "cleared": false,
         "addDesc": null,
-        "clearance": "RL",
-        "bondBailType": "OOC",
-        "bondAmount": null,
+        "clearance": null,
+        "bondBailType": "C/B",
+        "bondAmount": 2500,
         "cashAmount": null,
         "courtCase": "350442960",
-        "nextCourtDate": "12/08/2026",
+        "nextCourtDate": "12/10/2026",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "12/07/2026",
         "courtType": "DS"
@@ -2676,7 +2738,7 @@
         "bondAmount": 15000,
         "cashAmount": null,
         "courtCase": "350444675",
-        "nextCourtDate": "12/08/2026",
+        "nextCourtDate": "12/10/2026",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/04/2026",
         "courtType": "DS"
@@ -2690,7 +2752,7 @@
         "bondAmount": 15000,
         "cashAmount": null,
         "courtCase": "3A0728614",
-        "nextCourtDate": "12/08/2026",
+        "nextCourtDate": "12/10/2026",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/04/2026",
         "courtType": "DS"
@@ -2704,7 +2766,7 @@
         "bondAmount": 15000,
         "cashAmount": null,
         "courtCase": "13312745",
-        "nextCourtDate": "12/08/2026",
+        "nextCourtDate": "12/10/2026",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/04/2026",
         "courtType": "DS"
@@ -19066,7 +19128,7 @@
         "bondAmount": 2500,
         "cashAmount": null,
         "courtCase": "350444071",
-        "nextCourtDate": "12/08/2026",
+        "nextCourtDate": "01/05/2027",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "11/09/2026",
         "courtType": "DS"
@@ -19128,7 +19190,7 @@
         "bondAmount": null,
         "cashAmount": null,
         "courtCase": "350439441",
-        "nextCourtDate": "12/08/2026",
+        "nextCourtDate": "10/15/2026",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "11/06/2026",
         "courtType": "DS"
@@ -20421,9 +20483,9 @@
       },
       {
         "violation": "USM - U.S. MARSHAL HOLD",
-        "cleared": false,
+        "cleared": true,
         "addDesc": null,
-        "clearance": null,
+        "clearance": "EXTRAD",
         "bondBailType": "NOBD",
         "bondAmount": null,
         "cashAmount": null,
@@ -20444,8 +20506,8 @@
     "inmateId": "50005627",
     "schedRelease": "11/24/2026",
     "firstSeen": "11/04/2026, 08:01:49",
-    "releasedAt": null,
-    "status": "in_custody"
+    "releasedAt": "12/08/2026, 14:23:37",
+    "status": "released"
   },
   {
     "type": "BOOKED",
