@@ -322,7 +322,7 @@ export function getReleaseReasonBreakdown(log) {
 
 /**
  * Recidivism: individuals booked more than once (matched by normalized name).
- * Returns { rate, repeatBookers: [{ name, count, bookings }] }
+ * Also computes time-between-arrests for consecutive bookings.
  */
 export function getRecidivism(log) {
   const byName = {};
@@ -332,26 +332,95 @@ export function getRecidivism(log) {
     if (!byName[name]) byName[name] = [];
     byName[name].push({
       bookingNumber: entry.bookingNumber,
+      bookingDate: entry.bookingDate,
       firstSeen: entry.firstSeen,
+      releasedAt: entry.releasedAt,
       status: entry.status,
     });
   });
 
+  // Gap between consecutive bookings: releasedAt[i] → bookingDate[i+1], in days
+  function computeGaps(bookings) {
+    const sorted = [...bookings].sort((a, b) => {
+      const da = new Date(a.bookingDate || a.firstSeen);
+      const db = new Date(b.bookingDate || b.firstSeen);
+      return da - db;
+    });
+    // Dedupe by bookingNumber
+    const seen = new Set();
+    const uniq = sorted.filter(b => {
+      if (!b.bookingNumber || seen.has(b.bookingNumber)) return false;
+      seen.add(b.bookingNumber);
+      return true;
+    });
+    const gaps = [];
+    for (let i = 1; i < uniq.length; i++) {
+      const prev = uniq[i - 1];
+      const curr = uniq[i];
+      if (!prev.releasedAt || !curr.bookingDate) continue;
+      const released = new Date(prev.releasedAt);
+      const rebooked = new Date(curr.bookingDate);
+      if (isNaN(released) || isNaN(rebooked)) continue;
+      const days = (rebooked - released) / (1000 * 60 * 60 * 24);
+      if (days >= 0) gaps.push(+days.toFixed(1));
+    }
+    return gaps;
+  }
+
   const repeats = Object.entries(byName)
     .filter(([, bookings]) => {
-      // Only count as recidivism if there are multiple distinct booking numbers
       const uniqueBns = new Set(bookings.map(b => b.bookingNumber));
       return uniqueBns.size > 1;
     })
     .sort((a, b) => b[1].length - a[1].length)
-    .map(([name, bookings]) => ({ name, count: bookings.length, bookings }));
+    .map(([name, bookings]) => {
+      const gaps = computeGaps(bookings);
+      const avgDaysFree = gaps.length
+        ? +(gaps.reduce((s, g) => s + g, 0) / gaps.length).toFixed(1)
+        : null;
+      return { name, count: bookings.length, avgDaysFree };
+    });
+
+  // Aggregate all gaps for distribution
+  const allGaps = Object.values(byName).flatMap(bookings => {
+    const uniqueBns = new Set(bookings.map(b => b.bookingNumber));
+    return uniqueBns.size > 1 ? computeGaps(bookings) : [];
+  });
+
+  const dist = [
+    { label: '< 1 week',    max: 7,   count: 0 },
+    { label: '1–4 weeks',   max: 30,  count: 0 },
+    { label: '1–3 months',  max: 90,  count: 0 },
+    { label: '3–6 months',  max: 180, count: 0 },
+    { label: '6+ months',   max: Infinity, count: 0 },
+  ];
+  allGaps.forEach(d => {
+    const bucket = dist.find(b => d < b.max);
+    if (bucket) bucket.count++;
+  });
+
+  const avgDaysFree = allGaps.length
+    ? +(allGaps.reduce((s, g) => s + g, 0) / allGaps.length).toFixed(1)
+    : null;
+  const medDaysFree = allGaps.length
+    ? (() => { const s = [...allGaps].sort((a,b)=>a-b); const m = Math.floor(s.length/2); return s.length%2 ? s[m] : +((s[m-1]+s[m])/2).toFixed(1); })()
+    : null;
 
   const totalIndividuals = Object.keys(byName).length;
   const rate = totalIndividuals > 0
     ? +((repeats.length / totalIndividuals) * 100).toFixed(1)
     : 0;
 
-  return { rate, repeatBookerCount: repeats.length, totalIndividuals, repeatBookers: repeats.slice(0, 20) };
+  return {
+    rate,
+    repeatBookerCount: repeats.length,
+    totalIndividuals,
+    repeatBookers: repeats.slice(0, 20),
+    timeFreeDistribution: dist,
+    avgDaysFree,
+    medDaysFree,
+    gapCount: allGaps.length,
+  };
 }
 
 /**

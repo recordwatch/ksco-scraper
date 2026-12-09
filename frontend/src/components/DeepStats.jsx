@@ -470,29 +470,57 @@ export default function DeepStats() {
       {/* ════════════════════════════════════════════════════════════════ */}
       <div id="ds-recidivism" className="ds-anchor" />
       <div className="stats-card">
-        <SectionTitle>Repeat Bookers</SectionTitle>
+        <SectionTitle>Recidivism &amp; Re-Arrest</SectionTitle>
         {data.recidivism && (
           <div className="stats-age-meta" style={{ marginBottom: '0.8rem', flexWrap: 'wrap' }}>
             <span>Repeat rate {data.recidivism.rate}%</span>
             <span>{data.recidivism.repeatBookerCount} repeat individuals</span>
             <span>{data.recidivism.totalIndividuals} unique individuals tracked</span>
+            {data.recidivism.avgDaysFree != null && <span>Avg days free before re-arrest: {data.recidivism.avgDaysFree}</span>}
+            {data.recidivism.medDaysFree != null && <span>Median days free: {data.recidivism.medDaysFree}</span>}
+            {data.recidivism.gapCount > 0 && <span>({data.recidivism.gapCount} re-arrest intervals measured)</span>}
           </div>
         )}
-        <p className="stats-card-note">
-          Full recidivism analysis (time between re-arrests, risk scoring) coming soon — requires a longer data history.
-        </p>
+
+        {data.recidivism?.timeFreeDistribution?.some(b => b.count > 0) && (
+          <>
+            <h4 style={{ margin: '0.8rem 0 0.4rem', fontSize: '0.85rem', color: C.muted }}>Time Free Before Re-Arrest</h4>
+            <ResponsiveContainer width="100%" height={160}>
+              <BarChart data={data.recidivism.timeFreeDistribution} layout="vertical" margin={{ left: 10, right: 30 }}>
+                <CartesianGrid strokeDasharray="3 3" stroke={C.grid} horizontal={false} />
+                <XAxis type="number" tick={{ fontSize: 11 }} />
+                <YAxis type="category" dataKey="label" width={80} tick={{ fontSize: 11 }} />
+                <Tooltip formatter={(v) => [v, 'Intervals']} />
+                <Bar dataKey="count" radius={[0,3,3,0]}>
+                  {data.recidivism.timeFreeDistribution.map((b, i) => (
+                    <Cell key={i} fill={[C.red, C.rust, C.muted, '#6a8a2a', '#4a7a4a'][i % 5]} />
+                  ))}
+                </Bar>
+              </BarChart>
+            </ResponsiveContainer>
+          </>
+        )}
+
         {data.recidivism?.repeatBookers?.length
-          ? <table className="stats-table">
-              <thead><tr>
-                <th>Name</th>
-                <th style={{ textAlign: 'right' }}>Bookings</th>
-              </tr></thead>
-              <tbody>
-                {data.recidivism.repeatBookers.map(r => (
-                  <tr key={r.name}><td>{r.name}</td><td className="stats-table-num">{r.count}</td></tr>
-                ))}
-              </tbody>
-            </table>
+          ? <>
+              <h4 style={{ margin: '0.8rem 0 0.4rem', fontSize: '0.85rem', color: C.muted }}>Top Repeat Bookers</h4>
+              <table className="stats-table">
+                <thead><tr>
+                  <th>Name</th>
+                  <th style={{ textAlign: 'right' }}>Bookings</th>
+                  <th style={{ textAlign: 'right' }}>Avg Days Free</th>
+                </tr></thead>
+                <tbody>
+                  {data.recidivism.repeatBookers.map(r => (
+                    <tr key={r.name}>
+                      <td>{r.name}</td>
+                      <td className="stats-table-num">{r.count}</td>
+                      <td className="stats-table-num">{r.avgDaysFree != null ? r.avgDaysFree : '—'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </>
           : <NoData msg="No repeat bookers detected yet." />
         }
       </div>
