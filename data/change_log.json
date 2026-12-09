@@ -61,7 +61,7 @@
         "bondBailType": "NOBD",
         "bondAmount": null,
         "cashAmount": null,
-        "courtCase": null,
+        "courtCase": "2610004818",
         "nextCourtDate": "01/15/2027",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/09/2026",
@@ -75,7 +75,7 @@
         "bondBailType": "NOBD",
         "bondAmount": null,
         "cashAmount": null,
-        "courtCase": null,
+        "courtCase": "2610004818",
         "nextCourtDate": "01/15/2027",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/09/2026",
@@ -103,9 +103,9 @@
     "charges": [
       {
         "violation": "NONE - REVOCATION OF PR/BAIL",
-        "cleared": false,
+        "cleared": true,
         "addDesc": "PR/BB REVOKE ASLT 4",
-        "clearance": null,
+        "clearance": "POST",
         "bondBailType": "C/B",
         "bondAmount": 1000,
         "cashAmount": null,
@@ -17033,10 +17033,10 @@
         "bondAmount": 10000,
         "cashAmount": null,
         "courtCase": "6A0390295",
-        "nextCourtDate": "12/09/2026",
+        "nextCourtDate": null,
         "arrestAgency": "GIG HARBOR POLICE DEPARTMENT",
         "arrestDate": "11/11/2026",
-        "courtType": "GH"
+        "courtType": null
       },
       {
         "violation": "9A.56.050(2) - THEFT-3",
@@ -17047,10 +17047,10 @@
         "bondAmount": 10000,
         "cashAmount": null,
         "courtCase": "6A0390299",
-        "nextCourtDate": "12/09/2026",
+        "nextCourtDate": null,
         "arrestAgency": "GIG HARBOR POLICE DEPARTMENT",
         "arrestDate": "11/11/2026",
-        "courtType": "GH"
+        "courtType": null
       }
     ],
     "age": "43",
@@ -21995,7 +21995,7 @@
     "hair": "BRO",
     "eyes": "BRO",
     "inmateId": "40229371",
-    "schedRelease": "03/03/2027",
+    "schedRelease": "01/12/2027",
     "firstSeen": "11/02/2026, 22:32:51",
     "releasedAt": null,
     "status": "in_custody"
@@ -110172,13 +110172,13 @@
       {
         "violation": "9A.52.030(2) - BURGLARY-2",
         "cleared": false,
-        "addDesc": "BURG 2 DV",
+        "addDesc": null,
         "clearance": null,
         "bondBailType": "C/B",
         "bondAmount": 10000,
         "cashAmount": null,
         "courtCase": "2610042218",
-        "nextCourtDate": "09/18/2026",
+        "nextCourtDate": "12/11/2026",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "06/20/2026",
         "courtType": "SC"
@@ -110186,7 +110186,7 @@
       {
         "violation": "9A.56.040(2) - THEFT-2 DV",
         "cleared": true,
-        "addDesc": "THEFT 2 DV",
+        "addDesc": null,
         "clearance": "RF",
         "bondBailType": "RF",
         "bondAmount": null,
@@ -110198,18 +110198,18 @@
         "courtType": null
       },
       {
-        "violation": "9A.46.020(2)(A) - HARASSMENT - DV",
-        "cleared": false,
-        "addDesc": null,
-        "clearance": null,
-        "bondBailType": "C/B",
-        "bondAmount": 5000,
+        "violation": "9A.76.190(3)(B) - FAILURE TO APPEAR / CONTEMPT OF COURT - MISD",
+        "cleared": true,
+        "addDesc": "HARASSMENT",
+        "clearance": "CD",
+        "bondBailType": "CD",
+        "bondAmount": null,
         "cashAmount": null,
         "courtCase": "350437560",
-        "nextCourtDate": "08/26/2026",
+        "nextCourtDate": null,
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "07/15/2026",
-        "courtType": "DS"
+        "courtType": null
       }
     ],
     "age": "51",
@@ -110222,8 +110222,14 @@
     "inmateId": "40057098",
     "schedRelease": null,
     "firstSeen": "06/20/2026, 15:43:54",
-    "releasedAt": "08/13/2026, 10:29:18",
-    "status": "released"
+    "releasedAt": null,
+    "status": "in_custody",
+    "releaseReversals": [
+      {
+        "releasedAt": "08/13/2026, 10:29:18",
+        "reversedAt": "12/09/2026, 12:53:34"
+      }
+    ]
   },
   {
     "type": "BOOKED",
