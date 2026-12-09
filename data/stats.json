@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:56:01.696Z",
+  "generatedAt": "2026-12-09T20:26:13.795Z",
   "bookingCounts": {
     "total": 3860,
     "inCustody": 242,
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3506
+      "count": 3508
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26215.78,
+    "mean": 26261.19,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2526
+    "count": 2521
   },
   "stay": {
     "mean": 21.6,
@@ -449,8 +449,8 @@
     {
       "category": "Other",
       "medianBail": 5000,
-      "meanBail": 7878.13,
-      "count": 80
+      "meanBail": 7971.52,
+      "count": 79
     },
     {
       "category": "Hit and Run",
@@ -515,14 +515,14 @@
     {
       "category": "Failure to Appear",
       "medianBail": 2500,
-      "meanBail": 8071.61,
-      "count": 422
+      "meanBail": 8072.97,
+      "count": 421
     },
     {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
-      "meanBail": 3653.61,
-      "count": 277
+      "meanBail": 3652.55,
+      "count": 275
     },
     {
       "category": "Local / Tribal Code",
@@ -533,8 +533,8 @@
     {
       "category": "Theft (3rd Degree)",
       "medianBail": 2500,
-      "meanBail": 4079.44,
-      "count": 124
+      "meanBail": 4104.47,
+      "count": 123
     },
     {
       "category": "Making False Statements",
@@ -570,6 +570,8 @@
   "chargesByRace": {
     "White": {
       "Drug Offense": 291,
+      "Child Exploitation / CSAM": 20,
+      "Sex Offense": 23,
       "PR / Bail Revocation": 22,
       "Burglary (2nd Degree)": 63,
       "Failure to Appear": 629,
@@ -616,13 +618,11 @@
       "Court Hold": 9,
       "Local / Tribal Code": 21,
       "Witness Tampering": 7,
-      "Sex Offense": 22,
       "Indecent Exposure": 12,
       "Residential Burglary": 24,
       "Arson": 11,
       "Stalking": 14,
       "Homicide": 20,
-      "Child Exploitation / CSAM": 19,
       "Probation Violation": 2,
       "Child Sex Offense": 24,
       "Traffic Violation": 6,
@@ -876,6 +876,8 @@
       "Bribery": 1
     },
     "Male": {
+      "Child Exploitation / CSAM": 21,
+      "Sex Offense": 26,
       "PR / Bail Revocation": 23,
       "Driving While License Suspended": 355,
       "Failure to Appear": 576,
@@ -923,14 +925,12 @@
       "Kidnapping / Unlawful Imprisonment": 15,
       "Court Hold": 11,
       "Witness Tampering": 8,
-      "Sex Offense": 25,
       "Indecent Exposure": 17,
       "Possession of Stolen Vehicle": 29,
       "Residential Burglary": 24,
       "Arson": 11,
       "Stalking": 16,
       "Homicide": 25,
-      "Child Exploitation / CSAM": 20,
       "Probation Violation": 2,
       "Child Sex Offense": 26,
       "Incest": 2,
@@ -1255,7 +1255,7 @@
     },
     {
       "label": "Sex Offense",
-      "count": 101,
+      "count": 102,
       "pct": 1.7
     },
     {
@@ -1277,13 +1277,13 @@
     },
     {
       "label": "Felony",
-      "count": 1719,
+      "count": 1720,
       "pct": 20.3
     },
     {
       "label": "Unknown",
-      "count": 1332,
-      "pct": 15.7
+      "count": 1333,
+      "pct": 15.8
     }
   ],
   "avgCharges": {
@@ -1386,7 +1386,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3522,
+      "count": 3524,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1999,11 +1999,11 @@
           "count": 20
         },
         {
-          "label": "Fraud / Identity",
-          "count": 15
+          "label": "Sex Offense",
+          "count": 16
         },
         {
-          "label": "Sex Offense",
+          "label": "Fraud / Identity",
           "count": 15
         },
         {
@@ -2516,7 +2516,7 @@
         "avgWeight": 189,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 522
+        "n": 523
       },
       {
         "charge": "DUI",
@@ -2715,6 +2715,13 @@
         "n": 25
       },
       {
+        "charge": "Sex Offense",
+        "avgWeight": 188,
+        "avgHeight": "5'10\"",
+        "topRace": "White",
+        "n": 24
+      },
+      {
         "charge": "Theft (1st Degree)",
         "avgWeight": 181,
         "avgHeight": "5'9\"",
@@ -2757,22 +2764,15 @@
         "n": 23
       },
       {
-        "charge": "Sex Offense",
-        "avgWeight": 186,
+        "charge": "Child Exploitation / CSAM",
+        "avgWeight": 205,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 23
+        "n": 21
       },
       {
         "charge": "Vehicle Prowling",
         "avgWeight": 193,
-        "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 20
-      },
-      {
-        "charge": "Child Exploitation / CSAM",
-        "avgWeight": 204,
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 20
