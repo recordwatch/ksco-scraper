@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T06:25:41.226Z",
+  "generatedAt": "2026-12-10T06:56:00.117Z",
   "bookingCounts": {
-    "total": 3866,
-    "inCustody": 240,
+    "total": 3867,
+    "inCustody": 241,
     "released": 3626
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2638,
+      "count": 2639,
       "pct": 68.2
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2748,
+      "count": 2749,
       "pct": 71.1
     },
     {
@@ -57,7 +57,7 @@
     "histogram": [
       {
         "label": "18–25",
-        "count": 555
+        "count": 556
       },
       {
         "label": "26–35",
@@ -84,7 +84,7 @@
   "topCharges": [
     {
       "label": "Domestic Violence",
-      "count": 832
+      "count": 833
     },
     {
       "label": "Failure to Appear",
@@ -96,7 +96,7 @@
     },
     {
       "label": "Driving While License Suspended",
-      "count": 489
+      "count": 490
     },
     {
       "label": "Drug Offense",
@@ -162,7 +162,7 @@
     },
     {
       "label": "WASHINGTON STATE PATROL",
-      "count": 301
+      "count": 303
     },
     {
       "label": "GIG HARBOR POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26252.46,
+    "mean": 26238.02,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2525
+    "count": 2527
   },
   "stay": {
     "mean": 21.5,
@@ -423,6 +423,12 @@
       "count": 12
     },
     {
+      "category": "Domestic Violence",
+      "medianBail": 5000,
+      "meanBail": 36490.31,
+      "count": 227
+    },
+    {
       "category": "Other",
       "medianBail": 5000,
       "meanBail": 7896.88,
@@ -439,12 +445,6 @@
       "medianBail": 5000,
       "meanBail": 16689.55,
       "count": 354
-    },
-    {
-      "category": "Domestic Violence",
-      "medianBail": 5000,
-      "meanBail": 36585.4,
-      "count": 226
     },
     {
       "category": "Reckless Driving",
@@ -509,8 +509,8 @@
     {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
-      "meanBail": 3671.86,
-      "count": 279
+      "meanBail": 3662.32,
+      "count": 280
     },
     {
       "category": "Drug Offense",
@@ -569,10 +569,11 @@
   ],
   "chargesByRace": {
     "White": {
+      "Domestic Violence": 588,
+      "Driving While License Suspended": 350,
       "Other": 154,
       "Obstruction": 135,
       "Resisting Arrest": 73,
-      "Driving While License Suspended": 349,
       "Drug Offense": 292,
       "Possession of Stolen Vehicle": 33,
       "Criminal Trespass": 197,
@@ -582,7 +583,6 @@
       "PR / Bail Revocation": 22,
       "Burglary (2nd Degree)": 63,
       "DUI": 541,
-      "Domestic Violence": 587,
       "Harassment": 112,
       "Ignition Interlock Violation": 91,
       "Tampering with Evidence": 6,
@@ -819,10 +819,11 @@
   },
   "chargesBySex": {
     "Male": {
+      "Domestic Violence": 537,
+      "Driving While License Suspended": 358,
       "Other": 163,
       "Obstruction": 132,
       "Resisting Arrest": 74,
-      "Driving While License Suspended": 357,
       "Drug Offense": 272,
       "Possession of Stolen Vehicle": 30,
       "Criminal Trespass": 196,
@@ -831,7 +832,6 @@
       "Sex Offense": 26,
       "PR / Bail Revocation": 23,
       "DUI": 502,
-      "Domestic Violence": 536,
       "Harassment": 126,
       "Ignition Interlock Violation": 93,
       "Tampering with Evidence": 5,
@@ -1036,7 +1036,7 @@
   "recidivism": {
     "rate": 18,
     "repeatBookerCount": 549,
-    "totalIndividuals": 3055,
+    "totalIndividuals": 3056,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1209,18 +1209,18 @@
     },
     {
       "month": "2026-12",
-      "count": 132
+      "count": 133
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1239,
+      "count": 1240,
       "pct": 20.8
     },
     {
       "label": "Violent",
-      "count": 1122,
+      "count": 1123,
       "pct": 18.9
     },
     {
@@ -1267,7 +1267,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2857,
+      "count": 2859,
       "pct": 33.7
     },
     {
@@ -1494,7 +1494,7 @@
     },
     {
       "name": "WASHINGTON STATE PATROL",
-      "count": 301,
+      "count": 303,
       "topCharge": "DUI",
       "chargeBreakdown": [
         {
@@ -1503,7 +1503,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 40
+          "count": 41
         },
         {
           "label": "Hit and Run",
@@ -1824,7 +1824,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 128
+          "count": 129
         },
         {
           "label": "Failure to Appear",
@@ -1832,7 +1832,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 56
+          "count": 57
         },
         {
           "label": "Assault",
@@ -1972,11 +1972,11 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 220
+          "count": 221
         },
         {
           "label": "Violent",
-          "count": 185
+          "count": 186
         },
         {
           "label": "Court / Supervision",
@@ -2245,10 +2245,10 @@
       },
       {
         "charge": "Domestic Violence",
-        "avgWeight": 189,
+        "avgWeight": 188,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 524
+        "n": 525
       },
       {
         "charge": "DUI",
@@ -2259,10 +2259,10 @@
       },
       {
         "charge": "Driving While License Suspended",
-        "avgWeight": 185,
+        "avgWeight": 184,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 349
+        "n": 350
       },
       {
         "charge": "Drug Offense",
@@ -2915,18 +2915,18 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3863
+      "count": 3864
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1429,
-    "resolved": 793,
+    "ftaTotal": 1430,
+    "resolved": 794,
     "unresolved": 636,
     "pctResolved": 55.5,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
-        "count": 226
+        "count": 227
       },
       {
         "label": "DUI",
