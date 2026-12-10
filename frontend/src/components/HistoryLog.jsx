@@ -1,5 +1,5 @@
-import { Link } from 'react-router-dom'
 import { parseDate, newestFirst } from '../dates'
+import { displayName } from '../names'
 
 const UNKNOWN_DATE = 'Date unknown'
 
@@ -10,6 +10,16 @@ function formatDate(dateStr) {
   const day = String(d.getDate()).padStart(2, '0')
   const year = String(d.getFullYear()).slice(-2)
   return `${month}/${day}/${year}`
+}
+
+// "12/09/26" (the grouping key) -> "Wednesday, December 9", as Mason's
+// roster heads each day; the year is added when it isn't this year.
+function dayHeading(key) {
+  const d = parseDate(key.replace(/\/(\d\d)$/, '/20$1'))
+  if (!d) return key
+  const opts = { weekday: 'long', month: 'long', day: 'numeric' }
+  if (d.getFullYear() !== new Date().getFullYear()) opts.year = 'numeric'
+  return d.toLocaleDateString('en-US', opts)
 }
 
 function formatTime(dateStr) {
@@ -83,12 +93,6 @@ export default function HistoryLog({ entries, search = '' }) {
 
   return (
     <div className="history-log">
-      <div className="history-header">
-        <Link to="/" className="back-link">← Main Page</Link>
-        <h2>Booked and Released Log</h2>
-        <p className="history-subtitle">Record of all Bookings and Releases, with newest first</p>
-      </div>
-      
       {sortedDates.map(date => {
         const dayData = grouped[date]
         const bookedCount = dayData.booked.length
@@ -97,20 +101,20 @@ export default function HistoryLog({ entries, search = '' }) {
         if (bookedCount === 0 && releasedCount === 0) return null
         
         return (
-          <div key={date} className="history-day">
-            <div className="history-date">{date}</div>
+          <section key={date} className="history-day">
+            <h2 className="date-label serif">{dayHeading(date)}</h2>
             
             {bookedCount > 0 && (
               <div className="history-section">
-                <div className="history-section-title">BOOKED ({bookedCount})</div>
+                <h3 className="section-label">Booked · {bookedCount}</h3>
                 <ul className="history-list">
                   {dayData.booked.map(entry => (
                     <li key={entry.bookingNumber} className="history-item">
-                      <span className="history-name">{entry.name}</span>
+                      <span className="inmate-name">{displayName(entry.name)}</span>
                       <span className="history-meta">
                         Booked: {formatTime(entry.bookingDate || entry.firstSeen)}
                         {entry.charges && entry.charges.length > 0 && (
-                          <span className="history-charges"> | Charges: {entry.charges.map(c => c.violation).join(', ')}</span>
+                          <span className="history-charges">Charges: {entry.charges.map(c => c.violation).join(', ')}</span>
                         )}
                       </span>
                     </li>
@@ -121,21 +125,21 @@ export default function HistoryLog({ entries, search = '' }) {
 
             {releasedCount > 0 && (
               <div className="history-section">
-                <div className="history-section-title">RELEASED ({releasedCount})</div>
+                <h3 className="section-label released">Released · {releasedCount}</h3>
                 <ul className="history-list">
                   {dayData.released.map(entry => {
                     const timeServed = calculateTimeServed(entry.bookingDate || entry.firstSeen, entry.releasedAt)
                     const reason = getReleaseReason(entry)
                     return (
                       <li key={entry.bookingNumber} className="history-item">
-                        <span className="history-name">{entry.name}</span>
+                        <span className="inmate-name">{displayName(entry.name)}</span>
                         <span className="history-meta">
                           Released: {formatTime(entry.releasedAt)}
                           {timeServed && (
-                            <span className="history-time-served"> | Time served: {timeServed} ({reason})</span>
+                            <span className="history-time-served"> · Time served: {timeServed} ({reason})</span>
                           )}
                           {entry.charges && entry.charges.length > 0 && (
-                            <span className="history-charges"> | Charges: {entry.charges.map(c => c.violation).join(', ')}</span>
+                            <span className="history-charges">Charges: {entry.charges.map(c => c.violation).join(', ')}</span>
                           )}
                         </span>
                       </li>
@@ -144,7 +148,7 @@ export default function HistoryLog({ entries, search = '' }) {
                 </ul>
               </div>
             )}
-          </div>
+          </section>
         )
       })}
     </div>

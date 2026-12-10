@@ -118,7 +118,11 @@ function HistoryPage() {
   return (
     <div className="app">
       <Header />
-      <section className="lede" aria-label="Search">
+      <section className="lede" aria-label="History">
+        <p className="serif">
+          Booked and Released Log
+          <span className="lede-sub">Record of all Bookings and Releases, with newest first</span>
+        </p>
         <label className="sr-only" htmlFor="name-search">Search by name</label>
         <input
           id="name-search"

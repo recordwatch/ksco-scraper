@@ -76,109 +76,20 @@ details.inmate-row[open] .chevron { transform: rotate(180deg); }
   .chevron { position: absolute; top: 22px; right: 8px; }
 }
 
-/* History Log Styles */
-.history-log {
-  background: #1C2024;
-  border: 1px solid #484E54;
-  padding: 1.5rem;
-}
-.history-header {
-  text-align: center;
-  margin-bottom: 2rem;
-  padding-bottom: 1rem;
-  border-bottom: 2px solid #484E54;
-}
-.history-header h2 {
-  font-size: 1.3rem;
-  color: #D8D9D5;
-  margin: 0.5rem 0;
-}
-.history-subtitle {
-  font-size: 0.75rem;
-  color: #7A8A96;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-.back-link {
-  display: inline-block;
-  font-family: 'Playfair Display', serif;
-  font-size: 0.8rem;
-  color: #7A8A96;
-  text-decoration: none;
-  margin-bottom: 0.5rem;
-}
-.back-link:hover { color: #D8D9D5; }
-.back-links { display: flex; gap: 1.25rem; margin-bottom: 0.5rem; }
+/* History log, as Mason's roster page: day headings, Booked / Released
+   labels, ruled rows. Names use the same Cardo box as the booking rows. */
+.section-label { margin: 18px 0 2px; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.section-label.released { color: var(--gold); }
+.history-list { list-style: none; }
+.history-item { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 6px; border-bottom: 1px solid var(--rule); }
+.history-meta { display: block; font-size: 13px; color: var(--muted); }
+.history-time-served { color: var(--gold); }
+.history-charges { display: block; margin-top: 2px; font-size: 14px; color: var(--text); }
 
-.history-day {
-  margin-bottom: 2rem;
-  padding-bottom: 1.5rem;
-  border-bottom: 1px solid #404850;
-}
-.history-day:last-child {
-  border-bottom: none;
-}
-.history-date {
-  font-size: 0.9rem;
-  font-weight: bold;
-  color: #D8D9D5;
-  margin-bottom: 1rem;
-  padding: 0.3rem 0.75rem;
-  background: #181C20;
-  display: inline-block;
-}
-.history-section {
-  margin-bottom: 1.5rem;
-}
-.history-section:last-child {
-  margin-bottom: 0;
-}
-.history-section-title {
-  font-size: 0.7rem;
-  font-weight: bold;
-  color: #5B7FA6;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  margin-bottom: 0.75rem;
-  padding-left: 0.5rem;
-  border-left: 3px solid #5B7FA6;
-}
-.history-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-.history-item {
-  padding: 0.5rem 0.75rem;
-  margin-bottom: 0.5rem;
-  background: #1E2226;
-  border-left: 2px solid #484E54;
-}
-.history-item:hover {
-  background: #252A2E;
-}
-.history-name {
-  display: block;
-  font-family: 'Fake Receipt', monospace;
-  font-size: 1.1rem;
-  color: #D8D9D5;
-  margin-bottom: 0.25rem;
-}
-.history-meta {
-  display: block;
-  font-size: 0.72rem;
-  color: #7A8A96;
-}
-.history-time-served {
-  color: #A8C0D8;
-  font-weight: 500;
-}
-.history-charges {
-  display: block;
-  margin-top: 0.25rem;
-  color: #A8B8C4;
-  font-style: italic;
-}
+/* Small text links (Stats page "Deep Stats" link). */
+.back-link { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; color: var(--muted); margin-bottom: 8px; }
+.back-link:hover { color: var(--gold); }
+.back-links { display: flex; gap: 20px; margin-bottom: 8px; }
 
 /* ── Stats Page ──────────────────────────────────────────────────────────── */
 .stats-page {
