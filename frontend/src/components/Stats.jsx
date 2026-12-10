@@ -81,7 +81,7 @@ function HBar({ data, dataKey = 'count', nameKey = 'label', color = C.rust, colo
           tickLine={false}
         />
         <Tooltip content={<DarkTooltip />} cursor={{ fill: 'rgba(255,255,255,0.04)' }} />
-        <Bar dataKey={dataKey} fill={color} radius={[0, 2, 2, 0]} maxBarSize={20}>
+        <Bar dataKey={dataKey} fill={color} className={colorFn ? undefined : 'bar-main'} radius={[0, 2, 2, 0]} maxBarSize={20}>
           {colorFn && data.map((d, i) => <Cell key={i} fill={colorFn(d)} />)}
         </Bar>
       </BarChart>
@@ -107,7 +107,7 @@ function VBar({ data, dataKey = 'count', nameKey = 'label', colors, color = C.ru
         />
         <YAxis tick={{ fill: C.muted, fontSize: 11 }} axisLine={false} tickLine={false} />
         <Tooltip content={<DarkTooltip />} cursor={{ fill: 'rgba(255,255,255,0.04)' }} />
-        <Bar dataKey={dataKey} fill={color} radius={[2, 2, 0, 0]} maxBarSize={50}>
+        <Bar dataKey={dataKey} fill={color} className={colors ? undefined : 'bar-main'} radius={[2, 2, 0, 0]} maxBarSize={50}>
           {colors && data.map((_, i) => (
             <Cell key={i} fill={colors[i % colors.length]} />
           ))}
@@ -162,20 +162,18 @@ export default function Stats() {
 
   if (loading) return (
     <div className="stats-page">
-      <div className="stats-header">
-        <Link to="/" className="back-link">← Main Page</Link>
-        <h2>Jail Statistics</h2>
-      </div>
+      <section className="lede" aria-label="Statistics">
+        <p className="serif">Jail Statistics</p>
+      </section>
       <div className="loading">Crunching numbers...</div>
     </div>
   )
 
   if (error) return (
     <div className="stats-page">
-      <div className="stats-header">
-        <Link to="/" className="back-link">← Main Page</Link>
-        <h2>Jail Statistics</h2>
-      </div>
+      <section className="lede" aria-label="Statistics">
+        <p className="serif">Jail Statistics</p>
+      </section>
       <div className="stats-nodata">Error: {error}</div>
     </div>
   )
@@ -189,57 +187,33 @@ export default function Stats() {
 
   return (
     <div className="stats-page">
-      <div className="stats-header">
-        <div className="back-links">
-          <Link to="/" className="back-link">← Main Page</Link>
-          <Link to="/deepstats" className="back-link">Deep Stats</Link>
-        </div>
-        <h2>Jail Statistics</h2>
-        <p className="stats-subtitle">
-          {total.toLocaleString()} bookings &middot; {bookingCounts.inCustody.toLocaleString()} in custody &middot; {bookingCounts.released.toLocaleString()} released
-          {data.generatedAt && (
-            <> &middot; {new Date(data.generatedAt).toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })} PT</>
-          )}
+      <section className="lede" aria-label="Statistics">
+        <p className="serif">
+          Jail Statistics
+          <span className="lede-sub">
+            {total.toLocaleString()} bookings &middot; {bookingCounts.inCustody.toLocaleString()} in custody &middot; {bookingCounts.released.toLocaleString()} released
+            {data.generatedAt && (
+              <> &middot; {new Date(data.generatedAt).toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })} PT</>
+            )}
+          </span>
         </p>
-      </div>
+        <Link to="/deepstats" className="back-link">Deep Stats →</Link>
+      </section>
 
       {/* ── Summary ──────────────────────────────────────────────────────── */}
       <div className="stats-card">
         <SectionTitle>Summary</SectionTitle>
-        <div className="stat-boxes">
-          <div className="stat-box">
-            <div className="stat-box-num">{fmtN(bookingCounts?.total)}</div>
-            <div className="stat-box-label">Total Bookings</div>
-          </div>
-          <div className="stat-box">
-            <div className="stat-box-num">{fmtN(bookingCounts?.inCustody)}</div>
-            <div className="stat-box-label">In Custody</div>
-          </div>
-          <div className="stat-box">
-            <div className="stat-box-num">{fmtN(bookingCounts?.released)}</div>
-            <div className="stat-box-label">Releases Tracked</div>
-          </div>
-          <div className="stat-box">
-            <div className="stat-box-num">{stay?.mean ?? '—'}</div>
-            <div className="stat-box-label">Avg Stay (days)</div>
-            <div className="stat-box-sub">median {stay?.median ?? '—'}d</div>
-          </div>
-          <div className="stat-box">
-            <div className="stat-box-num">{avgCharges?.mean ?? '—'}</div>
-            <div className="stat-box-label">Avg Charges / Inmate</div>
-            <div className="stat-box-sub">median {avgCharges?.median ?? '—'}, max {avgCharges?.max ?? '—'}</div>
-          </div>
-          <div className="stat-box">
-            <div className="stat-box-num">{bailOnRelease?.pct ?? '—'}%</div>
-            <div className="stat-box-label">Released w/ Bail Set</div>
-            <div className="stat-box-sub">{fmtN(bailOnRelease?.withBail)} of {fmtN(bailOnRelease?.total)}</div>
-          </div>
-          <div className="stat-box">
-            <div className="stat-box-num">{recidivism?.rate ?? '—'}%</div>
-            <div className="stat-box-label">Repeat Booker Rate</div>
-            <div className="stat-box-sub">{fmtN(recidivism?.repeatBookerCount)} of {fmtN(recidivism?.totalIndividuals)} individuals</div>
-          </div>
-        </div>
+        <div className="ledger-card"><table className="ledger">
+          <tbody>
+            <tr><th scope="row">Total Bookings</th><td className="serif">{fmtN(bookingCounts?.total)}</td></tr>
+            <tr><th scope="row">In Custody</th><td className="serif gold">{fmtN(bookingCounts?.inCustody)}</td></tr>
+            <tr><th scope="row">Releases Tracked</th><td className="serif">{fmtN(bookingCounts?.released)}</td></tr>
+            <tr><th scope="row">Avg Stay (days)<span>median {stay?.median ?? '—'}d</span></th><td className="serif">{stay?.mean ?? '—'}</td></tr>
+            <tr><th scope="row">Avg Charges / Inmate<span>median {avgCharges?.median ?? '—'}, max {avgCharges?.max ?? '—'}</span></th><td className="serif">{avgCharges?.mean ?? '—'}</td></tr>
+            <tr><th scope="row">Released w/ Bail Set<span>{fmtN(bailOnRelease?.withBail)} of {fmtN(bailOnRelease?.total)}</span></th><td className="serif">{bailOnRelease?.pct ?? '—'}%</td></tr>
+            <tr><th scope="row">Repeat Booker Rate<span>{fmtN(recidivism?.repeatBookerCount)} of {fmtN(recidivism?.totalIndividuals)} individuals</span></th><td className="serif">{recidivism?.rate ?? '—'}%</td></tr>
+          </tbody>
+        </table></div>
       </div>
 
       {/* ── Top Charges ──────────────────────────────────────────────────── */}
