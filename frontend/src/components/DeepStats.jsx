@@ -67,7 +67,7 @@ function HBar({ data, dataKey = 'count', nameKey = 'label', colorFn, color = C.r
           tick={{ fill: C.text, fontSize: 11, fontFamily: 'Inter, sans-serif' }}
           axisLine={false} tickLine={false} />
         <Tooltip content={<DarkTip />} cursor={{ fill: 'rgba(255,255,255,0.04)' }} />
-        <Bar dataKey={dataKey} fill={color} radius={[0, 2, 2, 0]} maxBarSize={18}>
+        <Bar dataKey={dataKey} fill={color} className={colorFn ? undefined : 'bar-main'} radius={[0, 2, 2, 0]} maxBarSize={18}>
           {colorFn && data.map((d, i) => <Cell key={i} fill={colorFn(d)} />)}
         </Bar>
       </BarChart>
@@ -86,7 +86,7 @@ function VBar({ data, dataKey = 'count', nameKey = 'label', color = C.rust, colo
           axisLine={false} tickLine={false} angle={-28} textAnchor="end" interval={0} />
         <YAxis tick={{ fill: C.muted, fontSize: 11 }} axisLine={false} tickLine={false} />
         <Tooltip content={<DarkTip />} cursor={{ fill: 'rgba(255,255,255,0.04)' }} />
-        <Bar dataKey={dataKey} fill={color} radius={[2, 2, 0, 0]} maxBarSize={44}>
+        <Bar dataKey={dataKey} fill={color} className={colorFn ? undefined : 'bar-main'} radius={[2, 2, 0, 0]} maxBarSize={44}>
           {colorFn && data.map((d, i) => <Cell key={i} fill={colorFn(d)} />)}
         </Bar>
       </BarChart>
@@ -157,19 +157,16 @@ export default function DeepStats() {
     <div className="stats-page">
 
       {/* ── Header ── */}
-      <div className="stats-header">
-        <div className="back-links">
-          <Link to="/" className="back-link">← Main Page</Link>
-          <Link to="/stats" className="back-link">Stats</Link>
-          <Link to="/released" className="back-link">Released</Link>
-          <Link to="/" className="back-link">In Custody</Link>
-        </div>
-        <h2>Deep Stats</h2>
-        <p className="stats-subtitle">
-          {bookingCounts?.total?.toLocaleString()} total bookings tracked
-          {generatedAt && <> &middot; {new Date(generatedAt).toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })} PT</>}
+      <section className="lede" aria-label="Deep Stats">
+        <p className="serif">
+          Deep Stats
+          <span className="lede-sub">
+            {bookingCounts?.total?.toLocaleString()} total bookings tracked
+            {generatedAt && <> &middot; {new Date(generatedAt).toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })} PT</>}
+          </span>
         </p>
-      </div>
+        <Link to="/stats" className="back-link">← Statistics</Link>
+      </section>
 
       {/* ── Section nav ── */}
       <div className="deep-nav">
