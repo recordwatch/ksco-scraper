@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:26:13.478Z",
+  "generatedAt": "2026-12-10T18:55:51.298Z",
   "bookingCounts": {
     "total": 3875,
     "inCustody": 241,
@@ -128,7 +128,7 @@
     },
     {
       "label": "Obstruction",
-      "count": 192
+      "count": 191
     },
     {
       "label": "Harassment",
@@ -158,11 +158,11 @@
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
-      "count": 326
+      "count": 327
     },
     {
       "label": "WASHINGTON STATE PATROL",
-      "count": 304
+      "count": 305
     },
     {
       "label": "GIG HARBOR POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26109.85,
+    "mean": 26039.47,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2535
+    "count": 2533
   },
   "stay": {
     "mean": 21.8,
@@ -240,12 +240,6 @@
       "category": "Human Trafficking",
       "medianBail": 625000,
       "meanBail": 625000,
-      "count": 2
-    },
-    {
-      "category": "Stalking",
-      "medianBail": 525000,
-      "meanBail": 525000,
       "count": 2
     },
     {
@@ -309,6 +303,12 @@
       "count": 8
     },
     {
+      "category": "Stalking",
+      "medianBail": 50000,
+      "meanBail": 353333.33,
+      "count": 3
+    },
+    {
       "category": "Witness Tampering",
       "medianBail": 50000,
       "meanBail": 50000,
@@ -323,8 +323,8 @@
     {
       "category": "Sex Offense",
       "medianBail": 30000,
-      "meanBail": 90555.56,
-      "count": 9
+      "meanBail": 100625,
+      "count": 8
     },
     {
       "category": "Court Hold",
@@ -365,8 +365,8 @@
     {
       "category": "Protection Order Violation",
       "medianBail": 10000,
-      "meanBail": 24850.65,
-      "count": 77
+      "meanBail": 24519.74,
+      "count": 76
     },
     {
       "category": "Harassment",
@@ -431,14 +431,20 @@
     {
       "category": "Other",
       "medianBail": 5000,
-      "meanBail": 8108.02,
-      "count": 81
+      "meanBail": 7934.38,
+      "count": 80
+    },
+    {
+      "category": "Obstruction",
+      "medianBail": 5000,
+      "meanBail": 5090.91,
+      "count": 44
     },
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 16689.55,
-      "count": 354
+      "meanBail": 16705.67,
+      "count": 353
     },
     {
       "category": "Reckless Driving",
@@ -455,7 +461,7 @@
     {
       "category": "Hit and Run",
       "medianBail": 5000,
-      "meanBail": 24018.75,
+      "meanBail": 20268.75,
       "count": 40
     },
     {
@@ -469,12 +475,6 @@
       "medianBail": 5000,
       "meanBail": 5416.67,
       "count": 6
-    },
-    {
-      "category": "Obstruction",
-      "medianBail": 5000,
-      "meanBail": 5151.16,
-      "count": 43
     },
     {
       "category": "Traffic Violation",
@@ -675,9 +675,9 @@
       "Local / Tribal Code": 21,
       "Witness Tampering": 7,
       "Indecent Exposure": 12,
+      "Stalking": 15,
       "Residential Burglary": 24,
       "Arson": 11,
-      "Stalking": 14,
       "Homicide": 20,
       "Probation Violation": 2,
       "Child Sex Offense": 24,
@@ -691,9 +691,10 @@
     },
     "Unknown": {
       "DUI": 123,
-      "Obstruction": 22,
+      "Resisting Arrest": 9,
       "Driving While License Suspended": 52,
       "Drug Offense": 24,
+      "Obstruction": 21,
       "Making False Statements": 11,
       "Hit and Run": 15,
       "Other": 38,
@@ -702,7 +703,6 @@
       "Motor Vehicle Theft": 3,
       "Burglary (2nd Degree)": 4,
       "Malicious Mischief": 13,
-      "Resisting Arrest": 8,
       "Assault": 40,
       "Harassment": 13,
       "Traffic / Obstruction": 4,
@@ -870,9 +870,9 @@
       "Court Hold": 11,
       "Witness Tampering": 8,
       "Indecent Exposure": 17,
+      "Stalking": 17,
       "Residential Burglary": 24,
       "Arson": 11,
-      "Stalking": 16,
       "Homicide": 25,
       "Probation Violation": 2,
       "Child Sex Offense": 26,
@@ -941,9 +941,10 @@
     },
     "Unknown": {
       "DUI": 96,
-      "Obstruction": 21,
+      "Resisting Arrest": 8,
       "Driving While License Suspended": 33,
       "Drug Offense": 21,
+      "Obstruction": 20,
       "Making False Statements": 9,
       "Hit and Run": 10,
       "Other": 30,
@@ -952,7 +953,6 @@
       "Motor Vehicle Theft": 3,
       "Burglary (2nd Degree)": 4,
       "Malicious Mischief": 12,
-      "Resisting Arrest": 7,
       "Assault": 31,
       "Harassment": 11,
       "Traffic / Obstruction": 4,
@@ -1240,7 +1240,7 @@
     },
     {
       "label": "Order Violations",
-      "count": 447,
+      "count": 448,
       "pct": 7.5
     },
     {
@@ -1268,7 +1268,7 @@
     {
       "label": "Misdemeanor",
       "count": 2869,
-      "pct": 33.8
+      "pct": 33.7
     },
     {
       "label": "Gross Misdemeanor",
@@ -1277,12 +1277,12 @@
     },
     {
       "label": "Felony",
-      "count": 1722,
+      "count": 1723,
       "pct": 20.3
     },
     {
       "label": "Unknown",
-      "count": 1340,
+      "count": 1341,
       "pct": 15.8
     }
   ],
@@ -1467,7 +1467,7 @@
     },
     {
       "name": "Poulsbo PD",
-      "count": 331,
+      "count": 332,
       "topCharge": "DUI",
       "chargeBreakdown": [
         {
@@ -1494,7 +1494,7 @@
     },
     {
       "name": "WASHINGTON STATE PATROL",
-      "count": 304,
+      "count": 305,
       "topCharge": "DUI",
       "chargeBreakdown": [
         {
@@ -1591,11 +1591,11 @@
           "count": 6
         },
         {
-          "label": "Obstruction",
+          "label": "Driving While License Suspended",
           "count": 5
         },
         {
-          "label": "Driving While License Suspended",
+          "label": "Protection Order Violation",
           "count": 5
         }
       ]
@@ -2037,7 +2037,7 @@
         },
         {
           "label": "Order Violations",
-          "count": 127
+          "count": 128
         },
         {
           "label": "Drug",
@@ -2525,10 +2525,10 @@
       },
       {
         "charge": "Stalking",
-        "avgWeight": 192,
+        "avgWeight": 191,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 15
+        "n": 16
       },
       {
         "charge": "Fugitive from Justice",
