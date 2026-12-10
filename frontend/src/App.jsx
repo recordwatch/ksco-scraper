@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { HashRouter, Routes, Route, Link } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 import Header from './components/Header'
 import ContactFooter from './components/ContactFooter'
 import StatBar from './components/StatBar'
@@ -37,22 +37,19 @@ function InCustodyPage() {
   return (
     <div className="app">
       <Header />
-      {status && <StatBar status={status} />}
-      <div className="controls">
+      <section className="lede" aria-label="Roster">
+        {status && <StatBar status={status} />}
+        <label className="sr-only" htmlFor="name-search">Search by name</label>
         <input
-          type="text"
-          placeholder="Search by name..."
+          id="name-search"
+          type="search"
+          placeholder="Search by name"
+          autoComplete="off"
           value={search}
           onChange={e => setSearch(e.target.value)}
           className="search-input"
         />
-        <div className="filter-tabs">
-          <Link to="/" className="active">In Custody</Link>
-          <Link to="/released">Released</Link>
-          <Link to="/history">History</Link>
-          <Link to="/stats">Stats</Link>
-        </div>
-      </div>
+      </section>
       {loading ? (
         <div className="loading">Loading records...</div>
       ) : (
@@ -85,21 +82,18 @@ function ReleasedPage() {
   return (
     <div className="app">
       <Header />
-      <div className="controls">
+      <section className="lede" aria-label="Search">
+        <label className="sr-only" htmlFor="name-search">Search by name</label>
         <input
-          type="text"
-          placeholder="Search by name..."
+          id="name-search"
+          type="search"
+          placeholder="Search by name"
+          autoComplete="off"
           value={search}
           onChange={e => setSearch(e.target.value)}
           className="search-input"
         />
-        <div className="filter-tabs">
-          <Link to="/">In Custody</Link>
-          <Link to="/released" className="active">Released</Link>
-          <Link to="/history">History</Link>
-          <Link to="/stats">Stats</Link>
-        </div>
-      </div>
+      </section>
       {loading ? (
         <div className="loading">Loading records...</div>
       ) : (
@@ -124,21 +118,18 @@ function HistoryPage() {
   return (
     <div className="app">
       <Header />
-      <div className="controls">
+      <section className="lede" aria-label="Search">
+        <label className="sr-only" htmlFor="name-search">Search by name</label>
         <input
-          type="text"
-          placeholder="Search by name..."
+          id="name-search"
+          type="search"
+          placeholder="Search by name"
+          autoComplete="off"
           value={search}
           onChange={e => setSearch(e.target.value)}
           className="search-input"
         />
-        <div className="filter-tabs">
-          <Link to="/">In Custody</Link>
-          <Link to="/released">Released</Link>
-          <Link to="/history" className="active">History</Link>
-          <Link to="/stats">Stats</Link>
-        </div>
-      </div>
+      </section>
       {loading ? (
         <div className="loading">Loading records...</div>
       ) : (
@@ -152,14 +143,6 @@ function StatsPage() {
   return (
     <div className="app">
       <Header />
-      <div className="controls">
-        <div className="filter-tabs">
-          <Link to="/">In Custody</Link>
-          <Link to="/released">Released</Link>
-          <Link to="/history">History</Link>
-          <Link to="/stats" className="active">Stats</Link>
-        </div>
-      </div>
       <Stats />
     </div>
   )
