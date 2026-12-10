@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-09T23:57:35.831Z",
+  "generatedAt": "2026-12-10T00:26:01.012Z",
   "bookingCounts": {
-    "total": 3861,
-    "inCustody": 239,
+    "total": 3864,
+    "inCustody": 242,
     "released": 3622
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2633,
+      "count": 2636,
       "pct": 68.2
     },
     {
       "label": "Female",
       "count": 871,
-      "pct": 22.6
+      "pct": 22.5
     },
     {
       "label": "Unknown",
@@ -25,13 +25,13 @@
   "race": [
     {
       "label": "White",
-      "count": 2743,
-      "pct": 71
+      "count": 2746,
+      "pct": 71.1
     },
     {
       "label": "Unknown",
       "count": 454,
-      "pct": 11.8
+      "pct": 11.7
     },
     {
       "label": "Black",
@@ -65,7 +65,7 @@
       },
       {
         "label": "36–45",
-        "count": 1156
+        "count": 1159
       },
       {
         "label": "46–55",
@@ -100,7 +100,7 @@
     },
     {
       "label": "Drug Offense",
-      "count": 377
+      "count": 378
     },
     {
       "label": "Assault",
@@ -112,7 +112,7 @@
     },
     {
       "label": "Criminal Trespass",
-      "count": 259
+      "count": 260
     },
     {
       "label": "Protection Order Violation",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2669
+      "count": 2672
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,7 +186,7 @@
     }
   ],
   "bail": {
-    "mean": 26279.29,
+    "mean": 26318.03,
     "median": 5000,
     "min": 50,
     "max": 4000000,
@@ -507,6 +507,12 @@
       "count": 10
     },
     {
+      "category": "Drug Offense",
+      "medianBail": 2500,
+      "meanBail": 6582.12,
+      "count": 137
+    },
+    {
       "category": "Failure to Appear",
       "medianBail": 2500,
       "meanBail": 8048.98,
@@ -517,12 +523,6 @@
       "medianBail": 2500,
       "meanBail": 3654.93,
       "count": 274
-    },
-    {
-      "category": "Local / Tribal Code",
-      "medianBail": 2500,
-      "meanBail": 3392.86,
-      "count": 28
     },
     {
       "category": "Theft (3rd Degree)",
@@ -537,22 +537,22 @@
       "count": 25
     },
     {
-      "category": "Drug Offense",
-      "medianBail": 2250,
-      "meanBail": 5895.22,
-      "count": 136
-    },
-    {
       "category": "Traffic / Obstruction",
       "medianBail": 1750,
       "meanBail": 3416.67,
       "count": 6
     },
     {
+      "category": "Local / Tribal Code",
+      "medianBail": 1750,
+      "meanBail": 3461.54,
+      "count": 26
+    },
+    {
       "category": "Criminal Trespass",
       "medianBail": 1000,
-      "meanBail": 2850.39,
-      "count": 127
+      "meanBail": 2847.66,
+      "count": 128
     },
     {
       "category": "Resisting Arrest",
@@ -569,8 +569,10 @@
   ],
   "chargesByRace": {
     "White": {
+      "Drug Offense": 292,
+      "Possession of Stolen Vehicle": 33,
+      "Criminal Trespass": 197,
       "Failure to Appear": 630,
-      "Drug Offense": 291,
       "Child Exploitation / CSAM": 20,
       "Sex Offense": 23,
       "PR / Bail Revocation": 22,
@@ -590,13 +592,11 @@
       "Making False Statements": 66,
       "Theft (3rd Degree)": 221,
       "Protection Order Violation": 189,
-      "Criminal Trespass": 196,
       "Reckless Driving": 32,
       "Failure to Comply (Sentence)": 52,
       "Motor Vehicle Theft": 26,
       "Assault": 181,
       "Resisting Arrest": 72,
-      "Possession of Stolen Vehicle": 32,
       "Theft (2nd Degree)": 88,
       "Weapons": 51,
       "Fugitive from Justice": 18,
@@ -819,6 +819,9 @@
   },
   "chargesBySex": {
     "Male": {
+      "Drug Offense": 272,
+      "Possession of Stolen Vehicle": 30,
+      "Criminal Trespass": 196,
       "Failure to Appear": 577,
       "Child Exploitation / CSAM": 21,
       "Sex Offense": 26,
@@ -829,7 +832,6 @@
       "Harassment": 126,
       "Obstruction": 131,
       "Tampering with Evidence": 5,
-      "Drug Offense": 271,
       "DOC Warrant": 182,
       "Community Custody Violation": 29,
       "Ignition Interlock Violation": 92,
@@ -840,7 +842,6 @@
       "Other": 162,
       "Making False Statements": 63,
       "Theft (3rd Degree)": 176,
-      "Criminal Trespass": 195,
       "Reckless Driving": 33,
       "Robbery": 24,
       "Failure to Comply (Sentence)": 57,
@@ -869,7 +870,6 @@
       "Court Hold": 11,
       "Witness Tampering": 8,
       "Indecent Exposure": 17,
-      "Possession of Stolen Vehicle": 29,
       "Residential Burglary": 24,
       "Arson": 11,
       "Stalking": 16,
@@ -1036,7 +1036,7 @@
   "recidivism": {
     "rate": 18,
     "repeatBookerCount": 549,
-    "totalIndividuals": 3053,
+    "totalIndividuals": 3054,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1081,6 +1081,11 @@
       {
         "name": "DUNKLE, JEROME M",
         "count": 6,
+        "avgDaysFree": null
+      },
+      {
+        "name": "ABRAMS, SONNY JAY",
+        "count": 5,
         "avgDaysFree": null
       },
       {
@@ -1132,11 +1137,6 @@
         "name": "WOODARD, STEVEN RUSSELL",
         "count": 4,
         "avgDaysFree": null
-      },
-      {
-        "name": "PENROSE, BRENNAN PATRICK",
-        "count": 4,
-        "avgDaysFree": 7.3
       }
     ],
     "timeFreeDistribution": [
@@ -1209,7 +1209,7 @@
     },
     {
       "month": "2026-12",
-      "count": 127
+      "count": 130
     }
   ],
   "crimeTypes": [
@@ -1230,13 +1230,13 @@
     },
     {
       "label": "Property",
-      "count": 814,
+      "count": 816,
       "pct": 13.7
     },
     {
       "label": "Other",
       "count": 538,
-      "pct": 9.1
+      "pct": 9
     },
     {
       "label": "Order Violations",
@@ -1245,8 +1245,8 @@
     },
     {
       "label": "Drug",
-      "count": 377,
-      "pct": 6.3
+      "count": 378,
+      "pct": 6.4
     },
     {
       "label": "Fraud / Identity",
@@ -1273,17 +1273,17 @@
     {
       "label": "Gross Misdemeanor",
       "count": 2561,
-      "pct": 30.3
+      "pct": 30.2
     },
     {
       "label": "Felony",
-      "count": 1720,
+      "count": 1721,
       "pct": 20.3
     },
     {
       "label": "Unknown",
-      "count": 1333,
-      "pct": 15.7
+      "count": 1335,
+      "pct": 15.8
     }
   ],
   "avgCharges": {
@@ -1413,7 +1413,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2669,
+      "count": 2672,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1430,11 +1430,11 @@
         },
         {
           "label": "Drug Offense",
-          "count": 202
+          "count": 203
         },
         {
           "label": "Criminal Trespass",
-          "count": 180
+          "count": 181
         }
       ]
     },
@@ -1886,7 +1886,7 @@
         },
         {
           "label": "Drug Offense",
-          "count": 149
+          "count": 150
         }
       ]
     },
@@ -2074,7 +2074,7 @@
         },
         {
           "label": "Property",
-          "count": 300
+          "count": 302
         },
         {
           "label": "Other",
@@ -2082,7 +2082,7 @@
         },
         {
           "label": "Drug",
-          "count": 149
+          "count": 150
         },
         {
           "label": "Order Violations",
@@ -2269,7 +2269,7 @@
         "avgWeight": 186,
         "avgHeight": "5'11\"",
         "topRace": "White",
-        "n": 271
+        "n": 272
       },
       {
         "charge": "Assault",
@@ -2283,7 +2283,7 @@
         "avgWeight": 180,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 193
+        "n": 194
       },
       {
         "charge": "Protection Order Violation",
@@ -2419,18 +2419,18 @@
         "n": 30
       },
       {
+        "charge": "Possession of Stolen Vehicle",
+        "avgWeight": 180,
+        "avgHeight": "5'10\"",
+        "topRace": "White",
+        "n": 29
+      },
+      {
         "charge": "Community Custody Violation",
         "avgWeight": 199,
         "avgHeight": "5'11\"",
         "topRace": "White",
         "n": 29
-      },
-      {
-        "charge": "Possession of Stolen Vehicle",
-        "avgWeight": 179,
-        "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 28
       },
       {
         "charge": "Child Sex Offense",
@@ -2915,7 +2915,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3858
+      "count": 3861
     }
   ],
   "ftaOriginalCharges": {
