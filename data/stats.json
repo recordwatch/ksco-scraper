@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:26:07.019Z",
+  "generatedAt": "2026-12-10T05:56:10.626Z",
   "bookingCounts": {
     "total": 3866,
     "inCustody": 240,
@@ -124,11 +124,11 @@
     },
     {
       "label": "Other",
-      "count": 221
+      "count": 222
     },
     {
       "label": "Obstruction",
-      "count": 191
+      "count": 192
     },
     {
       "label": "Harassment",
@@ -158,7 +158,7 @@
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
-      "count": 323
+      "count": 326
     },
     {
       "label": "WASHINGTON STATE PATROL",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26274.97,
+    "mean": 26252.46,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2522
+    "count": 2525
   },
   "stay": {
     "mean": 21.5,
@@ -423,6 +423,18 @@
       "count": 12
     },
     {
+      "category": "Other",
+      "medianBail": 5000,
+      "meanBail": 7896.88,
+      "count": 80
+    },
+    {
+      "category": "Obstruction",
+      "medianBail": 5000,
+      "meanBail": 5261.36,
+      "count": 44
+    },
+    {
       "category": "DUI",
       "medianBail": 5000,
       "meanBail": 16689.55,
@@ -447,12 +459,6 @@
       "count": 35
     },
     {
-      "category": "Other",
-      "medianBail": 5000,
-      "meanBail": 7971.52,
-      "count": 79
-    },
-    {
       "category": "Hit and Run",
       "medianBail": 5000,
       "meanBail": 24018.75,
@@ -469,12 +475,6 @@
       "medianBail": 5000,
       "meanBail": 5416.67,
       "count": 6
-    },
-    {
-      "category": "Obstruction",
-      "medianBail": 5000,
-      "meanBail": 5151.16,
-      "count": 43
     },
     {
       "category": "Traffic Violation",
@@ -549,16 +549,16 @@
       "count": 26
     },
     {
+      "category": "Resisting Arrest",
+      "medianBail": 1250,
+      "meanBail": 2833.33,
+      "count": 18
+    },
+    {
       "category": "Criminal Trespass",
       "medianBail": 1000,
       "meanBail": 2847.66,
       "count": 128
-    },
-    {
-      "category": "Resisting Arrest",
-      "medianBail": 1000,
-      "meanBail": 2411.76,
-      "count": 17
     },
     {
       "category": "Failure to Register (Sex Offender)",
@@ -569,6 +569,9 @@
   ],
   "chargesByRace": {
     "White": {
+      "Other": 154,
+      "Obstruction": 135,
+      "Resisting Arrest": 73,
       "Driving While License Suspended": 349,
       "Drug Offense": 292,
       "Possession of Stolen Vehicle": 33,
@@ -582,13 +585,11 @@
       "Domestic Violence": 587,
       "Harassment": 112,
       "Ignition Interlock Violation": 91,
-      "Obstruction": 134,
       "Tampering with Evidence": 6,
       "DOC Warrant": 174,
       "Theft (1st Degree)": 25,
       "Malicious Mischief": 61,
       "Community Custody Violation": 26,
-      "Other": 153,
       "Making False Statements": 66,
       "Theft (3rd Degree)": 221,
       "Protection Order Violation": 189,
@@ -596,7 +597,6 @@
       "Failure to Comply (Sentence)": 52,
       "Motor Vehicle Theft": 26,
       "Assault": 181,
-      "Resisting Arrest": 72,
       "Theft (2nd Degree)": 88,
       "Weapons": 51,
       "Fugitive from Justice": 18,
@@ -819,6 +819,9 @@
   },
   "chargesBySex": {
     "Male": {
+      "Other": 163,
+      "Obstruction": 132,
+      "Resisting Arrest": 74,
       "Driving While License Suspended": 357,
       "Drug Offense": 272,
       "Possession of Stolen Vehicle": 30,
@@ -831,7 +834,6 @@
       "Domestic Violence": 536,
       "Harassment": 126,
       "Ignition Interlock Violation": 93,
-      "Obstruction": 131,
       "Tampering with Evidence": 5,
       "DOC Warrant": 182,
       "Community Custody Violation": 29,
@@ -839,7 +841,6 @@
       "Theft (1st Degree)": 24,
       "Malicious Mischief": 73,
       "Burglary (2nd Degree)": 57,
-      "Other": 162,
       "Making False Statements": 63,
       "Theft (3rd Degree)": 176,
       "Reckless Driving": 33,
@@ -848,7 +849,6 @@
       "Protection Order Violation": 187,
       "Motor Vehicle Theft": 24,
       "Assault": 205,
-      "Resisting Arrest": 73,
       "Theft (2nd Degree)": 69,
       "Weapons": 65,
       "Fugitive from Justice": 14,
@@ -1235,8 +1235,8 @@
     },
     {
       "label": "Other",
-      "count": 538,
-      "pct": 9
+      "count": 539,
+      "pct": 9.1
     },
     {
       "label": "Order Violations",
@@ -1272,7 +1272,7 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2562,
+      "count": 2564,
       "pct": 30.2
     },
     {
@@ -1282,7 +1282,7 @@
     },
     {
       "label": "Unknown",
-      "count": 1335,
+      "count": 1336,
       "pct": 15.8
     }
   ],
@@ -1467,7 +1467,7 @@
     },
     {
       "name": "Poulsbo PD",
-      "count": 328,
+      "count": 331,
       "topCharge": "DUI",
       "chargeBreakdown": [
         {
@@ -2033,7 +2033,7 @@
         },
         {
           "label": "Other",
-          "count": 158
+          "count": 159
         },
         {
           "label": "Order Violations",
@@ -2309,16 +2309,16 @@
       {
         "charge": "Other",
         "avgWeight": 181,
-        "avgHeight": "5'10\"",
+        "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 158
+        "n": 159
       },
       {
         "charge": "Obstruction",
-        "avgWeight": 182,
+        "avgWeight": 181,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 131
+        "n": 132
       },
       {
         "charge": "Harassment",
@@ -2343,10 +2343,10 @@
       },
       {
         "charge": "Resisting Arrest",
-        "avgWeight": 195,
+        "avgWeight": 194,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 72
+        "n": 73
       },
       {
         "charge": "Malicious Mischief",
