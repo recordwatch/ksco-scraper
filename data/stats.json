@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T01:25:59.420Z",
+  "generatedAt": "2026-12-10T01:55:59.273Z",
   "bookingCounts": {
     "total": 3865,
-    "inCustody": 241,
-    "released": 3624
+    "inCustody": 240,
+    "released": 3625
   },
   "gender": [
     {
@@ -65,11 +65,11 @@
       },
       {
         "label": "36–45",
-        "count": 1159
+        "count": 1158
       },
       {
         "label": "46–55",
-        "count": 576
+        "count": 577
       },
       {
         "label": "56–65",
@@ -96,7 +96,7 @@
     },
     {
       "label": "Driving While License Suspended",
-      "count": 487
+      "count": 489
     },
     {
       "label": "Drug Offense",
@@ -136,7 +136,7 @@
     },
     {
       "label": "Ignition Interlock Violation",
-      "count": 116
+      "count": 117
     },
     {
       "label": "Theft (2nd Degree)",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2672
+      "count": 2678
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,22 +186,22 @@
     }
   ],
   "bail": {
-    "mean": 26318.03,
+    "mean": 26274.97,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2517
+    "count": 2522
   },
   "stay": {
     "mean": 21.5,
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3618,
+    "count": 3619,
     "histogram": [
       {
         "label": "< 1 day",
-        "count": 1242
+        "count": 1243
       },
       {
         "label": "1–3 days",
@@ -507,6 +507,12 @@
       "count": 10
     },
     {
+      "category": "Driving While License Suspended",
+      "medianBail": 2500,
+      "meanBail": 3671.86,
+      "count": 279
+    },
+    {
       "category": "Drug Offense",
       "medianBail": 2500,
       "meanBail": 6582.12,
@@ -517,12 +523,6 @@
       "medianBail": 2500,
       "meanBail": 8048.98,
       "count": 423
-    },
-    {
-      "category": "Driving While License Suspended",
-      "medianBail": 2500,
-      "meanBail": 3654.93,
-      "count": 274
     },
     {
       "category": "Theft (3rd Degree)",
@@ -569,6 +569,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "Driving While License Suspended": 349,
       "Drug Offense": 292,
       "Possession of Stolen Vehicle": 33,
       "Criminal Trespass": 197,
@@ -577,14 +578,13 @@
       "Sex Offense": 23,
       "PR / Bail Revocation": 22,
       "Burglary (2nd Degree)": 63,
-      "Driving While License Suspended": 347,
       "DUI": 541,
       "Domestic Violence": 587,
       "Harassment": 112,
+      "Ignition Interlock Violation": 91,
       "Obstruction": 134,
       "Tampering with Evidence": 6,
       "DOC Warrant": 174,
-      "Ignition Interlock Violation": 90,
       "Theft (1st Degree)": 25,
       "Malicious Mischief": 61,
       "Community Custody Violation": 26,
@@ -819,6 +819,7 @@
   },
   "chargesBySex": {
     "Male": {
+      "Driving While License Suspended": 357,
       "Drug Offense": 272,
       "Possession of Stolen Vehicle": 30,
       "Criminal Trespass": 196,
@@ -826,15 +827,14 @@
       "Child Exploitation / CSAM": 21,
       "Sex Offense": 26,
       "PR / Bail Revocation": 23,
-      "Driving While License Suspended": 355,
       "DUI": 502,
       "Domestic Violence": 536,
       "Harassment": 126,
+      "Ignition Interlock Violation": 93,
       "Obstruction": 131,
       "Tampering with Evidence": 5,
       "DOC Warrant": 182,
       "Community Custody Violation": 29,
-      "Ignition Interlock Violation": 92,
       "Local / Tribal Code": 49,
       "Theft (1st Degree)": 24,
       "Malicious Mischief": 73,
@@ -994,7 +994,7 @@
     },
     {
       "label": "Released (Unknown Reason)",
-      "count": 893
+      "count": 894
     },
     {
       "label": "Released",
@@ -1215,7 +1215,7 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1237,
+      "count": 1239,
       "pct": 20.8
     },
     {
@@ -1267,12 +1267,12 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2852,
+      "count": 2857,
       "pct": 33.7
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2561,
+      "count": 2562,
       "pct": 30.2
     },
     {
@@ -1413,7 +1413,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2672,
+      "count": 2678,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1426,7 +1426,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 226
+          "count": 231
         },
         {
           "label": "Drug Offense",
@@ -1810,8 +1810,8 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3624,
-    "withBail": 1603,
+    "total": 3625,
+    "withBail": 1604,
     "pct": 44.2
   },
   "chargesByAgeGroup": [
@@ -1857,7 +1857,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 154
+          "count": 155
         },
         {
           "label": "Drug Offense",
@@ -1886,7 +1886,7 @@
         },
         {
           "label": "Drug Offense",
-          "count": 150
+          "count": 149
         }
       ]
     },
@@ -1911,7 +1911,7 @@
         },
         {
           "label": "Drug Offense",
-          "count": 64
+          "count": 65
         }
       ]
     },
@@ -1956,12 +1956,12 @@
           "count": 11
         },
         {
-          "label": "Assault",
+          "label": "Driving While License Suspended",
           "count": 10
         },
         {
-          "label": "Driving While License Suspended",
-          "count": 9
+          "label": "Assault",
+          "count": 10
         }
       ]
     }
@@ -2017,7 +2017,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 355
+          "count": 356
         },
         {
           "label": "Court / Supervision",
@@ -2074,7 +2074,7 @@
         },
         {
           "label": "Property",
-          "count": 302
+          "count": 301
         },
         {
           "label": "Other",
@@ -2082,7 +2082,7 @@
         },
         {
           "label": "Drug",
-          "count": 150
+          "count": 149
         },
         {
           "label": "Order Violations",
@@ -2119,7 +2119,7 @@
         },
         {
           "label": "Property",
-          "count": 150
+          "count": 151
         },
         {
           "label": "Other",
@@ -2131,7 +2131,7 @@
         },
         {
           "label": "Drug",
-          "count": 64
+          "count": 65
         },
         {
           "label": "Sex Offense",
@@ -2197,7 +2197,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 40
+          "count": 41
         },
         {
           "label": "Violent",
@@ -2262,7 +2262,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 347
+        "n": 349
       },
       {
         "charge": "Drug Offense",
@@ -2332,7 +2332,7 @@
         "avgWeight": 175,
         "avgHeight": "5'8\"",
         "topRace": "White",
-        "n": 91
+        "n": 92
       },
       {
         "charge": "Hit and Run",
@@ -2919,8 +2919,8 @@
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1428,
-    "resolved": 792,
+    "ftaTotal": 1429,
+    "resolved": 793,
     "unresolved": 636,
     "pctResolved": 55.5,
     "topOriginalCharges": [
@@ -2934,7 +2934,7 @@
       },
       {
         "label": "Driving While License Suspended",
-        "count": 128
+        "count": 129
       },
       {
         "label": "Theft (3rd Degree)",
