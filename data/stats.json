@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T10:25:59.644Z",
+  "generatedAt": "2026-12-10T10:56:00.940Z",
   "bookingCounts": {
-    "total": 3870,
-    "inCustody": 244,
+    "total": 3871,
+    "inCustody": 245,
     "released": 3626
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2641,
-      "pct": 68.2
+      "count": 2642,
+      "pct": 68.3
     },
     {
       "label": "Female",
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2752,
+      "count": 2753,
       "pct": 71.1
     },
     {
@@ -69,7 +69,7 @@
       },
       {
         "label": "46–55",
-        "count": 577
+        "count": 578
       },
       {
         "label": "56–65",
@@ -88,7 +88,7 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 799
+      "count": 800
     },
     {
       "label": "DUI",
@@ -112,7 +112,7 @@
     },
     {
       "label": "Criminal Trespass",
-      "count": 261
+      "count": 262
     },
     {
       "label": "Protection Order Violation",
@@ -170,7 +170,7 @@
     },
     {
       "label": "SUQUAMISH TRIBAL POLICE DEPARTMENT",
-      "count": 103
+      "count": 108
     },
     {
       "label": "BAINBRIDGE ISLAND POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26183.56,
+    "mean": 26137.01,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2533
+    "count": 2538
   },
   "stay": {
     "mean": 21.5,
@@ -507,6 +507,12 @@
       "count": 10
     },
     {
+      "category": "Failure to Appear",
+      "medianBail": 2500,
+      "meanBail": 7991.73,
+      "count": 427
+    },
+    {
       "category": "Drug Offense",
       "medianBail": 2500,
       "meanBail": 6541.37,
@@ -517,12 +523,6 @@
       "medianBail": 2500,
       "meanBail": 3662.32,
       "count": 280
-    },
-    {
-      "category": "Failure to Appear",
-      "medianBail": 2500,
-      "meanBail": 8048.98,
-      "count": 423
     },
     {
       "category": "Theft (3rd Degree)",
@@ -557,8 +557,8 @@
     {
       "category": "Criminal Trespass",
       "medianBail": 1000,
-      "meanBail": 2819.23,
-      "count": 130
+      "meanBail": 2835.88,
+      "count": 131
     },
     {
       "category": "Failure to Register (Sex Offender)",
@@ -569,18 +569,18 @@
   ],
   "chargesByRace": {
     "White": {
+      "Failure to Appear": 631,
+      "Criminal Trespass": 199,
       "DUI": 542,
       "Other": 155,
       "Drug Offense": 293,
       "DOC Warrant": 175,
       "Protection Order Violation": 190,
-      "Criminal Trespass": 198,
       "Domestic Violence": 588,
       "Driving While License Suspended": 350,
       "Obstruction": 135,
       "Resisting Arrest": 73,
       "Possession of Stolen Vehicle": 33,
-      "Failure to Appear": 630,
       "Child Exploitation / CSAM": 20,
       "Sex Offense": 23,
       "PR / Bail Revocation": 22,
@@ -819,9 +819,10 @@
   },
   "chargesBySex": {
     "Male": {
+      "Failure to Appear": 578,
+      "Criminal Trespass": 198,
       "DUI": 503,
       "Protection Order Violation": 188,
-      "Criminal Trespass": 197,
       "Domestic Violence": 537,
       "Driving While License Suspended": 358,
       "Other": 163,
@@ -829,7 +830,6 @@
       "Resisting Arrest": 74,
       "Drug Offense": 272,
       "Possession of Stolen Vehicle": 30,
-      "Failure to Appear": 577,
       "Child Exploitation / CSAM": 21,
       "Sex Offense": 26,
       "PR / Bail Revocation": 23,
@@ -1036,7 +1036,7 @@
   "recidivism": {
     "rate": 18,
     "repeatBookerCount": 550,
-    "totalIndividuals": 3056,
+    "totalIndividuals": 3057,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1209,7 +1209,7 @@
     },
     {
       "month": "2026-12",
-      "count": 136
+      "count": 137
     }
   ],
   "crimeTypes": [
@@ -1221,16 +1221,16 @@
     {
       "label": "Violent",
       "count": 1123,
-      "pct": 18.9
+      "pct": 18.8
     },
     {
       "label": "Court / Supervision",
-      "count": 1121,
+      "count": 1122,
       "pct": 18.8
     },
     {
       "label": "Property",
-      "count": 817,
+      "count": 818,
       "pct": 13.7
     },
     {
@@ -1267,12 +1267,12 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2861,
+      "count": 2865,
       "pct": 33.7
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2566,
+      "count": 2567,
       "pct": 30.2
     },
     {
@@ -1548,7 +1548,7 @@
     },
     {
       "name": "Suquamish Tribal Police",
-      "count": 103,
+      "count": 108,
       "topCharge": "Local / Tribal Code",
       "chargeBreakdown": [
         {
@@ -1557,7 +1557,7 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 15
+          "count": 19
         },
         {
           "label": "Domestic Violence",
@@ -1895,7 +1895,7 @@
       "topCharges": [
         {
           "label": "Failure to Appear",
-          "count": 131
+          "count": 132
         },
         {
           "label": "Domestic Violence",
@@ -2107,19 +2107,19 @@
       "crimeTypes": [
         {
           "label": "Court / Supervision",
-          "count": 172
+          "count": 173
         },
         {
           "label": "Traffic / DUI",
           "count": 158
         },
         {
-          "label": "Violent",
+          "label": "Property",
           "count": 152
         },
         {
-          "label": "Property",
-          "count": 151
+          "label": "Violent",
+          "count": 152
         },
         {
           "label": "Other",
@@ -2241,7 +2241,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 573
+        "n": 574
       },
       {
         "charge": "Domestic Violence",
@@ -2280,10 +2280,10 @@
       },
       {
         "charge": "Criminal Trespass",
-        "avgWeight": 180,
+        "avgWeight": 181,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 195
+        "n": 196
       },
       {
         "charge": "Protection Order Violation",
@@ -2915,14 +2915,14 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3867
+      "count": 3868
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1431,
+    "ftaTotal": 1432,
     "resolved": 795,
-    "unresolved": 636,
-    "pctResolved": 55.6,
+    "unresolved": 637,
+    "pctResolved": 55.5,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
