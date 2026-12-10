@@ -7,7 +7,7 @@ import BookingCard from './components/BookingCard'
 import HistoryLog from './components/HistoryLog'
 import Stats from './components/Stats'
 import DeepStats from './components/DeepStats'
-import { newestFirst } from './dates'
+import { newestFirst, parseDate } from './dates'
 
 function InCustodyPage() {
   const [log, setLog] = useState([])
@@ -153,6 +153,16 @@ function getDateLabel(entry, field = 'firstSeen') {
   return raw.split(',')[0].trim()
 }
 
+// "12/09/2026" -> "Wednesday, December 9" (year added when it isn't this
+// year), as Mason's roster heads each day. Unparseable values show as stored.
+function dayHeading(date) {
+  const d = parseDate(date)
+  if (!d) return date || 'Date unknown'
+  const opts = { weekday: 'long', month: 'long', day: 'numeric' }
+  if (d.getFullYear() !== new Date().getFullYear()) opts.year = 'numeric'
+  return d.toLocaleDateString('en-US', opts)
+}
+
 function BookingLog({ entries, grouped = false, groupBy = 'firstSeen' }) {
   if (entries.length === 0) {
     return <div className="empty">No records match your search.</div>
@@ -186,7 +196,7 @@ function BookingLog({ entries, grouped = false, groupBy = 'firstSeen' }) {
       <div className="log-count">{entries.length} record{entries.length !== 1 ? 's' : ''}</div>
       {groups.map(({ date, entries: group }) => (
         <div key={date}>
-          <div className="date-separator">{date}</div>
+          <h2 className="date-label serif">{dayHeading(date)}</h2>
           {group.map(entry => (
             <BookingCard key={entry.bookingNumber} entry={entry} />
           ))}
