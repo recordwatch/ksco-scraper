@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T22:26:07.818Z",
+  "generatedAt": "2026-12-10T22:56:11.042Z",
   "bookingCounts": {
     "total": 3881,
-    "inCustody": 244,
-    "released": 3637
+    "inCustody": 243,
+    "released": 3638
   },
   "gender": [
     {
@@ -116,7 +116,7 @@
     },
     {
       "label": "Protection Order Violation",
-      "count": 258
+      "count": 259
     },
     {
       "label": "DOC Warrant",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2687
+      "count": 2689
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -197,7 +197,7 @@
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3631,
+    "count": 3632,
     "histogram": [
       {
         "label": "< 1 day",
@@ -205,7 +205,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 823
+        "count": 824
       },
       {
         "label": "4–7 days",
@@ -569,6 +569,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "Community Custody Violation": 27,
       "Failure to Comply (Sentence)": 53,
       "Driving While License Suspended": 351,
       "Hit and Run": 72,
@@ -593,7 +594,6 @@
       "Tampering with Evidence": 6,
       "Theft (1st Degree)": 25,
       "Malicious Mischief": 61,
-      "Community Custody Violation": 26,
       "Making False Statements": 66,
       "Harassment": 111,
       "Reckless Driving": 32,
@@ -747,6 +747,7 @@
       "Assault": 16,
       "Arson": 1,
       "Theft (3rd Degree)": 12,
+      "Protection Order Violation": 5,
       "Obstruction": 8,
       "Resisting Arrest": 3,
       "Criminal Trespass": 9,
@@ -763,7 +764,6 @@
       "Interference with DV Reporting": 1,
       "Motor Vehicle Theft": 1,
       "Kidnapping / Unlawful Imprisonment": 1,
-      "Protection Order Violation": 4,
       "Harassment": 3,
       "Other": 3,
       "Hit and Run": 3,
@@ -819,6 +819,7 @@
   },
   "chargesBySex": {
     "Male": {
+      "Community Custody Violation": 30,
       "Failure to Comply (Sentence)": 58,
       "Assault": 207,
       "Sex Offense": 27,
@@ -841,7 +842,6 @@
       "Harassment": 125,
       "Tampering with Evidence": 5,
       "DOC Warrant": 182,
-      "Community Custody Violation": 29,
       "Local / Tribal Code": 49,
       "Theft (1st Degree)": 24,
       "Malicious Mischief": 73,
@@ -936,7 +936,7 @@
       "Burglary (2nd Degree)": 17,
       "Failure to Appear": 203,
       "Domestic Violence": 215,
-      "Protection Order Violation": 59,
+      "Protection Order Violation": 60,
       "DUI": 166,
       "Driving While License Suspended": 99,
       "Possession of Stolen Vehicle": 6,
@@ -998,7 +998,7 @@
     },
     {
       "label": "Released",
-      "count": 889
+      "count": 890
     },
     {
       "label": "Scheduled Release / Time Served",
@@ -1225,7 +1225,7 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1125,
+      "count": 1126,
       "pct": 18.8
     },
     {
@@ -1240,7 +1240,7 @@
     },
     {
       "label": "Order Violations",
-      "count": 447,
+      "count": 448,
       "pct": 7.5
     },
     {
@@ -1277,12 +1277,12 @@
     },
     {
       "label": "Felony",
-      "count": 1726,
+      "count": 1727,
       "pct": 20.3
     },
     {
       "label": "Unknown",
-      "count": 1342,
+      "count": 1343,
       "pct": 15.8
     }
   ],
@@ -1413,7 +1413,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2687,
+      "count": 2689,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1810,7 +1810,7 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3637,
+    "total": 3638,
     "withBail": 1607,
     "pct": 44.2
   },
@@ -2062,7 +2062,7 @@
       "crimeTypes": [
         {
           "label": "Court / Supervision",
-          "count": 421
+          "count": 422
         },
         {
           "label": "Violent",
@@ -2086,7 +2086,7 @@
         },
         {
           "label": "Order Violations",
-          "count": 147
+          "count": 148
         },
         {
           "label": "Fraud / Identity",
@@ -2412,6 +2412,13 @@
         "n": 31
       },
       {
+        "charge": "Community Custody Violation",
+        "avgWeight": 198,
+        "avgHeight": "5'11\"",
+        "topRace": "White",
+        "n": 30
+      },
+      {
         "charge": "Interference with DV Reporting",
         "avgWeight": 186,
         "avgHeight": "5'9\"",
@@ -2422,13 +2429,6 @@
         "charge": "Possession of Stolen Vehicle",
         "avgWeight": 180,
         "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 29
-      },
-      {
-        "charge": "Community Custody Violation",
-        "avgWeight": 199,
-        "avgHeight": "5'11\"",
         "topRace": "White",
         "n": 29
       },
@@ -2691,7 +2691,7 @@
         "avgWeight": 159,
         "avgHeight": "5'4\"",
         "topRace": "White",
-        "n": 59
+        "n": 60
       },
       {
         "charge": "Assault",
