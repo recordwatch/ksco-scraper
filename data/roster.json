@@ -193029,11 +193029,11 @@
     "charges": [
       {
         "violation": "46.20.342(1)(C) - DWLS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-        "cleared": false,
+        "cleared": true,
         "addDesc": "DWLS 3",
-        "clearance": null,
-        "bondBailType": "C/B",
-        "bondAmount": 5000,
+        "clearance": "BR",
+        "bondBailType": "PR",
+        "bondAmount": null,
         "cashAmount": null,
         "courtCase": null,
         "nextCourtDate": "12/11/2026",
@@ -193043,9 +193043,9 @@
       }
     ],
     "totalBond": 5000,
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "12/10/2026, 12:23:30",
-    "releasedAt": null
+    "releasedAt": "12/10/2026, 16:23:38"
   },
   "2026005371": {
     "bookingNumber": "2026005371",
@@ -193215,6 +193215,45 @@
     "totalBond": null,
     "status": "in_custody",
     "firstSeen": "12/10/2026, 14:23:34",
+    "releasedAt": null
+  },
+  "2026005375": {
+    "bookingNumber": "2026005375",
+    "firstName": "JILL",
+    "lastName": "SHAW",
+    "middleName": "",
+    "race": "",
+    "sex": "",
+    "bookingDate": "",
+    "releaseDate": "",
+    "schReleaseDate": "",
+    "detailUrl": "https://incustody.kitsap.gov/Home/BookingSearchResult?LastName=%25&FirstName=&BookingFrom=&BookingTo=&ValidSearch=&sort=BookingDate&sortdir=DESC&page=17&BookingNumber=2",
+    "inmateId": "50005774",
+    "schedRelease": null,
+    "age": "49",
+    "height": null,
+    "weight": null,
+    "hair": "Eyes",
+    "eyes": "Height",
+    "charges": [
+      {
+        "violation": "46.61.502(5) - DUI -GM- DRIVING UNDER THE INFLUENCE",
+        "cleared": false,
+        "addDesc": null,
+        "clearance": null,
+        "bondBailType": "NOBD",
+        "bondAmount": null,
+        "cashAmount": null,
+        "courtCase": null,
+        "nextCourtDate": "12/11/2026",
+        "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
+        "arrestDate": "12/10/2026",
+        "courtType": null
+      }
+    ],
+    "totalBond": null,
+    "status": "in_custody",
+    "firstSeen": "12/10/2026, 16:23:38",
     "releasedAt": null
   }
 }
