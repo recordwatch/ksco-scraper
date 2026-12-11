@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T01:25:41.157Z",
+  "generatedAt": "2026-12-11T01:56:01.066Z",
   "bookingCounts": {
-    "total": 3883,
-    "inCustody": 242,
+    "total": 3884,
+    "inCustody": 243,
     "released": 3641
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2651,
+      "count": 2652,
       "pct": 68.3
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2761,
+      "count": 2762,
       "pct": 71.1
     },
     {
@@ -65,7 +65,7 @@
       },
       {
         "label": "36–45",
-        "count": 1164
+        "count": 1165
       },
       {
         "label": "46–55",
@@ -96,7 +96,7 @@
     },
     {
       "label": "Driving While License Suspended",
-      "count": 491
+      "count": 492
     },
     {
       "label": "Drug Offense",
@@ -116,7 +116,7 @@
     },
     {
       "label": "Protection Order Violation",
-      "count": 259
+      "count": 260
     },
     {
       "label": "DOC Warrant",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3525
+      "count": 3526
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -174,7 +174,7 @@
     },
     {
       "label": "BAINBRIDGE ISLAND POLICE DEPARTMENT",
-      "count": 87
+      "count": 88
     },
     {
       "label": "PORT GAMBLE POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26245.25,
+    "mean": 26234.4,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2532
+    "count": 2534
   },
   "stay": {
     "mean": 21.7,
@@ -363,16 +363,16 @@
       "count": 6
     },
     {
+      "category": "Protection Order Violation",
+      "medianBail": 10000,
+      "meanBail": 24461.04,
+      "count": 77
+    },
+    {
       "category": "Assault",
       "medianBail": 10000,
       "meanBail": 78628.71,
       "count": 101
-    },
-    {
-      "category": "Protection Order Violation",
-      "medianBail": 10000,
-      "meanBail": 24519.74,
-      "count": 76
     },
     {
       "category": "Harassment",
@@ -507,6 +507,12 @@
       "count": 10
     },
     {
+      "category": "Driving While License Suspended",
+      "medianBail": 2500,
+      "meanBail": 3639.21,
+      "count": 278
+    },
+    {
       "category": "Drug Offense",
       "medianBail": 2500,
       "meanBail": 5857.91,
@@ -517,12 +523,6 @@
       "medianBail": 2500,
       "meanBail": 7962.63,
       "count": 429
-    },
-    {
-      "category": "Driving While License Suspended",
-      "medianBail": 2500,
-      "meanBail": 3634.3,
-      "count": 277
     },
     {
       "category": "Theft (3rd Degree)",
@@ -569,10 +569,11 @@
   ],
   "chargesByRace": {
     "White": {
+      "Protection Order Violation": 191,
       "Domestic Violence": 591,
+      "Driving While License Suspended": 352,
       "Community Custody Violation": 27,
       "Failure to Comply (Sentence)": 53,
-      "Driving While License Suspended": 351,
       "Hit and Run": 72,
       "Drug Offense": 294,
       "Failure to Appear": 633,
@@ -582,7 +583,6 @@
       "DUI": 542,
       "Other": 155,
       "DOC Warrant": 175,
-      "Protection Order Violation": 190,
       "Obstruction": 135,
       "Resisting Arrest": 73,
       "Possession of Stolen Vehicle": 33,
@@ -818,8 +818,73 @@
     }
   },
   "chargesBySex": {
+    "Male": {
+      "Protection Order Violation": 189,
+      "Community Custody Violation": 30,
+      "Failure to Comply (Sentence)": 58,
+      "Assault": 207,
+      "Sex Offense": 27,
+      "Driving While License Suspended": 359,
+      "Hit and Run": 76,
+      "DUI": 504,
+      "Drug Offense": 273,
+      "Failure to Appear": 580,
+      "Domestic Violence": 539,
+      "Theft (3rd Degree)": 177,
+      "Criminal Trespass": 198,
+      "Other": 163,
+      "Obstruction": 132,
+      "Resisting Arrest": 74,
+      "Possession of Stolen Vehicle": 30,
+      "Child Exploitation / CSAM": 21,
+      "PR / Bail Revocation": 23,
+      "Ignition Interlock Violation": 93,
+      "Harassment": 125,
+      "Tampering with Evidence": 5,
+      "DOC Warrant": 182,
+      "Local / Tribal Code": 49,
+      "Theft (1st Degree)": 24,
+      "Malicious Mischief": 73,
+      "Burglary (2nd Degree)": 57,
+      "Making False Statements": 63,
+      "Reckless Driving": 33,
+      "Robbery": 24,
+      "Motor Vehicle Theft": 24,
+      "Theft (2nd Degree)": 69,
+      "Weapons": 65,
+      "Fugitive from Justice": 14,
+      "Vehicle Prowling": 20,
+      "Assault (Child)": 7,
+      "Possession of Stolen Property": 23,
+      "Interference with DV Reporting": 30,
+      "Burglary Tools": 10,
+      "Public Order": 8,
+      "Attempt to Elude": 37,
+      "Traffic / Obstruction": 9,
+      "Failure to Register (Sex Offender)": 14,
+      "Traffic Violation": 7,
+      "Burglary (1st Degree)": 17,
+      "Forgery": 8,
+      "Trafficking Stolen Property": 15,
+      "Kidnapping / Unlawful Imprisonment": 15,
+      "Court Hold": 11,
+      "Witness Tampering": 8,
+      "Indecent Exposure": 17,
+      "Stalking": 17,
+      "Residential Burglary": 24,
+      "Arson": 11,
+      "Homicide": 25,
+      "Probation Violation": 2,
+      "Child Sex Offense": 26,
+      "Incest": 2,
+      "Identity Theft": 5,
+      "Criminal Impersonation": 5,
+      "Human Trafficking": 2,
+      "Theft": 1
+    },
     "Female": {
       "Domestic Violence": 216,
+      "Driving While License Suspended": 100,
       "Other": 30,
       "Drug Offense": 86,
       "DOC Warrant": 33,
@@ -827,7 +892,6 @@
       "Failure to Appear": 203,
       "Protection Order Violation": 60,
       "DUI": 166,
-      "Driving While License Suspended": 99,
       "Possession of Stolen Vehicle": 6,
       "Obstruction": 39,
       "Resisting Arrest": 25,
@@ -921,70 +985,6 @@
       "Criminal Impersonation": 1,
       "PR / Bail Revocation": 1,
       "Failure to Comply (Sentence)": 1
-    },
-    "Male": {
-      "Community Custody Violation": 30,
-      "Failure to Comply (Sentence)": 58,
-      "Assault": 207,
-      "Sex Offense": 27,
-      "Driving While License Suspended": 359,
-      "Hit and Run": 76,
-      "DUI": 504,
-      "Drug Offense": 273,
-      "Failure to Appear": 580,
-      "Domestic Violence": 539,
-      "Theft (3rd Degree)": 177,
-      "Criminal Trespass": 198,
-      "Protection Order Violation": 188,
-      "Other": 163,
-      "Obstruction": 132,
-      "Resisting Arrest": 74,
-      "Possession of Stolen Vehicle": 30,
-      "Child Exploitation / CSAM": 21,
-      "PR / Bail Revocation": 23,
-      "Ignition Interlock Violation": 93,
-      "Harassment": 125,
-      "Tampering with Evidence": 5,
-      "DOC Warrant": 182,
-      "Local / Tribal Code": 49,
-      "Theft (1st Degree)": 24,
-      "Malicious Mischief": 73,
-      "Burglary (2nd Degree)": 57,
-      "Making False Statements": 63,
-      "Reckless Driving": 33,
-      "Robbery": 24,
-      "Motor Vehicle Theft": 24,
-      "Theft (2nd Degree)": 69,
-      "Weapons": 65,
-      "Fugitive from Justice": 14,
-      "Vehicle Prowling": 20,
-      "Assault (Child)": 7,
-      "Possession of Stolen Property": 23,
-      "Interference with DV Reporting": 30,
-      "Burglary Tools": 10,
-      "Public Order": 8,
-      "Attempt to Elude": 37,
-      "Traffic / Obstruction": 9,
-      "Failure to Register (Sex Offender)": 14,
-      "Traffic Violation": 7,
-      "Burglary (1st Degree)": 17,
-      "Forgery": 8,
-      "Trafficking Stolen Property": 15,
-      "Kidnapping / Unlawful Imprisonment": 15,
-      "Court Hold": 11,
-      "Witness Tampering": 8,
-      "Indecent Exposure": 17,
-      "Stalking": 17,
-      "Residential Burglary": 24,
-      "Arson": 11,
-      "Homicide": 25,
-      "Probation Violation": 2,
-      "Child Sex Offense": 26,
-      "Incest": 2,
-      "Identity Theft": 5,
-      "Criminal Impersonation": 5,
-      "Human Trafficking": 2,
-      "Theft": 1
     }
   },
   "releaseReasons": [
@@ -1209,13 +1209,13 @@
     },
     {
       "month": "2026-12",
-      "count": 149
+      "count": 150
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1245,
+      "count": 1246,
       "pct": 20.8
     },
     {
@@ -1240,7 +1240,7 @@
     },
     {
       "label": "Order Violations",
-      "count": 448,
+      "count": 449,
       "pct": 7.5
     },
     {
@@ -1267,12 +1267,12 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2871,
+      "count": 2872,
       "pct": 33.7
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2572,
+      "count": 2573,
       "pct": 30.2
     },
     {
@@ -1386,7 +1386,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3541,
+      "count": 3542,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1403,7 +1403,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 231
+          "count": 232
         },
         {
           "label": "Assault",
@@ -1575,7 +1575,7 @@
     },
     {
       "name": "BAINBRIDGE ISLAND POLICE DEPARTMENT",
-      "count": 87,
+      "count": 88,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1587,15 +1587,15 @@
           "count": 10
         },
         {
+          "label": "Protection Order Violation",
+          "count": 6
+        },
+        {
           "label": "Other",
           "count": 6
         },
         {
           "label": "Driving While License Suspended",
-          "count": 5
-        },
-        {
-          "label": "Protection Order Violation",
           "count": 5
         }
       ]
@@ -1882,7 +1882,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 161
+          "count": 162
         },
         {
           "label": "Drug Offense",
@@ -2070,7 +2070,7 @@
         },
         {
           "label": "Traffic / DUI",
-          "count": 331
+          "count": 332
         },
         {
           "label": "Property",
@@ -2086,7 +2086,7 @@
         },
         {
           "label": "Order Violations",
-          "count": 148
+          "count": 149
         },
         {
           "label": "Fraud / Identity",
@@ -2235,274 +2235,6 @@
     }
   ],
   "physicalProfile": {
-    "Female": [
-      {
-        "charge": "Domestic Violence",
-        "avgWeight": 159,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 203
-      },
-      {
-        "charge": "Failure to Appear",
-        "avgWeight": 158,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 203
-      },
-      {
-        "charge": "DUI",
-        "avgWeight": 154,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 160
-      },
-      {
-        "charge": "Driving While License Suspended",
-        "avgWeight": 161,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 98
-      },
-      {
-        "charge": "Theft (3rd Degree)",
-        "avgWeight": 158,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 90
-      },
-      {
-        "charge": "Drug Offense",
-        "avgWeight": 151,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 86
-      },
-      {
-        "charge": "Protection Order Violation",
-        "avgWeight": 159,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 60
-      },
-      {
-        "charge": "Assault",
-        "avgWeight": 154,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 53
-      },
-      {
-        "charge": "Criminal Trespass",
-        "avgWeight": 144,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 50
-      },
-      {
-        "charge": "Obstruction",
-        "avgWeight": 156,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 38
-      },
-      {
-        "charge": "Theft (2nd Degree)",
-        "avgWeight": 167,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 35
-      },
-      {
-        "charge": "DOC Warrant",
-        "avgWeight": 161,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 33
-      },
-      {
-        "charge": "Other",
-        "avgWeight": 176,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 29
-      },
-      {
-        "charge": "Resisting Arrest",
-        "avgWeight": 151,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 25
-      },
-      {
-        "charge": "Harassment",
-        "avgWeight": 148,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 21
-      },
-      {
-        "charge": "Ignition Interlock Violation",
-        "avgWeight": 161,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 19
-      },
-      {
-        "charge": "Making False Statements",
-        "avgWeight": 150,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 18
-      },
-      {
-        "charge": "Burglary (2nd Degree)",
-        "avgWeight": 148,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 17
-      },
-      {
-        "charge": "Hit and Run",
-        "avgWeight": 174,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 16
-      },
-      {
-        "charge": "Failure to Comply (Sentence)",
-        "avgWeight": 184,
-        "avgHeight": "5'6\"",
-        "topRace": "White",
-        "n": 10
-      },
-      {
-        "charge": "PR / Bail Revocation",
-        "avgWeight": 165,
-        "avgHeight": "5'6\"",
-        "topRace": "White",
-        "n": 9
-      },
-      {
-        "charge": "Motor Vehicle Theft",
-        "avgWeight": 164,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 8
-      },
-      {
-        "charge": "Community Custody Violation",
-        "avgWeight": 160,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 8
-      },
-      {
-        "charge": "Reckless Driving",
-        "avgWeight": 157,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 8
-      },
-      {
-        "charge": "Attempt to Elude",
-        "avgWeight": 168,
-        "avgHeight": "5'3\"",
-        "topRace": "White",
-        "n": 7
-      },
-      {
-        "charge": "Malicious Mischief",
-        "avgWeight": 167,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 7
-      },
-      {
-        "charge": "Possession of Stolen Vehicle",
-        "avgWeight": 180,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 6
-      },
-      {
-        "charge": "Theft (1st Degree)",
-        "avgWeight": 185,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 6
-      },
-      {
-        "charge": "Local / Tribal Code",
-        "avgWeight": 166,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 6
-      },
-      {
-        "charge": "Weapons",
-        "avgWeight": 168,
-        "avgHeight": "5'7\"",
-        "topRace": "White",
-        "n": 6
-      },
-      {
-        "charge": "Robbery",
-        "avgWeight": 159,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 5
-      },
-      {
-        "charge": "Residential Burglary",
-        "avgWeight": 187,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 5
-      },
-      {
-        "charge": "Public Order",
-        "avgWeight": 170,
-        "avgHeight": "5'6\"",
-        "topRace": "White",
-        "n": 5
-      },
-      {
-        "charge": "Interference with DV Reporting",
-        "avgWeight": 129,
-        "avgHeight": "5'3\"",
-        "topRace": "White",
-        "n": 5
-      },
-      {
-        "charge": "Fugitive from Justice",
-        "avgWeight": 144,
-        "avgHeight": "5'2\"",
-        "topRace": "White",
-        "n": 5
-      },
-      {
-        "charge": "Homicide",
-        "avgWeight": 166,
-        "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 4
-      },
-      {
-        "charge": "Traffic / Obstruction",
-        "avgWeight": 149,
-        "avgHeight": "5'3\"",
-        "topRace": "White",
-        "n": 3
-      },
-      {
-        "charge": "Possession of Stolen Property",
-        "avgWeight": 158,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 3
-      }
-    ],
     "Male": [
       {
         "charge": "Failure to Appear",
@@ -2555,10 +2287,10 @@
       },
       {
         "charge": "Protection Order Violation",
-        "avgWeight": 191,
+        "avgWeight": 192,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 187
+        "n": 188
       },
       {
         "charge": "DOC Warrant",
@@ -2910,17 +2642,285 @@
         "topRace": "White",
         "n": 5
       }
+    ],
+    "Female": [
+      {
+        "charge": "Domestic Violence",
+        "avgWeight": 159,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 203
+      },
+      {
+        "charge": "Failure to Appear",
+        "avgWeight": 158,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 203
+      },
+      {
+        "charge": "DUI",
+        "avgWeight": 154,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 160
+      },
+      {
+        "charge": "Driving While License Suspended",
+        "avgWeight": 162,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 99
+      },
+      {
+        "charge": "Theft (3rd Degree)",
+        "avgWeight": 158,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 90
+      },
+      {
+        "charge": "Drug Offense",
+        "avgWeight": 151,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 86
+      },
+      {
+        "charge": "Protection Order Violation",
+        "avgWeight": 159,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 60
+      },
+      {
+        "charge": "Assault",
+        "avgWeight": 154,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 53
+      },
+      {
+        "charge": "Criminal Trespass",
+        "avgWeight": 144,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 50
+      },
+      {
+        "charge": "Obstruction",
+        "avgWeight": 156,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 38
+      },
+      {
+        "charge": "Theft (2nd Degree)",
+        "avgWeight": 167,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 35
+      },
+      {
+        "charge": "DOC Warrant",
+        "avgWeight": 161,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 33
+      },
+      {
+        "charge": "Other",
+        "avgWeight": 176,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 29
+      },
+      {
+        "charge": "Resisting Arrest",
+        "avgWeight": 151,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 25
+      },
+      {
+        "charge": "Harassment",
+        "avgWeight": 148,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 21
+      },
+      {
+        "charge": "Ignition Interlock Violation",
+        "avgWeight": 161,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 19
+      },
+      {
+        "charge": "Making False Statements",
+        "avgWeight": 150,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 18
+      },
+      {
+        "charge": "Burglary (2nd Degree)",
+        "avgWeight": 148,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 17
+      },
+      {
+        "charge": "Hit and Run",
+        "avgWeight": 174,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 16
+      },
+      {
+        "charge": "Failure to Comply (Sentence)",
+        "avgWeight": 184,
+        "avgHeight": "5'6\"",
+        "topRace": "White",
+        "n": 10
+      },
+      {
+        "charge": "PR / Bail Revocation",
+        "avgWeight": 165,
+        "avgHeight": "5'6\"",
+        "topRace": "White",
+        "n": 9
+      },
+      {
+        "charge": "Motor Vehicle Theft",
+        "avgWeight": 164,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 8
+      },
+      {
+        "charge": "Community Custody Violation",
+        "avgWeight": 160,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 8
+      },
+      {
+        "charge": "Reckless Driving",
+        "avgWeight": 157,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 8
+      },
+      {
+        "charge": "Attempt to Elude",
+        "avgWeight": 168,
+        "avgHeight": "5'3\"",
+        "topRace": "White",
+        "n": 7
+      },
+      {
+        "charge": "Malicious Mischief",
+        "avgWeight": 167,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 7
+      },
+      {
+        "charge": "Possession of Stolen Vehicle",
+        "avgWeight": 180,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 6
+      },
+      {
+        "charge": "Theft (1st Degree)",
+        "avgWeight": 185,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 6
+      },
+      {
+        "charge": "Local / Tribal Code",
+        "avgWeight": 166,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 6
+      },
+      {
+        "charge": "Weapons",
+        "avgWeight": 168,
+        "avgHeight": "5'7\"",
+        "topRace": "White",
+        "n": 6
+      },
+      {
+        "charge": "Robbery",
+        "avgWeight": 159,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 5
+      },
+      {
+        "charge": "Residential Burglary",
+        "avgWeight": 187,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 5
+      },
+      {
+        "charge": "Public Order",
+        "avgWeight": 170,
+        "avgHeight": "5'6\"",
+        "topRace": "White",
+        "n": 5
+      },
+      {
+        "charge": "Interference with DV Reporting",
+        "avgWeight": 129,
+        "avgHeight": "5'3\"",
+        "topRace": "White",
+        "n": 5
+      },
+      {
+        "charge": "Fugitive from Justice",
+        "avgWeight": 144,
+        "avgHeight": "5'2\"",
+        "topRace": "White",
+        "n": 5
+      },
+      {
+        "charge": "Homicide",
+        "avgWeight": 166,
+        "avgHeight": "5'10\"",
+        "topRace": "White",
+        "n": 4
+      },
+      {
+        "charge": "Traffic / Obstruction",
+        "avgWeight": 149,
+        "avgHeight": "5'3\"",
+        "topRace": "White",
+        "n": 3
+      },
+      {
+        "charge": "Possession of Stolen Property",
+        "avgWeight": 158,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 3
+      }
     ]
   },
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3880
+      "count": 3881
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1435,
-    "resolved": 796,
+    "ftaTotal": 1436,
+    "resolved": 797,
     "unresolved": 639,
     "pctResolved": 55.5,
     "topOriginalCharges": [
@@ -2934,7 +2934,7 @@
       },
       {
         "label": "Driving While License Suspended",
-        "count": 129
+        "count": 130
       },
       {
         "label": "Theft (3rd Degree)",
