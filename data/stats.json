@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T04:56:10.698Z",
+  "generatedAt": "2026-12-11T05:26:04.142Z",
   "bookingCounts": {
-    "total": 3884,
-    "inCustody": 242,
-    "released": 3642
+    "total": 3886,
+    "inCustody": 243,
+    "released": 3643
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2652,
+      "count": 2654,
       "pct": 68.3
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2762,
+      "count": 2764,
       "pct": 71.1
     },
     {
@@ -61,11 +61,11 @@
       },
       {
         "label": "26–35",
-        "count": 1088
+        "count": 1089
       },
       {
         "label": "36–45",
-        "count": 1165
+        "count": 1166
       },
       {
         "label": "46–55",
@@ -92,11 +92,11 @@
     },
     {
       "label": "DUI",
-      "count": 767
+      "count": 768
     },
     {
       "label": "Driving While License Suspended",
-      "count": 492
+      "count": 494
     },
     {
       "label": "Drug Offense",
@@ -158,7 +158,7 @@
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
-      "count": 327
+      "count": 331
     },
     {
       "label": "WASHINGTON STATE PATROL",
@@ -166,7 +166,7 @@
     },
     {
       "label": "GIG HARBOR POLICE DEPARTMENT",
-      "count": 156
+      "count": 157
     },
     {
       "label": "SUQUAMISH TRIBAL POLICE DEPARTMENT",
@@ -186,18 +186,18 @@
     }
   ],
   "bail": {
-    "mean": 26234.4,
+    "mean": 26197.7,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2534
+    "count": 2539
   },
   "stay": {
     "mean": 21.7,
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3636,
+    "count": 3637,
     "histogram": [
       {
         "label": "< 1 day",
@@ -205,7 +205,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 824
+        "count": 825
       },
       {
         "label": "4–7 days",
@@ -423,6 +423,12 @@
       "count": 12
     },
     {
+      "category": "DUI",
+      "medianBail": 5000,
+      "meanBail": 16762.32,
+      "count": 353
+    },
+    {
       "category": "Domestic Violence",
       "medianBail": 5000,
       "meanBail": 35840.53,
@@ -439,12 +445,6 @@
       "medianBail": 5000,
       "meanBail": 5090.91,
       "count": 44
-    },
-    {
-      "category": "DUI",
-      "medianBail": 5000,
-      "meanBail": 16738.92,
-      "count": 352
     },
     {
       "category": "Reckless Driving",
@@ -509,8 +509,8 @@
     {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
-      "meanBail": 3639.21,
-      "count": 278
+      "meanBail": 3633.69,
+      "count": 282
     },
     {
       "category": "Drug Offense",
@@ -569,9 +569,10 @@
   ],
   "chargesByRace": {
     "White": {
+      "Driving While License Suspended": 354,
+      "DUI": 543,
       "Protection Order Violation": 191,
       "Domestic Violence": 591,
-      "Driving While License Suspended": 352,
       "Community Custody Violation": 27,
       "Failure to Comply (Sentence)": 53,
       "Hit and Run": 72,
@@ -580,7 +581,6 @@
       "Theft (3rd Degree)": 222,
       "Assault": 182,
       "Criminal Trespass": 199,
-      "DUI": 542,
       "Other": 155,
       "DOC Warrant": 175,
       "Obstruction": 135,
@@ -819,14 +819,14 @@
   },
   "chargesBySex": {
     "Male": {
+      "Driving While License Suspended": 361,
+      "DUI": 505,
       "Protection Order Violation": 189,
       "Community Custody Violation": 30,
       "Failure to Comply (Sentence)": 58,
       "Assault": 207,
       "Sex Offense": 27,
-      "Driving While License Suspended": 359,
       "Hit and Run": 76,
-      "DUI": 504,
       "Drug Offense": 273,
       "Failure to Appear": 580,
       "Domestic Violence": 539,
@@ -998,7 +998,7 @@
     },
     {
       "label": "Released",
-      "count": 890
+      "count": 891
     },
     {
       "label": "Scheduled Release / Time Served",
@@ -1036,7 +1036,7 @@
   "recidivism": {
     "rate": 18,
     "repeatBookerCount": 552,
-    "totalIndividuals": 3066,
+    "totalIndividuals": 3068,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1209,14 +1209,14 @@
     },
     {
       "month": "2026-12",
-      "count": 150
+      "count": 152
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1246,
-      "pct": 20.8
+      "count": 1248,
+      "pct": 20.9
     },
     {
       "label": "Violent",
@@ -1267,12 +1267,12 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2872,
-      "pct": 33.7
+      "count": 2876,
+      "pct": 33.8
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2573,
+      "count": 2574,
       "pct": 30.2
     },
     {
@@ -1467,16 +1467,16 @@
     },
     {
       "name": "Poulsbo PD",
-      "count": 332,
+      "count": 336,
       "topCharge": "DUI",
       "chargeBreakdown": [
         {
           "label": "DUI",
-          "count": 65
+          "count": 66
         },
         {
           "label": "Driving While License Suspended",
-          "count": 43
+          "count": 46
         },
         {
           "label": "Failure to Appear",
@@ -1521,7 +1521,7 @@
     },
     {
       "name": "Gig Harbor PD",
-      "count": 156,
+      "count": 157,
       "topCharge": "Theft (3rd Degree)",
       "chargeBreakdown": [
         {
@@ -1538,7 +1538,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 19
+          "count": 20
         },
         {
           "label": "DUI",
@@ -1810,8 +1810,8 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3642,
-    "withBail": 1608,
+    "total": 3643,
+    "withBail": 1609,
     "pct": 44.2
   },
   "chargesByAgeGroup": [
@@ -1857,7 +1857,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 157
+          "count": 158
         },
         {
           "label": "Drug Offense",
@@ -1878,11 +1878,11 @@
         },
         {
           "label": "DUI",
-          "count": 179
+          "count": 180
         },
         {
           "label": "Driving While License Suspended",
-          "count": 162
+          "count": 163
         },
         {
           "label": "Drug Offense",
@@ -2017,7 +2017,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 360
+          "count": 361
         },
         {
           "label": "Court / Supervision",
@@ -2065,11 +2065,11 @@
           "count": 422
         },
         {
-          "label": "Violent",
-          "count": 332
+          "label": "Traffic / DUI",
+          "count": 333
         },
         {
-          "label": "Traffic / DUI",
+          "label": "Violent",
           "count": 332
         },
         {
@@ -2255,14 +2255,14 @@
         "avgWeight": 181,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 479
+        "n": 480
       },
       {
         "charge": "Driving While License Suspended",
         "avgWeight": 184,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 350
+        "n": 352
       },
       {
         "charge": "Drug Offense",
@@ -2915,12 +2915,12 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3881
+      "count": 3883
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1436,
-    "resolved": 797,
+    "ftaTotal": 1437,
+    "resolved": 798,
     "unresolved": 639,
     "pctResolved": 55.5,
     "topOriginalCharges": [
@@ -2930,7 +2930,7 @@
       },
       {
         "label": "DUI",
-        "count": 163
+        "count": 164
       },
       {
         "label": "Driving While License Suspended",
