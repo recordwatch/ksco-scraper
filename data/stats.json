@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-12T18:56:12.082Z",
+  "generatedAt": "2026-12-12T19:25:52.380Z",
   "bookingCounts": {
-    "total": 3911,
-    "inCustody": 244,
+    "total": 3914,
+    "inCustody": 247,
     "released": 3667
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2673,
+      "count": 2675,
       "pct": 68.3
     },
     {
       "label": "Female",
-      "count": 877,
+      "count": 878,
       "pct": 22.4
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2781,
+      "count": 2783,
       "pct": 71.1
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "label": "Black",
-      "count": 426,
+      "count": 427,
       "pct": 10.9
     },
     {
@@ -57,15 +57,15 @@
     "histogram": [
       {
         "label": "18–25",
-        "count": 563
+        "count": 564
       },
       {
         "label": "26–35",
-        "count": 1097
+        "count": 1098
       },
       {
         "label": "36–45",
-        "count": 1172
+        "count": 1173
       },
       {
         "label": "46–55",
@@ -88,7 +88,7 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 808
+      "count": 809
     },
     {
       "label": "DUI",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3555
+      "count": 3557
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26981.18,
+    "mean": 26960.42,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2549
+    "count": 2551
   },
   "stay": {
     "mean": 21.8,
@@ -507,16 +507,16 @@
       "count": 10
     },
     {
+      "category": "Failure to Appear",
+      "medianBail": 2500,
+      "meanBail": 8190.99,
+      "count": 436
+    },
+    {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
       "meanBail": 3681.47,
       "count": 278
-    },
-    {
-      "category": "Failure to Appear",
-      "medianBail": 2500,
-      "meanBail": 8226.43,
-      "count": 434
     },
     {
       "category": "Theft (3rd Degree)",
@@ -568,57 +568,6 @@
     }
   ],
   "chargesByRace": {
-    "Unknown": {
-      "DUI": 126,
-      "Sex Offense": 9,
-      "Resisting Arrest": 9,
-      "Driving While License Suspended": 52,
-      "Drug Offense": 24,
-      "Obstruction": 21,
-      "Making False Statements": 11,
-      "Hit and Run": 15,
-      "Other": 38,
-      "Domestic Violence": 104,
-      "Theft (2nd Degree)": 10,
-      "Motor Vehicle Theft": 3,
-      "Burglary (2nd Degree)": 4,
-      "Malicious Mischief": 13,
-      "Assault": 40,
-      "Harassment": 13,
-      "Traffic / Obstruction": 4,
-      "Robbery": 2,
-      "DOC Warrant": 10,
-      "Traffic Violation": 2,
-      "Protection Order Violation": 13,
-      "Child Exploitation / CSAM": 4,
-      "Child Sex Offense": 5,
-      "Criminal Trespass": 17,
-      "Theft (3rd Degree)": 15,
-      "Trafficking Stolen Property": 1,
-      "Failure to Appear": 26,
-      "Stalking": 2,
-      "Vehicle Prowling": 2,
-      "Interference with DV Reporting": 5,
-      "Weapons": 6,
-      "Residential Burglary": 3,
-      "Local / Tribal Code": 6,
-      "Reckless Driving": 8,
-      "Burglary (1st Degree)": 3,
-      "Attempt to Elude": 8,
-      "Theft (1st Degree)": 2,
-      "Incest": 1,
-      "Assault (Child)": 1,
-      "Possession of Stolen Vehicle": 2,
-      "Ignition Interlock Violation": 9,
-      "Fugitive from Justice": 2,
-      "Indecent Exposure": 2,
-      "Homicide": 2,
-      "Criminal Impersonation": 1,
-      "Kidnapping / Unlawful Imprisonment": 2,
-      "PR / Bail Revocation": 1,
-      "Failure to Comply (Sentence)": 1,
-      "Public Order": 1
-    },
     "Black": {
       "Other": 27,
       "DUI": 52,
@@ -676,13 +625,13 @@
       "Possession of Stolen Vehicle": 1
     },
     "White": {
+      "Failure to Appear": 638,
       "DUI": 551,
       "Domestic Violence": 595,
       "Assault": 183,
       "Harassment": 112,
       "DOC Warrant": 177,
       "Theft (2nd Degree)": 89,
-      "Failure to Appear": 637,
       "Weapons": 52,
       "Drug Offense": 295,
       "Public Order": 12,
@@ -739,6 +688,57 @@
       "Incest": 1,
       "Theft": 1,
       "Bribery": 1
+    },
+    "Unknown": {
+      "DUI": 126,
+      "Sex Offense": 9,
+      "Resisting Arrest": 9,
+      "Driving While License Suspended": 52,
+      "Drug Offense": 24,
+      "Obstruction": 21,
+      "Making False Statements": 11,
+      "Hit and Run": 15,
+      "Other": 38,
+      "Domestic Violence": 104,
+      "Theft (2nd Degree)": 10,
+      "Motor Vehicle Theft": 3,
+      "Burglary (2nd Degree)": 4,
+      "Malicious Mischief": 13,
+      "Assault": 40,
+      "Harassment": 13,
+      "Traffic / Obstruction": 4,
+      "Robbery": 2,
+      "DOC Warrant": 10,
+      "Traffic Violation": 2,
+      "Protection Order Violation": 13,
+      "Child Exploitation / CSAM": 4,
+      "Child Sex Offense": 5,
+      "Criminal Trespass": 17,
+      "Theft (3rd Degree)": 15,
+      "Trafficking Stolen Property": 1,
+      "Failure to Appear": 26,
+      "Stalking": 2,
+      "Vehicle Prowling": 2,
+      "Interference with DV Reporting": 5,
+      "Weapons": 6,
+      "Residential Burglary": 3,
+      "Local / Tribal Code": 6,
+      "Reckless Driving": 8,
+      "Burglary (1st Degree)": 3,
+      "Attempt to Elude": 8,
+      "Theft (1st Degree)": 2,
+      "Incest": 1,
+      "Assault (Child)": 1,
+      "Possession of Stolen Vehicle": 2,
+      "Ignition Interlock Violation": 9,
+      "Fugitive from Justice": 2,
+      "Indecent Exposure": 2,
+      "Homicide": 2,
+      "Criminal Impersonation": 1,
+      "Kidnapping / Unlawful Imprisonment": 2,
+      "PR / Bail Revocation": 1,
+      "Failure to Comply (Sentence)": 1,
+      "Public Order": 1
     },
     "Native American": {
       "Failure to Appear": 35,
@@ -818,58 +818,68 @@
     }
   },
   "chargesBySex": {
-    "Unknown": {
-      "DUI": 99,
-      "Sex Offense": 6,
-      "Resisting Arrest": 8,
-      "Driving While License Suspended": 33,
-      "Drug Offense": 21,
-      "Obstruction": 20,
-      "Making False Statements": 9,
-      "Hit and Run": 10,
+    "Female": {
+      "Domestic Violence": 217,
+      "Theft (2nd Degree)": 36,
+      "Failure to Appear": 206,
+      "DUI": 168,
+      "Driving While License Suspended": 100,
       "Other": 30,
-      "Domestic Violence": 81,
-      "Theft (2nd Degree)": 10,
-      "Motor Vehicle Theft": 3,
-      "Burglary (2nd Degree)": 4,
-      "Malicious Mischief": 12,
-      "Assault": 31,
-      "Harassment": 11,
-      "Traffic / Obstruction": 4,
-      "Robbery": 2,
+      "Drug Offense": 86,
+      "DOC Warrant": 33,
+      "Burglary (2nd Degree)": 17,
+      "Protection Order Violation": 60,
+      "Possession of Stolen Vehicle": 6,
+      "Obstruction": 39,
+      "Resisting Arrest": 25,
+      "Making False Statements": 18,
+      "Criminal Trespass": 53,
+      "Robbery": 5,
+      "Hit and Run": 18,
+      "Ignition Interlock Violation": 19,
+      "Theft (3rd Degree)": 93,
+      "Theft (1st Degree)": 6,
+      "Assault": 55,
+      "Arson": 2,
+      "Harassment": 22,
+      "Residential Burglary": 6,
+      "Motor Vehicle Theft": 8,
+      "Failure to Comply (Sentence)": 10,
       "Traffic Violation": 2,
-      "Child Exploitation / CSAM": 3,
-      "Failure to Appear": 19,
-      "Child Sex Offense": 4,
-      "Criminal Trespass": 11,
-      "Protection Order Violation": 11,
-      "Theft (3rd Degree)": 12,
+      "Attempt to Elude": 7,
+      "Community Custody Violation": 8,
+      "Tampering with Evidence": 1,
+      "Local / Tribal Code": 6,
+      "Indecent Exposure": 3,
+      "Public Order": 5,
+      "Forgery": 2,
       "Stalking": 1,
       "Vehicle Prowling": 2,
-      "Interference with DV Reporting": 5,
-      "Residential Burglary": 3,
       "Weapons": 6,
-      "DOC Warrant": 9,
+      "PR / Bail Revocation": 9,
+      "Interference with DV Reporting": 5,
+      "Fugitive from Justice": 5,
+      "Malicious Mischief": 7,
+      "Traffic / Obstruction": 3,
+      "Possession of Stolen Property": 3,
+      "Reckless Driving": 8,
       "Burglary (1st Degree)": 1,
-      "Reckless Driving": 6,
-      "Attempt to Elude": 7,
-      "Theft (1st Degree)": 3,
-      "Fugitive from Justice": 3,
+      "Kidnapping / Unlawful Imprisonment": 1,
+      "Trafficking Stolen Property": 2,
+      "Homicide": 4,
+      "Court Hold": 1,
+      "Human Trafficking": 2,
       "Assault (Child)": 1,
-      "Possession of Stolen Vehicle": 1,
-      "Local / Tribal Code": 4,
-      "Indecent Exposure": 1,
-      "Ignition Interlock Violation": 5,
-      "Homicide": 1,
-      "Criminal Impersonation": 1,
-      "PR / Bail Revocation": 1,
-      "Failure to Comply (Sentence)": 1
+      "Child Exploitation / CSAM": 1,
+      "Child Sex Offense": 1,
+      "Sex Offense": 1,
+      "Bribery": 1
     },
     "Male": {
+      "Failure to Appear": 584,
       "Other": 165,
       "DUI": 512,
       "Driving While License Suspended": 363,
-      "Failure to Appear": 583,
       "Domestic Violence": 543,
       "Assault": 208,
       "Harassment": 127,
@@ -929,62 +939,52 @@
       "Human Trafficking": 2,
       "Theft": 1
     },
-    "Female": {
-      "Domestic Violence": 217,
-      "Theft (2nd Degree)": 36,
-      "Failure to Appear": 206,
-      "DUI": 168,
-      "Driving While License Suspended": 100,
+    "Unknown": {
+      "DUI": 99,
+      "Sex Offense": 6,
+      "Resisting Arrest": 8,
+      "Driving While License Suspended": 33,
+      "Drug Offense": 21,
+      "Obstruction": 20,
+      "Making False Statements": 9,
+      "Hit and Run": 10,
       "Other": 30,
-      "Drug Offense": 86,
-      "DOC Warrant": 33,
-      "Burglary (2nd Degree)": 17,
-      "Protection Order Violation": 60,
-      "Possession of Stolen Vehicle": 6,
-      "Obstruction": 39,
-      "Resisting Arrest": 25,
-      "Making False Statements": 18,
-      "Criminal Trespass": 53,
-      "Robbery": 5,
-      "Hit and Run": 18,
-      "Ignition Interlock Violation": 19,
-      "Theft (3rd Degree)": 93,
-      "Theft (1st Degree)": 6,
-      "Assault": 55,
-      "Arson": 2,
-      "Harassment": 22,
-      "Residential Burglary": 6,
-      "Motor Vehicle Theft": 8,
-      "Failure to Comply (Sentence)": 10,
+      "Domestic Violence": 81,
+      "Theft (2nd Degree)": 10,
+      "Motor Vehicle Theft": 3,
+      "Burglary (2nd Degree)": 4,
+      "Malicious Mischief": 12,
+      "Assault": 31,
+      "Harassment": 11,
+      "Traffic / Obstruction": 4,
+      "Robbery": 2,
       "Traffic Violation": 2,
-      "Attempt to Elude": 7,
-      "Community Custody Violation": 8,
-      "Tampering with Evidence": 1,
-      "Local / Tribal Code": 6,
-      "Indecent Exposure": 3,
-      "Public Order": 5,
-      "Forgery": 2,
+      "Child Exploitation / CSAM": 3,
+      "Failure to Appear": 19,
+      "Child Sex Offense": 4,
+      "Criminal Trespass": 11,
+      "Protection Order Violation": 11,
+      "Theft (3rd Degree)": 12,
       "Stalking": 1,
       "Vehicle Prowling": 2,
-      "Weapons": 6,
-      "PR / Bail Revocation": 9,
       "Interference with DV Reporting": 5,
-      "Fugitive from Justice": 5,
-      "Malicious Mischief": 7,
-      "Traffic / Obstruction": 3,
-      "Possession of Stolen Property": 3,
-      "Reckless Driving": 8,
+      "Residential Burglary": 3,
+      "Weapons": 6,
+      "DOC Warrant": 9,
       "Burglary (1st Degree)": 1,
-      "Kidnapping / Unlawful Imprisonment": 1,
-      "Trafficking Stolen Property": 2,
-      "Homicide": 4,
-      "Court Hold": 1,
-      "Human Trafficking": 2,
+      "Reckless Driving": 6,
+      "Attempt to Elude": 7,
+      "Theft (1st Degree)": 3,
+      "Fugitive from Justice": 3,
       "Assault (Child)": 1,
-      "Child Exploitation / CSAM": 1,
-      "Child Sex Offense": 1,
-      "Sex Offense": 1,
-      "Bribery": 1
+      "Possession of Stolen Vehicle": 1,
+      "Local / Tribal Code": 4,
+      "Indecent Exposure": 1,
+      "Ignition Interlock Violation": 5,
+      "Homicide": 1,
+      "Criminal Impersonation": 1,
+      "PR / Bail Revocation": 1,
+      "Failure to Comply (Sentence)": 1
     }
   },
   "releaseReasons": [
@@ -1035,8 +1035,8 @@
   ],
   "recidivism": {
     "rate": 17.9,
-    "repeatBookerCount": 553,
-    "totalIndividuals": 3089,
+    "repeatBookerCount": 554,
+    "totalIndividuals": 3090,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1209,7 +1209,7 @@
     },
     {
       "month": "2026-12",
-      "count": 177
+      "count": 180
     }
   ],
   "crimeTypes": [
@@ -1220,7 +1220,7 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1133,
+      "count": 1134,
       "pct": 18.8
     },
     {
@@ -1267,8 +1267,8 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2893,
-      "pct": 33.7
+      "count": 2895,
+      "pct": 33.8
     },
     {
       "label": "Gross Misdemeanor",
@@ -1386,7 +1386,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3571,
+      "count": 3573,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1395,7 +1395,7 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 531
+          "count": 533
         },
         {
           "label": "DUI",
@@ -1849,7 +1849,7 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 237
+          "count": 238
         },
         {
           "label": "DUI",
@@ -2021,7 +2021,7 @@
         },
         {
           "label": "Court / Supervision",
-          "count": 354
+          "count": 355
         },
         {
           "label": "Violent",
@@ -2241,7 +2241,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 579
+        "n": 580
       },
       {
         "charge": "Domestic Violence",
@@ -2915,14 +2915,14 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3908
+      "count": 3911
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1446,
+    "ftaTotal": 1447,
     "resolved": 802,
-    "unresolved": 644,
-    "pctResolved": 55.5,
+    "unresolved": 645,
+    "pctResolved": 55.4,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
