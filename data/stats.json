@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:26:11.786Z",
+  "generatedAt": "2026-12-12T20:56:07.186Z",
   "bookingCounts": {
     "total": 3915,
     "inCustody": 247,
@@ -84,7 +84,7 @@
   "topCharges": [
     {
       "label": "Domestic Violence",
-      "count": 842
+      "count": 843
     },
     {
       "label": "Failure to Appear",
@@ -116,7 +116,7 @@
     },
     {
       "label": "Protection Order Violation",
-      "count": 260
+      "count": 261
     },
     {
       "label": "DOC Warrant",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2700
+      "count": 2702
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -569,7 +569,8 @@
   ],
   "chargesByRace": {
     "Black": {
-      "Domestic Violence": 97,
+      "Domestic Violence": 98,
+      "Protection Order Violation": 39,
       "Other": 27,
       "DUI": 52,
       "Driving While License Suspended": 58,
@@ -597,7 +598,6 @@
       "Theft (1st Degree)": 3,
       "Possession of Stolen Property": 4,
       "Ignition Interlock Violation": 8,
-      "Protection Order Violation": 38,
       "Obstruction": 21,
       "Making False Statements": 10,
       "Failure to Comply (Sentence)": 13,
@@ -819,7 +819,8 @@
   },
   "chargesBySex": {
     "Female": {
-      "Domestic Violence": 218,
+      "Domestic Violence": 219,
+      "Protection Order Violation": 61,
       "Theft (2nd Degree)": 36,
       "Failure to Appear": 206,
       "DUI": 168,
@@ -828,7 +829,6 @@
       "Drug Offense": 86,
       "DOC Warrant": 33,
       "Burglary (2nd Degree)": 17,
-      "Protection Order Violation": 60,
       "Possession of Stolen Vehicle": 6,
       "Obstruction": 39,
       "Resisting Arrest": 25,
@@ -1220,8 +1220,8 @@
     },
     {
       "label": "Violent",
-      "count": 1134,
-      "pct": 18.8
+      "count": 1135,
+      "pct": 18.9
     },
     {
       "label": "Court / Supervision",
@@ -1240,7 +1240,7 @@
     },
     {
       "label": "Order Violations",
-      "count": 451,
+      "count": 452,
       "pct": 7.5
     },
     {
@@ -1272,7 +1272,7 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2594,
+      "count": 2596,
       "pct": 30.3
     },
     {
@@ -1413,7 +1413,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2700,
+      "count": 2702,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1422,7 +1422,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 301
+          "count": 302
         },
         {
           "label": "Driving While License Suspended",
@@ -1824,7 +1824,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 129
+          "count": 130
         },
         {
           "label": "Failure to Appear",
@@ -1976,7 +1976,7 @@
         },
         {
           "label": "Violent",
-          "count": 186
+          "count": 187
         },
         {
           "label": "Court / Supervision",
@@ -1992,7 +1992,7 @@
         },
         {
           "label": "Order Violations",
-          "count": 58
+          "count": 59
         },
         {
           "label": "Drug",
@@ -2237,18 +2237,18 @@
   "physicalProfile": {
     "Female": [
       {
+        "charge": "Domestic Violence",
+        "avgWeight": 159,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 206
+      },
+      {
         "charge": "Failure to Appear",
         "avgWeight": 157,
         "avgHeight": "5'5\"",
         "topRace": "White",
         "n": 206
-      },
-      {
-        "charge": "Domestic Violence",
-        "avgWeight": 159,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 205
       },
       {
         "charge": "DUI",
@@ -2280,10 +2280,10 @@
       },
       {
         "charge": "Protection Order Violation",
-        "avgWeight": 159,
+        "avgWeight": 158,
         "avgHeight": "5'4\"",
         "topRace": "White",
-        "n": 60
+        "n": 61
       },
       {
         "charge": "Assault",
