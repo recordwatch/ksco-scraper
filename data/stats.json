@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T04:55:41.016Z",
+  "generatedAt": "2026-12-12T05:25:54.234Z",
   "bookingCounts": {
-    "total": 3902,
-    "inCustody": 245,
+    "total": 3903,
+    "inCustody": 246,
     "released": 3657
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2666,
+      "count": 2667,
       "pct": 68.3
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2777,
+      "count": 2778,
       "pct": 71.2
     },
     {
@@ -65,7 +65,7 @@
       },
       {
         "label": "36–45",
-        "count": 1170
+        "count": 1171
       },
       {
         "label": "46–55",
@@ -104,7 +104,7 @@
     },
     {
       "label": "Assault",
-      "count": 293
+      "count": 294
     },
     {
       "label": "Theft (3rd Degree)",
@@ -132,7 +132,7 @@
     },
     {
       "label": "Harassment",
-      "count": 158
+      "count": 159
     },
     {
       "label": "Ignition Interlock Violation",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3549
+      "count": 3552
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26256.9,
+    "mean": 26256.4,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2540
+    "count": 2541
   },
   "stay": {
     "mean": 21.7,
@@ -375,6 +375,12 @@
       "count": 6
     },
     {
+      "category": "Assault",
+      "medianBail": 10000,
+      "meanBail": 75651.96,
+      "count": 102
+    },
+    {
       "category": "Theft (2nd Degree)",
       "medianBail": 10000,
       "meanBail": 27325.68,
@@ -391,12 +397,6 @@
       "medianBail": 10000,
       "meanBail": 24461.04,
       "count": 77
-    },
-    {
-      "category": "Assault",
-      "medianBail": 10000,
-      "meanBail": 76153.47,
-      "count": 101
     },
     {
       "category": "Harassment",
@@ -569,6 +569,8 @@
   ],
   "chargesByRace": {
     "White": {
+      "Assault": 183,
+      "Harassment": 112,
       "DUI": 549,
       "DOC Warrant": 177,
       "Theft (2nd Degree)": 89,
@@ -582,7 +584,6 @@
       "Failure to Comply (Sentence)": 53,
       "Hit and Run": 72,
       "Theft (3rd Degree)": 222,
-      "Assault": 182,
       "Criminal Trespass": 199,
       "Other": 155,
       "Obstruction": 136,
@@ -598,7 +599,6 @@
       "Malicious Mischief": 61,
       "Community Custody Violation": 26,
       "Making False Statements": 66,
-      "Harassment": 111,
       "Reckless Driving": 32,
       "Motor Vehicle Theft": 26,
       "Fugitive from Justice": 18,
@@ -819,6 +819,8 @@
   },
   "chargesBySex": {
     "Male": {
+      "Assault": 208,
+      "Harassment": 126,
       "DUI": 509,
       "Failure to Appear": 582,
       "Obstruction": 134,
@@ -830,7 +832,6 @@
       "Driving While License Suspended": 362,
       "Protection Order Violation": 189,
       "Failure to Comply (Sentence)": 58,
-      "Assault": 207,
       "Sex Offense": 27,
       "Hit and Run": 76,
       "Theft (3rd Degree)": 177,
@@ -841,7 +842,6 @@
       "Child Exploitation / CSAM": 21,
       "PR / Bail Revocation": 23,
       "Ignition Interlock Violation": 93,
-      "Harassment": 125,
       "Tampering with Evidence": 5,
       "Community Custody Violation": 29,
       "Local / Tribal Code": 49,
@@ -1034,9 +1034,9 @@
     }
   ],
   "recidivism": {
-    "rate": 18,
+    "rate": 17.9,
     "repeatBookerCount": 553,
-    "totalIndividuals": 3080,
+    "totalIndividuals": 3081,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1209,7 +1209,7 @@
     },
     {
       "month": "2026-12",
-      "count": 168
+      "count": 169
     }
   ],
   "crimeTypes": [
@@ -1219,14 +1219,14 @@
       "pct": 20.9
     },
     {
-      "label": "Court / Supervision",
+      "label": "Violent",
       "count": 1132,
       "pct": 18.9
     },
     {
-      "label": "Violent",
-      "count": 1131,
-      "pct": 18.8
+      "label": "Court / Supervision",
+      "count": 1132,
+      "pct": 18.9
     },
     {
       "label": "Property",
@@ -1240,7 +1240,7 @@
     },
     {
       "label": "Order Violations",
-      "count": 449,
+      "count": 450,
       "pct": 7.5
     },
     {
@@ -1272,12 +1272,12 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2582,
+      "count": 2584,
       "pct": 30.2
     },
     {
       "label": "Felony",
-      "count": 1738,
+      "count": 1739,
       "pct": 20.3
     },
     {
@@ -1386,7 +1386,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3565,
+      "count": 3568,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1407,7 +1407,7 @@
         },
         {
           "label": "Assault",
-          "count": 162
+          "count": 164
         }
       ]
     },
@@ -2066,7 +2066,7 @@
         },
         {
           "label": "Violent",
-          "count": 334
+          "count": 335
         },
         {
           "label": "Traffic / DUI",
@@ -2086,7 +2086,7 @@
         },
         {
           "label": "Order Violations",
-          "count": 149
+          "count": 150
         },
         {
           "label": "Fraud / Identity",
@@ -2276,7 +2276,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 201
+        "n": 202
       },
       {
         "charge": "Criminal Trespass",
@@ -2325,7 +2325,7 @@
         "avgWeight": 187,
         "avgHeight": "5'11\"",
         "topRace": "White",
-        "n": 122
+        "n": 123
       },
       {
         "charge": "Ignition Interlock Violation",
@@ -2915,7 +2915,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3899
+      "count": 3900
     }
   ],
   "ftaOriginalCharges": {
