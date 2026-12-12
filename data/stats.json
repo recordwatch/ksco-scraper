@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T06:25:58.194Z",
+  "generatedAt": "2026-12-12T06:56:01.831Z",
   "bookingCounts": {
     "total": 3905,
-    "inCustody": 248,
-    "released": 3657
+    "inCustody": 247,
+    "released": 3658
   },
   "gender": [
     {
@@ -88,7 +88,7 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 807
+      "count": 808
     },
     {
       "label": "DUI",
@@ -100,7 +100,7 @@
     },
     {
       "label": "Drug Offense",
-      "count": 382
+      "count": 381
     },
     {
       "label": "Assault",
@@ -124,7 +124,7 @@
     },
     {
       "label": "Other",
-      "count": 223
+      "count": 224
     },
     {
       "label": "Obstruction",
@@ -146,11 +146,11 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3554
+      "count": 3553
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2696
+      "count": 2699
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,22 +186,22 @@
     }
   ],
   "bail": {
-    "mean": 26246.07,
+    "mean": 27020.85,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2542
+    "count": 2543
   },
   "stay": {
     "mean": 21.7,
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3651,
+    "count": 3652,
     "histogram": [
       {
         "label": "< 1 day",
-        "count": 1254
+        "count": 1255
       },
       {
         "label": "1–3 days",
@@ -423,6 +423,12 @@
       "count": 4
     },
     {
+      "category": "Other",
+      "medianBail": 5000,
+      "meanBail": 32871.88,
+      "count": 80
+    },
+    {
       "category": "DUI",
       "medianBail": 5000,
       "meanBail": 16663.23,
@@ -457,12 +463,6 @@
       "medianBail": 5000,
       "meanBail": 8585.71,
       "count": 35
-    },
-    {
-      "category": "Other",
-      "medianBail": 5000,
-      "meanBail": 7971.52,
-      "count": 79
     },
     {
       "category": "Hit and Run",
@@ -509,14 +509,8 @@
     {
       "category": "Failure to Appear",
       "medianBail": 2500,
-      "meanBail": 8241.96,
-      "count": 433
-    },
-    {
-      "category": "Drug Offense",
-      "medianBail": 2500,
-      "meanBail": 5870.44,
-      "count": 137
+      "meanBail": 8226.43,
+      "count": 434
     },
     {
       "category": "Driving While License Suspended",
@@ -535,6 +529,12 @@
       "medianBail": 2500,
       "meanBail": 4080,
       "count": 25
+    },
+    {
+      "category": "Drug Offense",
+      "medianBail": 2250,
+      "meanBail": 5876.84,
+      "count": 136
     },
     {
       "category": "Traffic / Obstruction",
@@ -569,6 +569,8 @@
   ],
   "chargesByRace": {
     "Black": {
+      "Other": 26,
+      "Failure to Appear": 85,
       "Assault": 47,
       "Sex Offense": 2,
       "DUI": 51,
@@ -578,8 +580,6 @@
       "Robbery": 11,
       "Drug Offense": 37,
       "Resisting Arrest": 18,
-      "Other": 25,
-      "Failure to Appear": 84,
       "Domestic Violence": 96,
       "Theft (3rd Degree)": 25,
       "Theft (2nd Degree)": 12,
@@ -632,8 +632,8 @@
       "DOC Warrant": 177,
       "Theft (2nd Degree)": 89,
       "Failure to Appear": 637,
-      "Drug Offense": 296,
       "Weapons": 52,
+      "Drug Offense": 295,
       "Public Order": 12,
       "Driving While License Suspended": 355,
       "Protection Order Violation": 191,
@@ -819,11 +819,12 @@
   },
   "chargesBySex": {
     "Male": {
+      "Other": 164,
+      "Failure to Appear": 583,
       "Domestic Violence": 543,
       "Assault": 208,
       "Harassment": 127,
       "DUI": 509,
-      "Failure to Appear": 582,
       "Obstruction": 134,
       "DOC Warrant": 184,
       "Weapons": 66,
@@ -836,7 +837,6 @@
       "Hit and Run": 76,
       "Theft (3rd Degree)": 177,
       "Criminal Trespass": 198,
-      "Other": 163,
       "Resisting Arrest": 74,
       "Possession of Stolen Vehicle": 30,
       "Child Exploitation / CSAM": 21,
@@ -887,9 +887,9 @@
       "Theft (2nd Degree)": 36,
       "Failure to Appear": 206,
       "DUI": 168,
-      "Drug Offense": 87,
       "Driving While License Suspended": 100,
       "Other": 30,
+      "Drug Offense": 86,
       "DOC Warrant": 33,
       "Burglary (2nd Degree)": 17,
       "Protection Order Violation": 60,
@@ -998,7 +998,7 @@
     },
     {
       "label": "Released",
-      "count": 894
+      "count": 895
     },
     {
       "label": "Scheduled Release / Time Served",
@@ -1219,24 +1219,24 @@
       "pct": 20.9
     },
     {
+      "label": "Court / Supervision",
+      "count": 1133,
+      "pct": 18.9
+    },
+    {
       "label": "Violent",
       "count": 1133,
       "pct": 18.9
     },
     {
-      "label": "Court / Supervision",
-      "count": 1132,
-      "pct": 18.8
-    },
-    {
       "label": "Property",
       "count": 820,
-      "pct": 13.7
+      "pct": 13.6
     },
     {
       "label": "Other",
-      "count": 543,
-      "pct": 9
+      "count": 544,
+      "pct": 9.1
     },
     {
       "label": "Order Violations",
@@ -1245,8 +1245,8 @@
     },
     {
       "label": "Drug",
-      "count": 382,
-      "pct": 6.4
+      "count": 381,
+      "pct": 6.3
     },
     {
       "label": "Fraud / Identity",
@@ -1267,7 +1267,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2892,
+      "count": 2893,
       "pct": 33.8
     },
     {
@@ -1282,7 +1282,7 @@
     },
     {
       "label": "Unknown",
-      "count": 1345,
+      "count": 1346,
       "pct": 15.7
     }
   ],
@@ -1386,7 +1386,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3570,
+      "count": 3569,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1413,12 +1413,12 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2696,
+      "count": 2699,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
           "label": "Failure to Appear",
-          "count": 384
+          "count": 385
         },
         {
           "label": "Domestic Violence",
@@ -1810,8 +1810,8 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3657,
-    "withBail": 1615,
+    "total": 3658,
+    "withBail": 1616,
     "pct": 44.2
   },
   "chargesByAgeGroup": [
@@ -1828,7 +1828,7 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 73
+          "count": 74
         },
         {
           "label": "Driving While License Suspended",
@@ -1861,7 +1861,7 @@
         },
         {
           "label": "Drug Offense",
-          "count": 111
+          "count": 110
         }
       ]
     },
@@ -1980,11 +1980,11 @@
         },
         {
           "label": "Court / Supervision",
-          "count": 96
+          "count": 97
         },
         {
           "label": "Other",
-          "count": 87
+          "count": 88
         },
         {
           "label": "Property",
@@ -2041,7 +2041,7 @@
         },
         {
           "label": "Drug",
-          "count": 111
+          "count": 110
         },
         {
           "label": "Fraud / Identity",
@@ -2241,7 +2241,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 578
+        "n": 579
       },
       {
         "charge": "Domestic Violence",
@@ -2311,7 +2311,7 @@
         "avgWeight": 181,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 159
+        "n": 160
       },
       {
         "charge": "Obstruction",
@@ -2684,7 +2684,7 @@
         "avgWeight": 151,
         "avgHeight": "5'4\"",
         "topRace": "White",
-        "n": 87
+        "n": 86
       },
       {
         "charge": "Protection Order Violation",
@@ -2919,9 +2919,9 @@
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1445,
+    "ftaTotal": 1446,
     "resolved": 802,
-    "unresolved": 643,
+    "unresolved": 644,
     "pctResolved": 55.5,
     "topOriginalCharges": [
       {
