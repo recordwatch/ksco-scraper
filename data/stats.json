@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:26:12.319Z",
+  "generatedAt": "2026-12-13T20:55:56.397Z",
   "bookingCounts": {
     "total": 3932,
     "inCustody": 251,
@@ -88,7 +88,7 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 809
+      "count": 810
     },
     {
       "label": "DUI",
@@ -112,7 +112,7 @@
     },
     {
       "label": "Criminal Trespass",
-      "count": 264
+      "count": 263
     },
     {
       "label": "Protection Order Violation",
@@ -507,16 +507,16 @@
       "count": 10
     },
     {
+      "category": "Failure to Appear",
+      "medianBail": 2500,
+      "meanBail": 8183.68,
+      "count": 437
+    },
+    {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
       "meanBail": 3704.12,
       "count": 279
-    },
-    {
-      "category": "Failure to Appear",
-      "medianBail": 2500,
-      "meanBail": 8190.99,
-      "count": 436
     },
     {
       "category": "Theft (3rd Degree)",
@@ -551,8 +551,8 @@
     {
       "category": "Criminal Trespass",
       "medianBail": 1000,
-      "meanBail": 2835.88,
-      "count": 131
+      "meanBail": 2819.23,
+      "count": 130
     },
     {
       "category": "Resisting Arrest",
@@ -687,13 +687,12 @@
     "Black": {
       "Attempt to Elude": 9,
       "Reckless Driving": 6,
-      "Criminal Trespass": 27,
+      "Failure to Appear": 86,
       "Protection Order Violation": 40,
       "Domestic Violence": 98,
       "Other": 27,
       "DUI": 52,
       "Driving While License Suspended": 58,
-      "Failure to Appear": 85,
       "Assault": 47,
       "Sex Offense": 2,
       "Harassment": 27,
@@ -706,6 +705,7 @@
       "Theft (2nd Degree)": 12,
       "Hit and Run": 11,
       "Residential Burglary": 4,
+      "Criminal Trespass": 26,
       "Traffic Violation": 1,
       "Malicious Mischief": 11,
       "Kidnapping / Unlawful Imprisonment": 2,
@@ -933,10 +933,9 @@
       "DUI": 169,
       "Harassment": 23,
       "Theft (2nd Degree)": 37,
-      "Criminal Trespass": 54,
+      "Failure to Appear": 207,
       "Domestic Violence": 219,
       "Protection Order Violation": 61,
-      "Failure to Appear": 206,
       "Weapons": 7,
       "Driving While License Suspended": 100,
       "Other": 30,
@@ -947,6 +946,7 @@
       "Obstruction": 39,
       "Resisting Arrest": 25,
       "Making False Statements": 18,
+      "Criminal Trespass": 53,
       "Robbery": 5,
       "Hit and Run": 18,
       "Ignition Interlock Violation": 19,
@@ -1225,13 +1225,13 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1134,
+      "count": 1135,
       "pct": 18.8
     },
     {
       "label": "Property",
-      "count": 825,
-      "pct": 13.7
+      "count": 824,
+      "pct": 13.6
     },
     {
       "label": "Other",
@@ -1449,7 +1449,7 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 36
+          "count": 37
         },
         {
           "label": "DUI",
@@ -1849,7 +1849,7 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 238
+          "count": 239
         },
         {
           "label": "DUI",
@@ -2021,7 +2021,7 @@
         },
         {
           "label": "Court / Supervision",
-          "count": 355
+          "count": 356
         },
         {
           "label": "Violent",
@@ -2029,7 +2029,7 @@
         },
         {
           "label": "Property",
-          "count": 210
+          "count": 209
         },
         {
           "label": "Other",
@@ -2645,16 +2645,16 @@
     ],
     "Female": [
       {
-        "charge": "Domestic Violence",
-        "avgWeight": 159,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 206
-      },
-      {
         "charge": "Failure to Appear",
         "avgWeight": 157,
         "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 207
+      },
+      {
+        "charge": "Domestic Violence",
+        "avgWeight": 159,
+        "avgHeight": "5'4\"",
         "topRace": "White",
         "n": 206
       },
@@ -2705,7 +2705,7 @@
         "avgWeight": 144,
         "avgHeight": "5'4\"",
         "topRace": "White",
-        "n": 51
+        "n": 50
       },
       {
         "charge": "Obstruction",
@@ -2919,9 +2919,9 @@
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1450,
+    "ftaTotal": 1451,
     "resolved": 805,
-    "unresolved": 645,
+    "unresolved": 646,
     "pctResolved": 55.5,
     "topOriginalCharges": [
       {
