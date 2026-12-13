@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T05:26:19.642Z",
+  "generatedAt": "2026-12-13T05:56:03.199Z",
   "bookingCounts": {
     "total": 3924,
-    "inCustody": 253,
-    "released": 3671
+    "inCustody": 252,
+    "released": 3672
   },
   "gender": [
     {
@@ -132,7 +132,7 @@
     },
     {
       "label": "Harassment",
-      "count": 160
+      "count": 161
     },
     {
       "label": "Ignition Interlock Violation",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3567
+      "count": 3568
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,22 +186,22 @@
     }
   ],
   "bail": {
-    "mean": 26960.54,
+    "mean": 26950.98,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2559
+    "count": 2560
   },
   "stay": {
     "mean": 21.8,
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3665,
+    "count": 3666,
     "histogram": [
       {
         "label": "< 1 day",
-        "count": 1263
+        "count": 1264
       },
       {
         "label": "1–3 days",
@@ -381,6 +381,12 @@
       "count": 18
     },
     {
+      "category": "Harassment",
+      "medianBail": 10000,
+      "meanBail": 58893.62,
+      "count": 47
+    },
+    {
       "category": "Theft (2nd Degree)",
       "medianBail": 10000,
       "meanBail": 26869.74,
@@ -391,12 +397,6 @@
       "medianBail": 10000,
       "meanBail": 75218.45,
       "count": 103
-    },
-    {
-      "category": "Harassment",
-      "medianBail": 10000,
-      "meanBail": 60119.57,
-      "count": 46
     },
     {
       "category": "Protection Order Violation",
@@ -569,6 +569,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "Harassment": 113,
       "Theft (2nd Degree)": 90,
       "Domestic Violence": 598,
       "Possession of Stolen Vehicle": 34,
@@ -577,7 +578,6 @@
       "Resisting Arrest": 74,
       "Failure to Appear": 638,
       "DUI": 551,
-      "Harassment": 112,
       "DOC Warrant": 177,
       "Weapons": 53,
       "Public Order": 12,
@@ -819,6 +819,7 @@
   },
   "chargesBySex": {
     "Female": {
+      "Harassment": 23,
       "Theft (2nd Degree)": 37,
       "Criminal Trespass": 54,
       "Domestic Violence": 219,
@@ -842,7 +843,6 @@
       "Theft (1st Degree)": 6,
       "Assault": 55,
       "Arson": 2,
-      "Harassment": 22,
       "Residential Burglary": 6,
       "Motor Vehicle Theft": 8,
       "Failure to Comply (Sentence)": 10,
@@ -994,7 +994,7 @@
     },
     {
       "label": "Released (Unknown Reason)",
-      "count": 902
+      "count": 903
     },
     {
       "label": "Released",
@@ -1240,7 +1240,7 @@
     },
     {
       "label": "Order Violations",
-      "count": 453,
+      "count": 454,
       "pct": 7.5
     },
     {
@@ -1277,7 +1277,7 @@
     },
     {
       "label": "Felony",
-      "count": 1743,
+      "count": 1744,
       "pct": 20.3
     },
     {
@@ -1386,7 +1386,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3583,
+      "count": 3584,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1810,9 +1810,9 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3671,
-    "withBail": 1624,
-    "pct": 44.2
+    "total": 3672,
+    "withBail": 1625,
+    "pct": 44.3
   },
   "chargesByAgeGroup": [
     {
@@ -2127,7 +2127,7 @@
         },
         {
           "label": "Order Violations",
-          "count": 67
+          "count": 68
         },
         {
           "label": "Drug",
@@ -2339,7 +2339,7 @@
         "avgWeight": 148,
         "avgHeight": "5'5\"",
         "topRace": "White",
-        "n": 21
+        "n": 22
       },
       {
         "charge": "Ignition Interlock Violation",
@@ -2919,8 +2919,8 @@
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1449,
-    "resolved": 804,
+    "ftaTotal": 1450,
+    "resolved": 805,
     "unresolved": 645,
     "pctResolved": 55.5,
     "topOriginalCharges": [
@@ -2949,12 +2949,12 @@
         "count": 30
       },
       {
-        "label": "Assault",
+        "label": "Harassment",
         "count": 13
       },
       {
-        "label": "Harassment",
-        "count": 12
+        "label": "Assault",
+        "count": 13
       },
       {
         "label": "Hit and Run",
