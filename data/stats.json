@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T06:25:58.806Z",
+  "generatedAt": "2026-12-13T06:55:47.261Z",
   "bookingCounts": {
-    "total": 3924,
-    "inCustody": 252,
+    "total": 3925,
+    "inCustody": 253,
     "released": 3672
   },
   "gender": [
@@ -13,7 +13,7 @@
     },
     {
       "label": "Female",
-      "count": 882,
+      "count": 883,
       "pct": 22.5
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2789,
+      "count": 2790,
       "pct": 71.1
     },
     {
@@ -65,7 +65,7 @@
       },
       {
         "label": "36–45",
-        "count": 1176
+        "count": 1177
       },
       {
         "label": "46–55",
@@ -92,7 +92,7 @@
     },
     {
       "label": "DUI",
-      "count": 780
+      "count": 781
     },
     {
       "label": "Driving While License Suspended",
@@ -162,7 +162,7 @@
     },
     {
       "label": "WASHINGTON STATE PATROL",
-      "count": 310
+      "count": 311
     },
     {
       "label": "GIG HARBOR POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26950.98,
+    "mean": 26942.41,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2560
+    "count": 2561
   },
   "stay": {
     "mean": 21.8,
@@ -423,16 +423,16 @@
       "count": 4
     },
     {
+      "category": "DUI",
+      "medianBail": 5000,
+      "meanBail": 16540,
+      "count": 365
+    },
+    {
       "category": "Domestic Violence",
       "medianBail": 5000,
       "meanBail": 35488.21,
       "count": 229
-    },
-    {
-      "category": "DUI",
-      "medianBail": 5000,
-      "meanBail": 16571.7,
-      "count": 364
     },
     {
       "category": "Other",
@@ -569,6 +569,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "DUI": 552,
       "Harassment": 113,
       "Theft (2nd Degree)": 90,
       "Domestic Violence": 598,
@@ -577,7 +578,6 @@
       "Assault": 185,
       "Resisting Arrest": 74,
       "Failure to Appear": 638,
-      "DUI": 551,
       "DOC Warrant": 177,
       "Weapons": 53,
       "Public Order": 12,
@@ -819,13 +819,13 @@
   },
   "chargesBySex": {
     "Female": {
+      "DUI": 169,
       "Harassment": 23,
       "Theft (2nd Degree)": 37,
       "Criminal Trespass": 54,
       "Domestic Violence": 219,
       "Protection Order Violation": 61,
       "Failure to Appear": 206,
-      "DUI": 168,
       "Weapons": 7,
       "Driving While License Suspended": 100,
       "Other": 30,
@@ -1036,7 +1036,7 @@
   "recidivism": {
     "rate": 17.9,
     "repeatBookerCount": 556,
-    "totalIndividuals": 3098,
+    "totalIndividuals": 3099,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1209,13 +1209,13 @@
     },
     {
       "month": "2026-12",
-      "count": 190
+      "count": 191
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1261,
+      "count": 1262,
       "pct": 20.9
     },
     {
@@ -1272,7 +1272,7 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2602,
+      "count": 2603,
       "pct": 30.3
     },
     {
@@ -1494,12 +1494,12 @@
     },
     {
       "name": "WASHINGTON STATE PATROL",
-      "count": 310,
+      "count": 311,
       "topCharge": "DUI",
       "chargeBreakdown": [
         {
           "label": "DUI",
-          "count": 120
+          "count": 121
         },
         {
           "label": "Driving While License Suspended",
@@ -1878,7 +1878,7 @@
         },
         {
           "label": "DUI",
-          "count": 183
+          "count": 184
         },
         {
           "label": "Driving While License Suspended",
@@ -2066,7 +2066,7 @@
         },
         {
           "label": "Traffic / DUI",
-          "count": 336
+          "count": 337
         },
         {
           "label": "Violent",
@@ -2252,10 +2252,10 @@
       },
       {
         "charge": "DUI",
-        "avgWeight": 154,
+        "avgWeight": 155,
         "avgHeight": "5'4\"",
         "topRace": "White",
-        "n": 162
+        "n": 163
       },
       {
         "charge": "Driving While License Suspended",
@@ -2915,7 +2915,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3921
+      "count": 3922
     }
   ],
   "ftaOriginalCharges": {
