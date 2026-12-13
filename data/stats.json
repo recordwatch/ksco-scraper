@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-13T11:26:03.083Z",
+  "generatedAt": "2026-12-13T11:56:13.121Z",
   "bookingCounts": {
-    "total": 3927,
-    "inCustody": 252,
+    "total": 3928,
+    "inCustody": 253,
     "released": 3675
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2682,
+      "count": 2683,
       "pct": 68.3
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2791,
+      "count": 2792,
       "pct": 71.1
     },
     {
@@ -65,7 +65,7 @@
       },
       {
         "label": "36–45",
-        "count": 1177
+        "count": 1178
       },
       {
         "label": "46–55",
@@ -112,7 +112,7 @@
     },
     {
       "label": "Criminal Trespass",
-      "count": 263
+      "count": 264
     },
     {
       "label": "Protection Order Violation",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2705
+      "count": 2706
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26937.75,
+    "mean": 26927.44,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2562
+    "count": 2563
   },
   "stay": {
     "mean": 21.8,
@@ -551,8 +551,8 @@
     {
       "category": "Criminal Trespass",
       "medianBail": 1000,
-      "meanBail": 2853.85,
-      "count": 130
+      "meanBail": 2835.88,
+      "count": 131
     },
     {
       "category": "Resisting Arrest",
@@ -569,6 +569,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "Criminal Trespass": 200,
       "Domestic Violence": 599,
       "DUI": 552,
       "Harassment": 113,
@@ -586,7 +587,6 @@
       "Failure to Comply (Sentence)": 53,
       "Hit and Run": 72,
       "Theft (3rd Degree)": 222,
-      "Criminal Trespass": 199,
       "Other": 155,
       "Obstruction": 136,
       "Child Exploitation / CSAM": 20,
@@ -819,6 +819,7 @@
   },
   "chargesBySex": {
     "Male": {
+      "Criminal Trespass": 199,
       "Domestic Violence": 546,
       "Attempt to Elude": 38,
       "Reckless Driving": 34,
@@ -840,7 +841,6 @@
       "Sex Offense": 27,
       "Hit and Run": 76,
       "Theft (3rd Degree)": 177,
-      "Criminal Trespass": 198,
       "Child Exploitation / CSAM": 21,
       "PR / Bail Revocation": 23,
       "Ignition Interlock Violation": 93,
@@ -1089,6 +1089,11 @@
         "avgDaysFree": null
       },
       {
+        "name": "AAMODT, AARON JAMES",
+        "count": 5,
+        "avgDaysFree": 1.6
+      },
+      {
         "name": "ABRAMS, SONNY JAY",
         "count": 5,
         "avgDaysFree": null
@@ -1132,18 +1137,13 @@
         "name": "BOND, JENNIFER ROSE",
         "count": 5,
         "avgDaysFree": 2.1
-      },
-      {
-        "name": "VELEY, JAMIE JANE",
-        "count": 4,
-        "avgDaysFree": 92.3
       }
     ],
     "timeFreeDistribution": [
       {
         "label": "< 1 week",
         "max": 7,
-        "count": 18
+        "count": 19
       },
       {
         "label": "1–4 weeks",
@@ -1166,9 +1166,9 @@
         "count": 10
       }
     ],
-    "avgDaysFree": 67.1,
-    "medDaysFree": 58.5,
-    "gapCount": 139
+    "avgDaysFree": 66.7,
+    "medDaysFree": 57.3,
+    "gapCount": 140
   },
   "bookingsByMonth": [
     {
@@ -1209,7 +1209,7 @@
     },
     {
       "month": "2026-12",
-      "count": 193
+      "count": 194
     }
   ],
   "crimeTypes": [
@@ -1230,8 +1230,8 @@
     },
     {
       "label": "Property",
-      "count": 823,
-      "pct": 13.6
+      "count": 824,
+      "pct": 13.7
     },
     {
       "label": "Other",
@@ -1267,7 +1267,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2899,
+      "count": 2900,
       "pct": 33.7
     },
     {
@@ -1413,7 +1413,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2705,
+      "count": 2706,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1434,7 +1434,7 @@
         },
         {
           "label": "Criminal Trespass",
-          "count": 183
+          "count": 184
         }
       ]
     },
@@ -2074,7 +2074,7 @@
         },
         {
           "label": "Property",
-          "count": 303
+          "count": 304
         },
         {
           "label": "Other",
@@ -2283,7 +2283,7 @@
         "avgWeight": 181,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 196
+        "n": 197
       },
       {
         "charge": "Protection Order Violation",
@@ -2915,7 +2915,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3924
+      "count": 3925
     }
   ],
   "ftaOriginalCharges": {
