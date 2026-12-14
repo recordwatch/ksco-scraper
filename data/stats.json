@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T19:56:24.695Z",
+  "generatedAt": "2026-12-14T20:26:04.669Z",
   "bookingCounts": {
-    "total": 3944,
-    "inCustody": 250,
+    "total": 3945,
+    "inCustody": 251,
     "released": 3694
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2696,
+      "count": 2697,
       "pct": 68.4
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "label": "Black",
-      "count": 432,
+      "count": 433,
       "pct": 11
     },
     {
@@ -61,7 +61,7 @@
       },
       {
         "label": "26–35",
-        "count": 1108
+        "count": 1109
       },
       {
         "label": "36–45",
@@ -92,7 +92,7 @@
     },
     {
       "label": "DUI",
-      "count": 787
+      "count": 788
     },
     {
       "label": "Driving While License Suspended",
@@ -128,7 +128,7 @@
     },
     {
       "label": "Obstruction",
-      "count": 193
+      "count": 194
     },
     {
       "label": "Harassment",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3586
+      "count": 3588
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26879.32,
+    "mean": 26877.63,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2577
+    "count": 2574
   },
   "stay": {
     "mean": 21.7,
@@ -291,12 +291,6 @@
       "count": 3
     },
     {
-      "category": "Motor Vehicle Theft",
-      "medianBail": 50000,
-      "meanBail": 51111.11,
-      "count": 9
-    },
-    {
       "category": "Possession of Stolen Vehicle",
       "medianBail": 50000,
       "meanBail": 63346.15,
@@ -307,6 +301,12 @@
       "medianBail": 50000,
       "meanBail": 58230.77,
       "count": 13
+    },
+    {
+      "category": "Motor Vehicle Theft",
+      "medianBail": 50000,
+      "meanBail": 51250,
+      "count": 8
     },
     {
       "category": "Residential Burglary",
@@ -407,8 +407,8 @@
     {
       "category": "Assault",
       "medianBail": 10000,
-      "meanBail": 75218.45,
-      "count": 103
+      "meanBail": 75710.78,
+      "count": 102
     },
     {
       "category": "Assault (Child)",
@@ -425,8 +425,8 @@
     {
       "category": "Domestic Violence",
       "medianBail": 5000,
-      "meanBail": 35348.09,
-      "count": 235
+      "meanBail": 35456.41,
+      "count": 234
     },
     {
       "category": "DUI",
@@ -569,6 +569,7 @@
   ],
   "chargesByRace": {
     "Black": {
+      "DUI": 53,
       "Domestic Violence": 99,
       "DOC Warrant": 28,
       "Attempt to Elude": 9,
@@ -576,7 +577,6 @@
       "Failure to Appear": 86,
       "Protection Order Violation": 40,
       "Other": 27,
-      "DUI": 52,
       "Driving While License Suspended": 58,
       "Assault": 47,
       "Sex Offense": 2,
@@ -682,11 +682,11 @@
       "Weapons": 53,
       "Public Order": 12,
       "Theft (3rd Degree)": 224,
+      "Obstruction": 137,
       "Driving While License Suspended": 355,
       "Failure to Comply (Sentence)": 53,
       "Hit and Run": 72,
       "Other": 155,
-      "Obstruction": 136,
       "Child Exploitation / CSAM": 20,
       "Sex Offense": 23,
       "PR / Bail Revocation": 22,
@@ -819,9 +819,9 @@
   },
   "chargesBySex": {
     "Male": {
+      "DUI": 519,
       "Domestic Violence": 551,
       "DOC Warrant": 186,
-      "DUI": 518,
       "Resisting Arrest": 76,
       "Stalking": 18,
       "Protection Order Violation": 191,
@@ -836,7 +836,7 @@
       "Failure to Appear": 584,
       "Other": 166,
       "Harassment": 127,
-      "Obstruction": 134,
+      "Obstruction": 135,
       "Weapons": 67,
       "Public Order": 9,
       "Theft (3rd Degree)": 179,
@@ -1209,13 +1209,13 @@
     },
     {
       "month": "2026-12",
-      "count": 210
+      "count": 211
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1271,
+      "count": 1272,
       "pct": 21
     },
     {
@@ -1272,8 +1272,8 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2616,
-      "pct": 30.3
+      "count": 2618,
+      "pct": 30.4
     },
     {
       "label": "Felony",
@@ -1386,7 +1386,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3602,
+      "count": 3604,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1399,7 +1399,7 @@
         },
         {
           "label": "DUI",
-          "count": 378
+          "count": 379
         },
         {
           "label": "Driving While License Suspended",
@@ -1853,7 +1853,7 @@
         },
         {
           "label": "DUI",
-          "count": 230
+          "count": 231
         },
         {
           "label": "Driving While License Suspended",
@@ -2017,7 +2017,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 369
+          "count": 370
         },
         {
           "label": "Court / Supervision",
@@ -2255,7 +2255,7 @@
         "avgWeight": 181,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 493
+        "n": 494
       },
       {
         "charge": "Driving While License Suspended",
@@ -2318,7 +2318,7 @@
         "avgWeight": 181,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 134
+        "n": 135
       },
       {
         "charge": "Harassment",
@@ -2441,7 +2441,7 @@
       },
       {
         "charge": "Motor Vehicle Theft",
-        "avgWeight": 187,
+        "avgWeight": 186,
         "avgHeight": "5'9\"",
         "topRace": "White",
         "n": 25
@@ -2915,7 +2915,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3941
+      "count": 3942
     }
   ],
   "ftaOriginalCharges": {
