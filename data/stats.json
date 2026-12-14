@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T08:26:22.768Z",
+  "generatedAt": "2026-12-14T08:56:23.935Z",
   "bookingCounts": {
-    "total": 3939,
-    "inCustody": 256,
+    "total": 3941,
+    "inCustody": 258,
     "released": 3683
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2691,
+      "count": 2693,
       "pct": 68.3
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2800,
+      "count": 2802,
       "pct": 71.1
     },
     {
@@ -61,7 +61,7 @@
       },
       {
         "label": "26–35",
-        "count": 1104
+        "count": 1106
       },
       {
         "label": "36–45",
@@ -92,7 +92,7 @@
     },
     {
       "label": "DUI",
-      "count": 784
+      "count": 786
     },
     {
       "label": "Driving While License Suspended",
@@ -154,7 +154,7 @@
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
-      "count": 443
+      "count": 445
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
@@ -162,7 +162,7 @@
     },
     {
       "label": "WASHINGTON STATE PATROL",
-      "count": 311
+      "count": 312
     },
     {
       "label": "GIG HARBOR POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26923.25,
+    "mean": 26896.75,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2573
+    "count": 2576
   },
   "stay": {
     "mean": 21.7,
@@ -425,8 +425,8 @@
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 16500.27,
-      "count": 368
+      "meanBail": 16438.11,
+      "count": 370
     },
     {
       "category": "Hit and Run",
@@ -549,16 +549,16 @@
       "count": 26
     },
     {
+      "category": "Resisting Arrest",
+      "medianBail": 1250,
+      "meanBail": 2416.67,
+      "count": 18
+    },
+    {
       "category": "Criminal Trespass",
       "medianBail": 1000,
       "meanBail": 2819.23,
       "count": 130
-    },
-    {
-      "category": "Resisting Arrest",
-      "medianBail": 1000,
-      "meanBail": 2411.76,
-      "count": 17
     },
     {
       "category": "Failure to Register (Sex Offender)",
@@ -569,9 +569,10 @@
   ],
   "chargesByRace": {
     "White": {
+      "DUI": 556,
+      "Resisting Arrest": 75,
       "DOC Warrant": 178,
       "Stalking": 16,
-      "DUI": 554,
       "Domestic Violence": 601,
       "Protection Order Violation": 192,
       "Motor Vehicle Theft": 27,
@@ -582,7 +583,6 @@
       "Possession of Stolen Vehicle": 34,
       "Drug Offense": 296,
       "Assault": 185,
-      "Resisting Arrest": 74,
       "Failure to Appear": 638,
       "Weapons": 53,
       "Public Order": 12,
@@ -819,9 +819,10 @@
   },
   "chargesBySex": {
     "Male": {
+      "DUI": 517,
+      "Resisting Arrest": 76,
       "DOC Warrant": 185,
       "Stalking": 18,
-      "DUI": 515,
       "Domestic Violence": 548,
       "Protection Order Violation": 191,
       "Motor Vehicle Theft": 25,
@@ -832,7 +833,6 @@
       "Drug Offense": 275,
       "Driving While License Suspended": 364,
       "Assault": 210,
-      "Resisting Arrest": 75,
       "Failure to Appear": 584,
       "Other": 166,
       "Harassment": 127,
@@ -1034,9 +1034,9 @@
     }
   ],
   "recidivism": {
-    "rate": 18,
+    "rate": 17.9,
     "repeatBookerCount": 558,
-    "totalIndividuals": 3108,
+    "totalIndividuals": 3110,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1209,13 +1209,13 @@
     },
     {
       "month": "2026-12",
-      "count": 205
+      "count": 207
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1268,
+      "count": 1270,
       "pct": 21
     },
     {
@@ -1235,8 +1235,8 @@
     },
     {
       "label": "Other",
-      "count": 547,
-      "pct": 9
+      "count": 548,
+      "pct": 9.1
     },
     {
       "label": "Order Violations",
@@ -1272,8 +1272,8 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2612,
-      "pct": 30.3
+      "count": 2615,
+      "pct": 30.4
     },
     {
       "label": "Felony",
@@ -1440,7 +1440,7 @@
     },
     {
       "name": "Port Orchard PD",
-      "count": 444,
+      "count": 446,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1453,7 +1453,7 @@
         },
         {
           "label": "DUI",
-          "count": 33
+          "count": 34
         },
         {
           "label": "Assault",
@@ -1494,12 +1494,12 @@
     },
     {
       "name": "WASHINGTON STATE PATROL",
-      "count": 311,
+      "count": 312,
       "topCharge": "DUI",
       "chargeBreakdown": [
         {
           "label": "DUI",
-          "count": 121
+          "count": 122
         },
         {
           "label": "Driving While License Suspended",
@@ -1853,7 +1853,7 @@
         },
         {
           "label": "DUI",
-          "count": 227
+          "count": 229
         },
         {
           "label": "Driving While License Suspended",
@@ -2017,7 +2017,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 366
+          "count": 368
         },
         {
           "label": "Court / Supervision",
@@ -2033,7 +2033,7 @@
         },
         {
           "label": "Other",
-          "count": 160
+          "count": 161
         },
         {
           "label": "Order Violations",
@@ -2255,7 +2255,7 @@
         "avgWeight": 181,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 490
+        "n": 492
       },
       {
         "charge": "Driving While License Suspended",
@@ -2915,7 +2915,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3936
+      "count": 3938
     }
   ],
   "ftaOriginalCharges": {
