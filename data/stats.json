@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-14T06:26:20.989Z",
+  "generatedAt": "2026-12-14T06:56:20.318Z",
   "bookingCounts": {
-    "total": 3937,
+    "total": 3938,
     "inCustody": 255,
-    "released": 3682
+    "released": 3683
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2689,
+      "count": 2690,
       "pct": 68.3
     },
     {
       "label": "Female",
       "count": 884,
-      "pct": 22.5
+      "pct": 22.4
     },
     {
       "label": "Unknown",
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2798,
+      "count": 2799,
       "pct": 71.1
     },
     {
@@ -61,7 +61,7 @@
       },
       {
         "label": "26–35",
-        "count": 1103
+        "count": 1104
       },
       {
         "label": "36–45",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3577
+      "count": 3578
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -197,7 +197,7 @@
     "median": 2,
     "min": 0,
     "max": 1233.4,
-    "count": 3676,
+    "count": 3677,
     "histogram": [
       {
         "label": "< 1 day",
@@ -209,7 +209,7 @@
       },
       {
         "label": "4–7 days",
-        "count": 307
+        "count": 308
       },
       {
         "label": "1–2 weeks",
@@ -569,6 +569,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "Stalking": 16,
       "DUI": 554,
       "Domestic Violence": 601,
       "Protection Order Violation": 192,
@@ -619,7 +620,6 @@
       "Local / Tribal Code": 21,
       "Witness Tampering": 7,
       "Indecent Exposure": 12,
-      "Stalking": 15,
       "Residential Burglary": 24,
       "Arson": 11,
       "Homicide": 20,
@@ -819,6 +819,7 @@
   },
   "chargesBySex": {
     "Male": {
+      "Stalking": 18,
       "DUI": 515,
       "Domestic Violence": 548,
       "Protection Order Violation": 191,
@@ -870,7 +871,6 @@
       "Court Hold": 11,
       "Witness Tampering": 8,
       "Indecent Exposure": 17,
-      "Stalking": 17,
       "Residential Burglary": 24,
       "Arson": 11,
       "Homicide": 25,
@@ -998,7 +998,7 @@
     },
     {
       "label": "Released",
-      "count": 903
+      "count": 904
     },
     {
       "label": "Scheduled Release / Time Served",
@@ -1034,8 +1034,8 @@
     }
   ],
   "recidivism": {
-    "rate": 17.9,
-    "repeatBookerCount": 557,
+    "rate": 18,
+    "repeatBookerCount": 558,
     "totalIndividuals": 3108,
     "repeatBookers": [
       {
@@ -1209,7 +1209,7 @@
     },
     {
       "month": "2026-12",
-      "count": 203
+      "count": 204
     }
   ],
   "crimeTypes": [
@@ -1240,7 +1240,7 @@
     },
     {
       "label": "Order Violations",
-      "count": 455,
+      "count": 456,
       "pct": 7.5
     },
     {
@@ -1277,7 +1277,7 @@
     },
     {
       "label": "Felony",
-      "count": 1746,
+      "count": 1747,
       "pct": 20.3
     },
     {
@@ -1386,7 +1386,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3593,
+      "count": 3594,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1810,8 +1810,8 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3682,
-    "withBail": 1632,
+    "total": 3683,
+    "withBail": 1633,
     "pct": 44.3
   },
   "chargesByAgeGroup": [
@@ -2037,7 +2037,7 @@
         },
         {
           "label": "Order Violations",
-          "count": 128
+          "count": 129
         },
         {
           "label": "Drug",
@@ -2510,6 +2510,13 @@
         "n": 20
       },
       {
+        "charge": "Stalking",
+        "avgWeight": 191,
+        "avgHeight": "5'10\"",
+        "topRace": "White",
+        "n": 17
+      },
+      {
         "charge": "Indecent Exposure",
         "avgWeight": 182,
         "avgHeight": "5'10\"",
@@ -2519,13 +2526,6 @@
       {
         "charge": "Burglary (1st Degree)",
         "avgWeight": 176,
-        "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 16
-      },
-      {
-        "charge": "Stalking",
-        "avgWeight": 191,
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 16
@@ -2915,7 +2915,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3934
+      "count": 3935
     }
   ],
   "ftaOriginalCharges": {
