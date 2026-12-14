@@ -1078,7 +1078,7 @@
         "bondAmount": null,
         "cashAmount": null,
         "courtCase": null,
-        "nextCourtDate": "12/14/2026",
+        "nextCourtDate": "12/15/2026",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "12/12/2026",
         "courtType": "BM"
@@ -1105,41 +1105,41 @@
     "charges": [
       {
         "violation": "9A.36.041(2) - ASSAULT-4 - DV",
-        "cleared": false,
+        "cleared": true,
         "addDesc": "ASLT 4 DV",
-        "clearance": null,
-        "bondBailType": "NOBD",
+        "clearance": "RF",
+        "bondBailType": "RF",
         "bondAmount": null,
         "cashAmount": null,
         "courtCase": null,
-        "nextCourtDate": "12/14/2026",
+        "nextCourtDate": null,
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "12/12/2026",
-        "courtType": "BM"
+        "courtType": null
+      },
+      {
+        "violation": "7.105.450(1) - PROTECTION ORDER VIOLATION",
+        "cleared": true,
+        "addDesc": "POV",
+        "clearance": "RF",
+        "bondBailType": "RF",
+        "bondAmount": null,
+        "cashAmount": null,
+        "courtCase": null,
+        "nextCourtDate": null,
+        "arrestAgency": "BREMERTON POLICE DEPARTMENT",
+        "arrestDate": "12/12/2026",
+        "courtType": null
       },
       {
         "violation": "7.105.450(1) - PROTECTION ORDER VIOLATION",
         "cleared": false,
-        "addDesc": "POV",
+        "addDesc": "POV DV",
         "clearance": null,
         "bondBailType": "NOBD",
         "bondAmount": null,
         "cashAmount": null,
-        "courtCase": null,
-        "nextCourtDate": "12/14/2026",
-        "arrestAgency": "BREMERTON POLICE DEPARTMENT",
-        "arrestDate": "12/12/2026",
-        "courtType": "BM"
-      },
-      {
-        "violation": "7.105.450(1) - PROTECTION ORDER VIOLATION",
-        "cleared": false,
-        "addDesc": "POV",
-        "clearance": null,
-        "bondBailType": "NOBD",
-        "bondAmount": null,
-        "cashAmount": null,
-        "courtCase": null,
+        "courtCase": "51748001",
         "nextCourtDate": "12/14/2026",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "12/12/2026",
@@ -1990,7 +1990,7 @@
         "bondAmount": 15000,
         "cashAmount": null,
         "courtCase": null,
-        "nextCourtDate": "12/12/2026",
+        "nextCourtDate": "12/14/2026",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/11/2026",
         "courtType": "SC"
@@ -2004,7 +2004,7 @@
         "bondAmount": null,
         "cashAmount": null,
         "courtCase": null,
-        "nextCourtDate": "12/12/2026",
+        "nextCourtDate": "12/14/2026",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/11/2026",
         "courtType": "SC"
@@ -2161,9 +2161,9 @@
     "charges": [
       {
         "violation": "9A.76.190(3)(B) - FAILURE TO APPEAR / CONTEMPT OF COURT - MISD",
-        "cleared": false,
+        "cleared": true,
         "addDesc": "ASLT 3",
-        "clearance": null,
+        "clearance": "RT",
         "bondBailType": "C/B",
         "bondAmount": 50000,
         "cashAmount": null,
@@ -2175,9 +2175,9 @@
       },
       {
         "violation": "9A.76.190(3)(B) - FAILURE TO APPEAR / CONTEMPT OF COURT - MISD",
-        "cleared": false,
+        "cleared": true,
         "addDesc": "DUI",
-        "clearance": null,
+        "clearance": "RT",
         "bondBailType": "C/B",
         "bondAmount": 50000,
         "cashAmount": null,
@@ -2198,8 +2198,8 @@
     "inmateId": "40061135",
     "schedRelease": null,
     "firstSeen": "12/11/2026, 09:53:34",
-    "releasedAt": null,
-    "status": "in_custody"
+    "releasedAt": "12/14/2026, 07:53:41",
+    "status": "released"
   },
   {
     "type": "BOOKED",
@@ -2837,9 +2837,9 @@
     "charges": [
       {
         "violation": "46.61.502(5) - DUI -GM- DRIVING UNDER THE INFLUENCE",
-        "cleared": false,
+        "cleared": true,
         "addDesc": null,
-        "clearance": null,
+        "clearance": "TS",
         "bondBailType": "GL",
         "bondAmount": null,
         "cashAmount": null,
@@ -2860,8 +2860,8 @@
     "inmateId": "40581981",
     "schedRelease": "12/14/2026",
     "firstSeen": "12/10/2026, 10:23:34",
-    "releasedAt": null,
-    "status": "in_custody"
+    "releasedAt": "12/14/2026, 07:53:40",
+    "status": "released"
   },
   {
     "type": "BOOKED",
@@ -3756,9 +3756,9 @@
       },
       {
         "violation": "9A.76.190(3)(B) - FAILURE TO APPEAR / CONTEMPT OF COURT - MISD",
-        "cleared": false,
+        "cleared": true,
         "addDesc": "NEG DRIVIN",
-        "clearance": null,
+        "clearance": "COOP",
         "bondBailType": "C/B",
         "bondAmount": 500,
         "cashAmount": null,
@@ -3779,8 +3779,8 @@
     "inmateId": "50005770",
     "schedRelease": null,
     "firstSeen": "12/09/2026, 10:23:34",
-    "releasedAt": null,
-    "status": "in_custody"
+    "releasedAt": "12/14/2026, 07:53:40",
+    "status": "released"
   },
   {
     "type": "BOOKED",
@@ -13724,8 +13724,8 @@
     "inmateId": "50005712",
     "schedRelease": "12/14/2026",
     "firstSeen": "11/24/2026, 20:53:31",
-    "releasedAt": null,
-    "status": "in_custody"
+    "releasedAt": "12/14/2026, 07:53:39",
+    "status": "released"
   },
   {
     "type": "BOOKED",
@@ -17652,8 +17652,8 @@
     "inmateId": "40183143",
     "schedRelease": "12/14/2026",
     "firstSeen": "11/17/2026, 11:40:30",
-    "releasedAt": null,
-    "status": "in_custody"
+    "releasedAt": "12/14/2026, 07:53:38",
+    "status": "released"
   },
   {
     "type": "BOOKED",
@@ -22728,6 +22728,20 @@
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "11/08/2026",
         "courtType": "DS"
+      },
+      {
+        "violation": "9A.76.190(3)(B) - FAILURE TO APPEAR / CONTEMPT OF COURT - MISD",
+        "cleared": true,
+        "addDesc": "FTA OBSTUC L/E CRIM TRESS 1 THEFT 3",
+        "clearance": "RL",
+        "bondBailType": "OOC",
+        "bondAmount": null,
+        "cashAmount": null,
+        "courtCase": "50365916",
+        "nextCourtDate": "12/14/2026",
+        "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
+        "arrestDate": "12/14/2026",
+        "courtType": "BM"
       }
     ],
     "age": "34",
@@ -23627,9 +23641,9 @@
       },
       {
         "violation": "9A.56.350(3) - THEFT-ORGANIZED RETAIL-2",
-        "cleared": false,
+        "cleared": true,
         "addDesc": null,
-        "clearance": null,
+        "clearance": "RT",
         "bondBailType": "C/B",
         "bondAmount": 150000,
         "cashAmount": null,
@@ -23683,9 +23697,9 @@
       },
       {
         "violation": "9A.76.190(3)(A) - FAILURE TO APPEAR / CONTEMPT OF COURT - FELONY",
-        "cleared": false,
+        "cleared": true,
         "addDesc": "ORG RETAIL THEFT 2",
-        "clearance": null,
+        "clearance": "RT",
         "bondBailType": "CC",
         "bondAmount": null,
         "cashAmount": null,
@@ -23697,9 +23711,9 @@
       },
       {
         "violation": "9A.56.050(2) - THEFT-3",
-        "cleared": false,
+        "cleared": true,
         "addDesc": null,
-        "clearance": null,
+        "clearance": "RT",
         "bondBailType": "CC",
         "bondAmount": null,
         "cashAmount": null,
@@ -23720,8 +23734,8 @@
     "inmateId": "40458844",
     "schedRelease": null,
     "firstSeen": "11/06/2026, 22:25:47",
-    "releasedAt": null,
-    "status": "in_custody"
+    "releasedAt": "12/14/2026, 07:53:38",
+    "status": "released"
   },
   {
     "type": "BOOKED",
@@ -60213,9 +60227,9 @@
       },
       {
         "violation": "9A.36.021(2)(A) - ASSAULT-2 -DV",
-        "cleared": false,
+        "cleared": true,
         "addDesc": null,
-        "clearance": null,
+        "clearance": "RT",
         "bondBailType": "C/B",
         "bondAmount": 200000,
         "cashAmount": null,
@@ -60227,9 +60241,9 @@
       },
       {
         "violation": "7.105.450(5)(A) - PROTECTION ORDER VIO PREV CONV ATTEMPT",
-        "cleared": false,
+        "cleared": true,
         "addDesc": null,
-        "clearance": null,
+        "clearance": "RT",
         "bondBailType": "C/B",
         "bondAmount": null,
         "cashAmount": null,
@@ -60241,9 +60255,9 @@
       },
       {
         "violation": "9A.46.020(2)(B) - HARASSMENT PREV CONV OR THREAT TO KILL",
-        "cleared": false,
+        "cleared": true,
         "addDesc": null,
-        "clearance": null,
+        "clearance": "RT",
         "bondBailType": "C/B",
         "bondAmount": null,
         "cashAmount": null,
@@ -60297,9 +60311,9 @@
       },
       {
         "violation": "9A.36.041(2) - ASSAULT-4 - DV",
-        "cleared": false,
+        "cleared": true,
         "addDesc": null,
-        "clearance": null,
+        "clearance": "RT",
         "bondBailType": "CC",
         "bondAmount": null,
         "cashAmount": null,
@@ -60320,8 +60334,8 @@
     "inmateId": "30033277",
     "schedRelease": "10/13/2026",
     "firstSeen": "09/07/2026, 20:43:24",
-    "releasedAt": null,
-    "status": "in_custody"
+    "releasedAt": "12/14/2026, 07:53:37",
+    "status": "released"
   },
   {
     "type": "BOOKED",
