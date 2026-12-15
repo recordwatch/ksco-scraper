@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-15T05:56:09.759Z",
+  "generatedAt": "2026-12-15T06:25:58.097Z",
   "bookingCounts": {
-    "total": 3950,
-    "inCustody": 243,
-    "released": 3707
+    "total": 3951,
+    "inCustody": 242,
+    "released": 3709
   },
   "gender": [
     {
       "label": "Male",
       "count": 2700,
-      "pct": 68.4
+      "pct": 68.3
     },
     {
       "label": "Female",
-      "count": 886,
-      "pct": 22.4
+      "count": 887,
+      "pct": 22.5
     },
     {
       "label": "Unknown",
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2806,
+      "count": 2807,
       "pct": 71
     },
     {
@@ -65,7 +65,7 @@
       },
       {
         "label": "36–45",
-        "count": 1183
+        "count": 1184
       },
       {
         "label": "46–55",
@@ -84,7 +84,7 @@
   "topCharges": [
     {
       "label": "Domestic Violence",
-      "count": 853
+      "count": 854
     },
     {
       "label": "Failure to Appear",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2710
+      "count": 2711
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -197,15 +197,15 @@
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3701,
+    "count": 3703,
     "histogram": [
       {
         "label": "< 1 day",
-        "count": 1277
+        "count": 1278
       },
       {
         "label": "1–3 days",
-        "count": 839
+        "count": 840
       },
       {
         "label": "4–7 days",
@@ -569,6 +569,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "Domestic Violence": 603,
       "Local / Tribal Code": 22,
       "Protection Order Violation": 193,
       "DOC Warrant": 179,
@@ -576,7 +577,6 @@
       "DUI": 557,
       "Resisting Arrest": 75,
       "Stalking": 16,
-      "Domestic Violence": 602,
       "Motor Vehicle Theft": 27,
       "Reckless Driving": 33,
       "Criminal Trespass": 200,
@@ -819,6 +819,7 @@
   },
   "chargesBySex": {
     "Female": {
+      "Domestic Violence": 220,
       "Local / Tribal Code": 7,
       "DOC Warrant": 34,
       "Theft (3rd Degree)": 94,
@@ -826,7 +827,6 @@
       "DUI": 169,
       "Harassment": 23,
       "Theft (2nd Degree)": 37,
-      "Domestic Violence": 219,
       "Protection Order Violation": 61,
       "Weapons": 7,
       "Drug Offense": 87,
@@ -990,11 +990,11 @@
   "releaseReasons": [
     {
       "label": "FTA / Contempt Resolved",
-      "count": 1253
+      "count": 1254
     },
     {
       "label": "Released",
-      "count": 914
+      "count": 915
     },
     {
       "label": "Released (Unknown Reason)",
@@ -1034,8 +1034,8 @@
     }
   ],
   "recidivism": {
-    "rate": 17.9,
-    "repeatBookerCount": 559,
+    "rate": 18,
+    "repeatBookerCount": 560,
     "totalIndividuals": 3116,
     "repeatBookers": [
       {
@@ -1209,7 +1209,7 @@
     },
     {
       "month": "2026-12",
-      "count": 216
+      "count": 217
     }
   ],
   "crimeTypes": [
@@ -1220,7 +1220,7 @@
     },
     {
       "label": "Violent",
-      "count": 1146,
+      "count": 1147,
       "pct": 18.9
     },
     {
@@ -1272,8 +1272,8 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2620,
-      "pct": 30.3
+      "count": 2621,
+      "pct": 30.4
     },
     {
       "label": "Felony",
@@ -1341,12 +1341,6 @@
       "count": 3
     },
     {
-      "category": "Stalking",
-      "avgDays": 17.3,
-      "medianDays": 18.6,
-      "count": 3
-    },
-    {
       "category": "Assault",
       "avgDays": 15.8,
       "medianDays": 1.4,
@@ -1375,6 +1369,12 @@
       "avgDays": 13.3,
       "medianDays": 1.6,
       "count": 242
+    },
+    {
+      "category": "Stalking",
+      "avgDays": 13.2,
+      "medianDays": 9.8,
+      "count": 4
     },
     {
       "category": "Court Hold",
@@ -1413,7 +1413,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2710,
+      "count": 2711,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1422,7 +1422,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 303
+          "count": 304
         },
         {
           "label": "Driving While License Suspended",
@@ -1810,8 +1810,8 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3707,
-    "withBail": 1642,
+    "total": 3709,
+    "withBail": 1644,
     "pct": 44.3
   },
   "chargesByAgeGroup": [
@@ -1874,7 +1874,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 265
+          "count": 266
         },
         {
           "label": "DUI",
@@ -2066,7 +2066,7 @@
         },
         {
           "label": "Violent",
-          "count": 338
+          "count": 339
         },
         {
           "label": "Traffic / DUI",
@@ -2248,7 +2248,7 @@
         "avgWeight": 159,
         "avgHeight": "5'4\"",
         "topRace": "White",
-        "n": 206
+        "n": 207
       },
       {
         "charge": "DUI",
@@ -2915,7 +2915,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3947
+      "count": 3948
     }
   ],
   "ftaOriginalCharges": {
