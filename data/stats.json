@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:26:17.227Z",
+  "generatedAt": "2026-12-16T05:55:52.511Z",
   "bookingCounts": {
     "total": 3960,
     "inCustody": 235,
@@ -111,12 +111,12 @@
       "count": 287
     },
     {
-      "label": "Protection Order Violation",
+      "label": "Criminal Trespass",
       "count": 264
     },
     {
-      "label": "Criminal Trespass",
-      "count": 263
+      "label": "Protection Order Violation",
+      "count": 264
     },
     {
       "label": "DOC Warrant",
@@ -128,7 +128,7 @@
     },
     {
       "label": "Obstruction",
-      "count": 195
+      "count": 196
     },
     {
       "label": "Harassment",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2713
+      "count": 2715
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26290.32,
+    "mean": 26280.52,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2580
+    "count": 2581
   },
   "stay": {
     "mean": 21.7,
@@ -423,16 +423,16 @@
       "count": 4
     },
     {
+      "category": "Obstruction",
+      "medianBail": 5000,
+      "meanBail": 5108.7,
+      "count": 46
+    },
+    {
       "category": "DUI",
       "medianBail": 5000,
       "meanBail": 17173.71,
       "count": 369
-    },
-    {
-      "category": "Obstruction",
-      "medianBail": 5000,
-      "meanBail": 5200,
-      "count": 45
     },
     {
       "category": "Domestic Violence",
@@ -569,11 +569,12 @@
   ],
   "chargesByRace": {
     "Native American": {
+      "Obstruction": 10,
+      "Criminal Trespass": 10,
       "Domestic Violence": 17,
       "Failure to Appear": 36,
       "DUI": 20,
       "Driving While License Suspended": 15,
-      "Obstruction": 9,
       "Weapons": 2,
       "PR / Bail Revocation": 3,
       "Local / Tribal Code": 26,
@@ -582,7 +583,6 @@
       "Theft (3rd Degree)": 12,
       "Protection Order Violation": 5,
       "Resisting Arrest": 3,
-      "Criminal Trespass": 9,
       "Drug Offense": 13,
       "Making False Statements": 2,
       "DOC Warrant": 6,
@@ -819,12 +819,13 @@
   },
   "chargesBySex": {
     "Male": {
+      "Obstruction": 137,
+      "Criminal Trespass": 200,
       "Theft (3rd Degree)": 180,
       "Failure to Appear": 586,
       "Driving While License Suspended": 365,
       "DUI": 521,
       "Possession of Stolen Property": 24,
-      "Obstruction": 136,
       "Protection Order Violation": 192,
       "Domestic Violence": 552,
       "DOC Warrant": 186,
@@ -832,7 +833,6 @@
       "Stalking": 18,
       "Motor Vehicle Theft": 25,
       "Reckless Driving": 35,
-      "Criminal Trespass": 199,
       "Attempt to Elude": 38,
       "Possession of Stolen Vehicle": 31,
       "Drug Offense": 275,
@@ -1230,13 +1230,13 @@
     },
     {
       "label": "Property",
-      "count": 829,
+      "count": 830,
       "pct": 13.6
     },
     {
       "label": "Other",
-      "count": 550,
-      "pct": 9
+      "count": 551,
+      "pct": 9.1
     },
     {
       "label": "Order Violations",
@@ -1267,12 +1267,12 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2916,
+      "count": 2917,
       "pct": 33.7
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2626,
+      "count": 2627,
       "pct": 30.4
     },
     {
@@ -1283,7 +1283,7 @@
     {
       "label": "Unknown",
       "count": 1354,
-      "pct": 15.7
+      "pct": 15.6
     }
   ],
   "avgCharges": {
@@ -1413,7 +1413,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2713,
+      "count": 2715,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1434,7 +1434,7 @@
         },
         {
           "label": "Criminal Trespass",
-          "count": 184
+          "count": 185
         }
       ]
     },
@@ -2029,11 +2029,11 @@
         },
         {
           "label": "Property",
-          "count": 210
+          "count": 211
         },
         {
           "label": "Other",
-          "count": 161
+          "count": 162
         },
         {
           "label": "Order Violations",
@@ -2283,7 +2283,7 @@
         "avgWeight": 181,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 197
+        "n": 198
       },
       {
         "charge": "Protection Order Violation",
@@ -2318,7 +2318,7 @@
         "avgWeight": 181,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 136
+        "n": 137
       },
       {
         "charge": "Harassment",
