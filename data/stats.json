@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:26:11.961Z",
+  "generatedAt": "2026-12-16T18:56:12.907Z",
   "bookingCounts": {
     "total": 3966,
     "inCustody": 240,
@@ -84,7 +84,7 @@
   "topCharges": [
     {
       "label": "Domestic Violence",
-      "count": 856
+      "count": 857
     },
     {
       "label": "Failure to Appear",
@@ -104,7 +104,7 @@
     },
     {
       "label": "Assault",
-      "count": 298
+      "count": 297
     },
     {
       "label": "Theft (3rd Degree)",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26231.36,
+    "mean": 25869.16,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2588
+    "count": 2585
   },
   "stay": {
     "mean": 21.7,
@@ -375,12 +375,6 @@
       "count": 4
     },
     {
-      "category": "Assault",
-      "medianBail": 10000,
-      "meanBail": 76198.02,
-      "count": 101
-    },
-    {
       "category": "Protection Order Violation",
       "medianBail": 10000,
       "meanBail": 24126.58,
@@ -411,6 +405,12 @@
       "count": 18
     },
     {
+      "category": "Assault",
+      "medianBail": 10000,
+      "meanBail": 76910,
+      "count": 100
+    },
+    {
       "category": "Assault (Child)",
       "medianBail": 10000,
       "meanBail": 10000,
@@ -425,20 +425,20 @@
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 17051.07,
-      "count": 374
+      "meanBail": 14415.82,
+      "count": 373
     },
     {
       "category": "Obstruction",
       "medianBail": 5000,
-      "meanBail": 5170.21,
-      "count": 47
+      "meanBail": 5173.91,
+      "count": 46
     },
     {
       "category": "Domestic Violence",
       "medianBail": 5000,
-      "meanBail": 36973.5,
-      "count": 234
+      "meanBail": 36837.45,
+      "count": 235
     },
     {
       "category": "Hit and Run",
@@ -515,8 +515,8 @@
     {
       "category": "Theft (3rd Degree)",
       "medianBail": 2500,
-      "meanBail": 4165.48,
-      "count": 126
+      "meanBail": 4118.8,
+      "count": 125
     },
     {
       "category": "Failure to Appear",
@@ -625,11 +625,10 @@
       "Traffic / Obstruction": 11,
       "Drug Offense": 298,
       "DUI": 560,
-      "Assault": 186,
+      "Domestic Violence": 605,
       "Theft (3rd Degree)": 227,
       "Failure to Appear": 642,
       "Driving While License Suspended": 356,
-      "Domestic Violence": 604,
       "Possession of Stolen Property": 23,
       "Local / Tribal Code": 22,
       "Protection Order Violation": 193,
@@ -641,6 +640,7 @@
       "Harassment": 113,
       "Theft (2nd Degree)": 91,
       "Possession of Stolen Vehicle": 34,
+      "Assault": 185,
       "Weapons": 53,
       "Public Order": 12,
       "Failure to Comply (Sentence)": 53,
@@ -873,19 +873,19 @@
       "Driving While License Suspended": 366,
       "Hit and Run": 77,
       "DUI": 522,
-      "Assault": 211,
+      "Domestic Violence": 553,
       "Criminal Trespass": 200,
       "Theft (3rd Degree)": 180,
       "Failure to Appear": 586,
       "Possession of Stolen Property": 24,
       "Protection Order Violation": 192,
-      "Domestic Violence": 552,
       "Resisting Arrest": 76,
       "Stalking": 18,
       "Motor Vehicle Theft": 25,
       "Reckless Driving": 35,
       "Attempt to Elude": 38,
       "Possession of Stolen Vehicle": 31,
+      "Assault": 210,
       "Other": 166,
       "Harassment": 127,
       "Weapons": 67,
@@ -1391,7 +1391,7 @@
       "chargeBreakdown": [
         {
           "label": "Domestic Violence",
-          "count": 637
+          "count": 638
         },
         {
           "label": "Failure to Appear",
@@ -1407,7 +1407,7 @@
         },
         {
           "label": "Assault",
-          "count": 167
+          "count": 166
         }
       ]
     },
@@ -1899,7 +1899,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 115
+          "count": 116
         },
         {
           "label": "DUI",
@@ -2248,7 +2248,7 @@
         "avgWeight": 189,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 540
+        "n": 541
       },
       {
         "charge": "DUI",
@@ -2276,7 +2276,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 205
+        "n": 204
       },
       {
         "charge": "Criminal Trespass",
