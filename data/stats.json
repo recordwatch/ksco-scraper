@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T09:25:42.893Z",
+  "generatedAt": "2026-12-17T09:56:16.610Z",
   "bookingCounts": {
-    "total": 3985,
-    "inCustody": 249,
+    "total": 3986,
+    "inCustody": 250,
     "released": 3736
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2721,
+      "count": 2722,
       "pct": 68.3
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2827,
+      "count": 2828,
       "pct": 70.9
     },
     {
@@ -57,19 +57,19 @@
     "histogram": [
       {
         "label": "18–25",
-        "count": 578
+        "count": 576
       },
       {
         "label": "26–35",
-        "count": 1121
+        "count": 1122
       },
       {
         "label": "36–45",
-        "count": 1192
+        "count": 1193
       },
       {
         "label": "46–55",
-        "count": 592
+        "count": 593
       },
       {
         "label": "56–65",
@@ -96,7 +96,7 @@
     },
     {
       "label": "Driving While License Suspended",
-      "count": 505
+      "count": 506
     },
     {
       "label": "Drug Offense",
@@ -124,7 +124,7 @@
     },
     {
       "label": "Other",
-      "count": 226
+      "count": 227
     },
     {
       "label": "Obstruction",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2737
+      "count": 2740
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25714.31,
+    "mean": 25707.11,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2598
+    "count": 2599
   },
   "stay": {
     "mean": 21.6,
@@ -423,6 +423,12 @@
       "count": 4
     },
     {
+      "category": "Other",
+      "medianBail": 5000,
+      "meanBail": 8253.05,
+      "count": 82
+    },
+    {
       "category": "Domestic Violence",
       "medianBail": 5000,
       "meanBail": 36829.66,
@@ -451,12 +457,6 @@
       "medianBail": 5000,
       "meanBail": 5131.58,
       "count": 19
-    },
-    {
-      "category": "Other",
-      "medianBail": 5000,
-      "meanBail": 8268.52,
-      "count": 81
     },
     {
       "category": "Malicious Mischief",
@@ -569,13 +569,14 @@
   ],
   "chargesByRace": {
     "White": {
+      "Other": 156,
+      "Driving While License Suspended": 360,
+      "Making False Statements": 68,
       "Failure to Appear": 644,
       "DOC Warrant": 182,
-      "Driving While License Suspended": 359,
       "Domestic Violence": 608,
       "Assault": 186,
       "Theft (3rd Degree)": 228,
-      "Making False Statements": 67,
       "DUI": 562,
       "Drug Offense": 299,
       "Obstruction": 139,
@@ -595,7 +596,6 @@
       "Public Order": 12,
       "Failure to Comply (Sentence)": 53,
       "Hit and Run": 73,
-      "Other": 155,
       "Child Exploitation / CSAM": 20,
       "Sex Offense": 23,
       "PR / Bail Revocation": 22,
@@ -819,6 +819,9 @@
   },
   "chargesBySex": {
     "Male": {
+      "Other": 167,
+      "Driving While License Suspended": 370,
+      "Making False Statements": 65,
       "Failure to Appear": 589,
       "DOC Warrant": 190,
       "Assault": 212,
@@ -826,9 +829,7 @@
       "Domestic Violence": 555,
       "Protection Order Violation": 193,
       "Harassment": 128,
-      "Making False Statements": 64,
       "DUI": 523,
-      "Driving While License Suspended": 369,
       "PR / Bail Revocation": 24,
       "Drug Offense": 277,
       "Traffic / Obstruction": 10,
@@ -842,7 +843,6 @@
       "Reckless Driving": 35,
       "Attempt to Elude": 38,
       "Possession of Stolen Vehicle": 31,
-      "Other": 166,
       "Weapons": 67,
       "Public Order": 9,
       "Failure to Comply (Sentence)": 58,
@@ -1036,7 +1036,7 @@
   "recidivism": {
     "rate": 18.1,
     "repeatBookerCount": 568,
-    "totalIndividuals": 3134,
+    "totalIndividuals": 3135,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1209,13 +1209,13 @@
     },
     {
       "month": "2026-12",
-      "count": 251
+      "count": 252
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1290,
+      "count": 1291,
       "pct": 21.1
     },
     {
@@ -1235,7 +1235,7 @@
     },
     {
       "label": "Other",
-      "count": 553,
+      "count": 554,
       "pct": 9
     },
     {
@@ -1250,7 +1250,7 @@
     },
     {
       "label": "Fraud / Identity",
-      "count": 110,
+      "count": 111,
       "pct": 1.8
     },
     {
@@ -1267,7 +1267,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2937,
+      "count": 2938,
       "pct": 33.7
     },
     {
@@ -1278,12 +1278,12 @@
     {
       "label": "Felony",
       "count": 1763,
-      "pct": 20.3
+      "pct": 20.2
     },
     {
       "label": "Unknown",
-      "count": 1361,
-      "pct": 15.6
+      "count": 1363,
+      "pct": 15.7
     }
   ],
   "avgCharges": {
@@ -1413,7 +1413,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2737,
+      "count": 2740,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1426,7 +1426,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 237
+          "count": 238
         },
         {
           "label": "Drug Offense",
@@ -1828,11 +1828,11 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 75
+          "count": 74
         },
         {
           "label": "Driving While License Suspended",
-          "count": 59
+          "count": 58
         },
         {
           "label": "Assault",
@@ -1857,7 +1857,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 161
+          "count": 162
         },
         {
           "label": "Drug Offense",
@@ -1870,7 +1870,7 @@
       "topCharges": [
         {
           "label": "Failure to Appear",
-          "count": 315
+          "count": 316
         },
         {
           "label": "Domestic Violence",
@@ -1907,7 +1907,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 72
+          "count": 73
         },
         {
           "label": "Drug Offense",
@@ -1972,7 +1972,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 232
+          "count": 231
         },
         {
           "label": "Violent",
@@ -1980,7 +1980,7 @@
         },
         {
           "label": "Court / Supervision",
-          "count": 99
+          "count": 98
         },
         {
           "label": "Other",
@@ -2017,7 +2017,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 375
+          "count": 376
         },
         {
           "label": "Court / Supervision",
@@ -2062,7 +2062,7 @@
       "crimeTypes": [
         {
           "label": "Court / Supervision",
-          "count": 432
+          "count": 433
         },
         {
           "label": "Violent",
@@ -2111,7 +2111,7 @@
         },
         {
           "label": "Traffic / DUI",
-          "count": 165
+          "count": 166
         },
         {
           "label": "Violent",
@@ -2123,7 +2123,7 @@
         },
         {
           "label": "Other",
-          "count": 71
+          "count": 72
         },
         {
           "label": "Order Violations",
@@ -2139,7 +2139,7 @@
         },
         {
           "label": "Fraud / Identity",
-          "count": 11
+          "count": 12
         },
         {
           "label": "Weapons",
@@ -2262,7 +2262,7 @@
         "avgWeight": 184,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 360
+        "n": 361
       },
       {
         "charge": "Drug Offense",
@@ -2311,7 +2311,7 @@
         "avgWeight": 180,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 162
+        "n": 163
       },
       {
         "charge": "Obstruction",
@@ -2374,7 +2374,7 @@
         "avgWeight": 176,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 62
+        "n": 63
       },
       {
         "charge": "Failure to Comply (Sentence)",
@@ -2915,7 +2915,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 3982
+      "count": 3983
     }
   ],
   "ftaOriginalCharges": {
