@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T15:26:18.673Z",
+  "generatedAt": "2026-12-17T15:56:05.126Z",
   "bookingCounts": {
     "total": 3988,
-    "inCustody": 251,
-    "released": 3737
+    "inCustody": 249,
+    "released": 3739
   },
   "gender": [
     {
@@ -124,7 +124,7 @@
     },
     {
       "label": "Other",
-      "count": 227
+      "count": 228
     },
     {
       "label": "Obstruction",
@@ -186,18 +186,18 @@
     }
   ],
   "bail": {
-    "mean": 25707.11,
+    "mean": 25713.15,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2599
+    "count": 2598
   },
   "stay": {
     "mean": 21.6,
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3731,
+    "count": 3733,
     "histogram": [
       {
         "label": "< 1 day",
@@ -209,7 +209,7 @@
       },
       {
         "label": "4–7 days",
-        "count": 315
+        "count": 316
       },
       {
         "label": "1–2 weeks",
@@ -221,7 +221,7 @@
       },
       {
         "label": "1–3 months",
-        "count": 484
+        "count": 485
       },
       {
         "label": "3+ months",
@@ -501,12 +501,6 @@
       "count": 3
     },
     {
-      "category": "Making False Statements",
-      "medianBail": 3750,
-      "meanBail": 4307.69,
-      "count": 26
-    },
-    {
       "category": "Indecent Exposure",
       "medianBail": 3250,
       "meanBail": 25550,
@@ -529,6 +523,12 @@
       "medianBail": 2500,
       "meanBail": 4146.8,
       "count": 125
+    },
+    {
+      "category": "Making False Statements",
+      "medianBail": 2500,
+      "meanBail": 4080,
+      "count": 25
     },
     {
       "category": "Drug Offense",
@@ -570,7 +570,7 @@
   "chargesByRace": {
     "White": {
       "Domestic Violence": 608,
-      "Other": 156,
+      "Other": 157,
       "Driving While License Suspended": 360,
       "Making False Statements": 68,
       "Failure to Appear": 644,
@@ -582,7 +582,6 @@
       "Obstruction": 139,
       "Traffic / Obstruction": 11,
       "Possession of Stolen Property": 23,
-      "Local / Tribal Code": 22,
       "Protection Order Violation": 193,
       "Resisting Arrest": 75,
       "Stalking": 16,
@@ -618,6 +617,7 @@
       "Trafficking Stolen Property": 15,
       "Kidnapping / Unlawful Imprisonment": 10,
       "Court Hold": 9,
+      "Local / Tribal Code": 21,
       "Witness Tampering": 7,
       "Indecent Exposure": 12,
       "Residential Burglary": 24,
@@ -825,13 +825,12 @@
       "Theft (3rd Degree)": 96,
       "Failure to Appear": 211,
       "DUI": 171,
-      "Local / Tribal Code": 7,
+      "Other": 31,
       "DOC Warrant": 34,
       "Harassment": 23,
       "Theft (2nd Degree)": 37,
       "Weapons": 7,
       "Drug Offense": 87,
-      "Other": 30,
       "Burglary (2nd Degree)": 17,
       "Possession of Stolen Vehicle": 6,
       "Obstruction": 39,
@@ -851,6 +850,7 @@
       "Attempt to Elude": 7,
       "Community Custody Violation": 8,
       "Tampering with Evidence": 1,
+      "Local / Tribal Code": 6,
       "Indecent Exposure": 3,
       "Public Order": 5,
       "Forgery": 2,
@@ -990,7 +990,7 @@
   "releaseReasons": [
     {
       "label": "FTA / Contempt Resolved",
-      "count": 1264
+      "count": 1265
     },
     {
       "label": "Released",
@@ -1002,7 +1002,7 @@
     },
     {
       "label": "Scheduled Release / Time Served",
-      "count": 279
+      "count": 280
     },
     {
       "label": "DOC Transfer / Detainer",
@@ -1553,7 +1553,7 @@
       "chargeBreakdown": [
         {
           "label": "Local / Tribal Code",
-          "count": 43
+          "count": 42
         },
         {
           "label": "Failure to Appear",
@@ -1568,7 +1568,7 @@
           "count": 7
         },
         {
-          "label": "DOC Warrant",
+          "label": "Other",
           "count": 6
         }
       ]
@@ -1810,7 +1810,7 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3737,
+    "total": 3739,
     "withBail": 1655,
     "pct": 44.3
   },
@@ -2322,10 +2322,10 @@
       },
       {
         "charge": "Other",
-        "avgWeight": 176,
+        "avgWeight": 175,
         "avgHeight": "5'5\"",
         "topRace": "White",
-        "n": 29
+        "n": 30
       },
       {
         "charge": "Resisting Arrest",
@@ -2405,13 +2405,6 @@
         "n": 8
       },
       {
-        "charge": "Local / Tribal Code",
-        "avgWeight": 164,
-        "avgHeight": "5'4\"",
-        "topRace": "White",
-        "n": 7
-      },
-      {
         "charge": "Weapons",
         "avgWeight": 165,
         "avgHeight": "5'6\"",
@@ -2442,6 +2435,13 @@
       {
         "charge": "Theft (1st Degree)",
         "avgWeight": 185,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 6
+      },
+      {
+        "charge": "Local / Tribal Code",
+        "avgWeight": 166,
         "avgHeight": "5'5\"",
         "topRace": "White",
         "n": 6
