@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:26:02.520Z",
+  "generatedAt": "2026-12-17T06:56:12.928Z",
   "bookingCounts": {
     "total": 3982,
     "inCustody": 249,
@@ -88,7 +88,7 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 817
+      "count": 818
     },
     {
       "label": "DUI",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2736
+      "count": 2737
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25753.48,
+    "mean": 25744.32,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2593
+    "count": 2594
   },
   "stay": {
     "mean": 21.7,
@@ -513,6 +513,12 @@
       "count": 10
     },
     {
+      "category": "Failure to Appear",
+      "medianBail": 2500,
+      "meanBail": 8158,
+      "count": 440
+    },
+    {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
       "meanBail": 3871.3,
@@ -523,12 +529,6 @@
       "medianBail": 2500,
       "meanBail": 4146.8,
       "count": 125
-    },
-    {
-      "category": "Failure to Appear",
-      "medianBail": 2500,
-      "meanBail": 8172.03,
-      "count": 439
     },
     {
       "category": "Drug Offense",
@@ -571,9 +571,9 @@
     "Black": {
       "Assault": 48,
       "Obstruction": 22,
+      "Failure to Appear": 88,
       "Protection Order Violation": 41,
       "Harassment": 28,
-      "Failure to Appear": 87,
       "DOC Warrant": 29,
       "Driving While License Suspended": 59,
       "PR / Bail Revocation": 7,
@@ -821,10 +821,10 @@
     "Male": {
       "Assault": 212,
       "Obstruction": 139,
+      "Failure to Appear": 588,
       "Domestic Violence": 555,
       "Protection Order Violation": 193,
       "Harassment": 128,
-      "Failure to Appear": 587,
       "Making False Statements": 64,
       "DOC Warrant": 189,
       "DUI": 523,
@@ -1225,7 +1225,7 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1149,
+      "count": 1150,
       "pct": 18.8
     },
     {
@@ -1267,7 +1267,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2934,
+      "count": 2935,
       "pct": 33.7
     },
     {
@@ -1413,12 +1413,12 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2736,
+      "count": 2737,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
           "label": "Failure to Appear",
-          "count": 387
+          "count": 388
         },
         {
           "label": "Domestic Violence",
@@ -1849,7 +1849,7 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 241
+          "count": 242
         },
         {
           "label": "DUI",
@@ -2021,7 +2021,7 @@
         },
         {
           "label": "Court / Supervision",
-          "count": 360
+          "count": 361
         },
         {
           "label": "Violent",
@@ -2241,7 +2241,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 583
+        "n": 584
       },
       {
         "charge": "Domestic Violence",
@@ -2919,9 +2919,9 @@
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1468,
+    "ftaTotal": 1469,
     "resolved": 818,
-    "unresolved": 650,
+    "unresolved": 651,
     "pctResolved": 55.7,
     "topOriginalCharges": [
       {
