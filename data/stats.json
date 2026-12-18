@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T18:27:07.998Z",
+  "generatedAt": "2026-12-18T18:56:14.996Z",
   "bookingCounts": {
     "total": 4005,
-    "inCustody": 239,
-    "released": 3766
+    "inCustody": 238,
+    "released": 3767
   },
   "gender": [
     {
@@ -186,18 +186,18 @@
     }
   ],
   "bail": {
-    "mean": 25686.81,
+    "mean": 25672.22,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2603
+    "count": 2600
   },
   "stay": {
-    "mean": 21.6,
+    "mean": 21.7,
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3760,
+    "count": 3761,
     "histogram": [
       {
         "label": "< 1 day",
@@ -225,7 +225,7 @@
       },
       {
         "label": "3+ months",
-        "count": 224
+        "count": 225
       }
     ]
   },
@@ -395,14 +395,14 @@
     {
       "category": "Protection Order Violation",
       "medianBail": 10000,
-      "meanBail": 24727.85,
-      "count": 79
+      "meanBail": 23762.82,
+      "count": 78
     },
     {
       "category": "Attempt to Elude",
       "medianBail": 10000,
-      "meanBail": 30084,
-      "count": 25
+      "meanBail": 31129.17,
+      "count": 24
     },
     {
       "category": "Theft (2nd Degree)",
@@ -509,8 +509,8 @@
     {
       "category": "Failure to Appear",
       "medianBail": 2500,
-      "meanBail": 8053.78,
-      "count": 442
+      "meanBail": 8049.37,
+      "count": 441
     },
     {
       "category": "Theft (3rd Degree)",
@@ -1003,7 +1003,7 @@
     },
     {
       "label": "Scheduled Release / Time Served",
-      "count": 285
+      "count": 286
     },
     {
       "label": "DOC Transfer / Detainer",
@@ -1306,16 +1306,16 @@
       "count": 13
     },
     {
+      "category": "Failure to Register (Sex Offender)",
+      "avgDays": 119.9,
+      "medianDays": 1.7,
+      "count": 5
+    },
+    {
       "category": "Homicide",
       "avgDays": 93.4,
       "medianDays": 46.9,
       "count": 5
-    },
-    {
-      "category": "Failure to Register (Sex Offender)",
-      "avgDays": 89.3,
-      "medianDays": 1.5,
-      "count": 4
     },
     {
       "category": "Child Exploitation / CSAM",
@@ -1811,7 +1811,7 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3766,
+    "total": 3767,
     "withBail": 1668,
     "pct": 44.3
   },
