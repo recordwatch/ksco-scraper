@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T23:55:56.586Z",
+  "generatedAt": "2026-12-19T00:26:07.702Z",
   "bookingCounts": {
     "total": 4011,
-    "inCustody": 238,
-    "released": 3773
+    "inCustody": 236,
+    "released": 3775
   },
   "gender": [
     {
@@ -186,26 +186,26 @@
     }
   ],
   "bail": {
-    "mean": 25646.97,
+    "mean": 25666.88,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2601
+    "count": 2599
   },
   "stay": {
-    "mean": 21.7,
+    "mean": 21.6,
     "median": 2.1,
     "min": 0,
     "max": 1233.4,
-    "count": 3767,
+    "count": 3769,
     "histogram": [
       {
         "label": "< 1 day",
-        "count": 1298
+        "count": 1299
       },
       {
         "label": "1–3 days",
-        "count": 850
+        "count": 851
       },
       {
         "label": "4–7 days",
@@ -255,6 +255,12 @@
       "count": 13
     },
     {
+      "category": "Kidnapping / Unlawful Imprisonment",
+      "medianBail": 182500,
+      "meanBail": 182500,
+      "count": 2
+    },
+    {
       "category": "Child Exploitation / CSAM",
       "medianBail": 150000,
       "meanBail": 143750,
@@ -277,12 +283,6 @@
       "medianBail": 75000,
       "meanBail": 121666.67,
       "count": 3
-    },
-    {
-      "category": "Residential Burglary",
-      "medianBail": 62500,
-      "meanBail": 87500,
-      "count": 8
     },
     {
       "category": "PR / Bail Revocation",
@@ -309,6 +309,12 @@
       "count": 8
     },
     {
+      "category": "Residential Burglary",
+      "medianBail": 50000,
+      "meanBail": 89285.71,
+      "count": 7
+    },
+    {
       "category": "Witness Tampering",
       "medianBail": 50000,
       "meanBail": 50000,
@@ -319,12 +325,6 @@
       "medianBail": 37500,
       "meanBail": 42583.33,
       "count": 12
-    },
-    {
-      "category": "Kidnapping / Unlawful Imprisonment",
-      "medianBail": 30000,
-      "meanBail": 131666.67,
-      "count": 3
     },
     {
       "category": "Sex Offense",
@@ -383,13 +383,13 @@
     {
       "category": "Protection Order Violation",
       "medianBail": 10000,
-      "meanBail": 23968.35,
+      "meanBail": 24094.94,
       "count": 79
     },
     {
       "category": "Assault",
       "medianBail": 10000,
-      "meanBail": 75990.2,
+      "meanBail": 75455.88,
       "count": 102
     },
     {
@@ -401,8 +401,8 @@
     {
       "category": "Harassment",
       "medianBail": 10000,
-      "meanBail": 60065.22,
-      "count": 46
+      "meanBail": 58066.67,
+      "count": 45
     },
     {
       "category": "Theft (2nd Degree)",
@@ -431,8 +431,8 @@
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 13742.2,
-      "count": 372
+      "meanBail": 14107.51,
+      "count": 373
     },
     {
       "category": "Domestic Violence",
@@ -515,7 +515,7 @@
     {
       "category": "Failure to Appear",
       "medianBail": 2500,
-      "meanBail": 7991.6,
+      "meanBail": 8329.32,
       "count": 444
     },
     {
@@ -991,11 +991,11 @@
   "releaseReasons": [
     {
       "label": "FTA / Contempt Resolved",
-      "count": 1275
+      "count": 1276
     },
     {
       "label": "Released",
-      "count": 932
+      "count": 933
     },
     {
       "label": "Released (Unknown Reason)",
@@ -1811,8 +1811,8 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3773,
-    "withBail": 1670,
+    "total": 3775,
+    "withBail": 1672,
     "pct": 44.3
   },
   "chargesByAgeGroup": [
