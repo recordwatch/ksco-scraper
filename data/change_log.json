@@ -60,9 +60,9 @@
     "charges": [
       {
         "violation": "46.20.342(1)(C) - DWLS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-        "cleared": false,
+        "cleared": true,
         "addDesc": "DWLS3",
-        "clearance": null,
+        "clearance": "BR",
         "bondBailType": "C/B",
         "bondAmount": 1000,
         "cashAmount": null,
@@ -74,9 +74,9 @@
       },
       {
         "violation": "9A.76.190(3)(B) - FAILURE TO APPEAR / CONTEMPT OF COURT - MISD",
-        "cleared": false,
+        "cleared": true,
         "addDesc": "FTA DWLS3",
-        "clearance": null,
+        "clearance": "BR",
         "bondBailType": "C/B",
         "bondAmount": 500,
         "cashAmount": null,
@@ -97,8 +97,8 @@
     "inmateId": "30033940",
     "schedRelease": null,
     "firstSeen": "12/18/2026, 12:53:38",
-    "releasedAt": null,
-    "status": "in_custody"
+    "releasedAt": "12/18/2026, 16:53:40",
+    "status": "released"
   },
   {
     "type": "BOOKED",
@@ -34080,13 +34080,13 @@
         "addDesc": null,
         "clearance": null,
         "bondBailType": "C/B",
-        "bondAmount": 75000,
+        "bondAmount": 150000,
         "cashAmount": null,
         "courtCase": "2610077218",
-        "nextCourtDate": "12/22/2026",
+        "nextCourtDate": "12/24/2026",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "10/23/2026",
-        "courtType": "SC"
+        "courtType": "DC"
       },
       {
         "violation": "9.41.040(1)(B) - FIREARM POSSESSION UNLAWFUL-1",
@@ -34097,10 +34097,10 @@
         "bondAmount": null,
         "cashAmount": null,
         "courtCase": "2610077218",
-        "nextCourtDate": "12/22/2026",
+        "nextCourtDate": "12/24/2026",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "10/23/2026",
-        "courtType": "SC"
+        "courtType": "DC"
       },
       {
         "violation": "9.41.250(1)(C) - DANGEROUS WEAPON VIOL POSS, SELL, MFG, DISPOSE DANG WEAPON",
@@ -41920,7 +41920,7 @@
         "bondAmount": null,
         "cashAmount": null,
         "courtCase": "2610010618",
-        "nextCourtDate": "12/22/2026",
+        "nextCourtDate": "12/24/2026",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "10/11/2026",
         "courtType": "DC"
@@ -41934,7 +41934,7 @@
         "bondAmount": null,
         "cashAmount": null,
         "courtCase": "2610010618",
-        "nextCourtDate": "01/13/2027",
+        "nextCourtDate": "12/24/2026",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "10/11/2026",
         "courtType": "SC"
@@ -47448,7 +47448,7 @@
         "bondAmount": 7500,
         "cashAmount": null,
         "courtCase": "350443354",
-        "nextCourtDate": "12/11/2026",
+        "nextCourtDate": "12/21/2026",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "10/02/2026",
         "courtType": "DS"
@@ -47492,8 +47492,14 @@
     "inmateId": "50003520",
     "schedRelease": null,
     "firstSeen": "10/03/2026, 00:46:54",
-    "releasedAt": "11/19/2026, 17:06:40",
-    "status": "released"
+    "releasedAt": null,
+    "status": "in_custody",
+    "releaseReversals": [
+      {
+        "releasedAt": "11/19/2026, 17:06:40",
+        "reversedAt": "12/18/2026, 16:53:40"
+      }
+    ]
   },
   {
     "type": "BOOKED",
