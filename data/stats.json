@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:26:13.575Z",
+  "generatedAt": "2026-12-21T15:56:23.436Z",
   "bookingCounts": {
     "total": 4055,
     "inCustody": 257,
@@ -92,7 +92,7 @@
     },
     {
       "label": "DUI",
-      "count": 818
+      "count": 817
     },
     {
       "label": "Driving While License Suspended",
@@ -124,7 +124,7 @@
     },
     {
       "label": "Other",
-      "count": 234
+      "count": 235
     },
     {
       "label": "Obstruction",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2781
+      "count": 2782
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25569.78,
+    "mean": 25579.09,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2640
+    "count": 2639
   },
   "stay": {
     "mean": 21.5,
@@ -437,20 +437,20 @@
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 13852.21,
-      "count": 385
+      "meanBail": 13872.66,
+      "count": 384
+    },
+    {
+      "category": "Other",
+      "medianBail": 5000,
+      "meanBail": 10954.55,
+      "count": 88
     },
     {
       "category": "Obstruction",
       "medianBail": 5000,
       "meanBail": 5100,
       "count": 45
-    },
-    {
-      "category": "Other",
-      "medianBail": 5000,
-      "meanBail": 11011.49,
-      "count": 87
     },
     {
       "category": "Hit and Run",
@@ -557,8 +557,8 @@
     {
       "category": "Resisting Arrest",
       "medianBail": 1000,
-      "meanBail": 2323.53,
-      "count": 17
+      "meanBail": 2406.25,
+      "count": 16
     },
     {
       "category": "Failure to Register (Sex Offender)",
@@ -569,12 +569,13 @@
   ],
   "chargesByRace": {
     "White": {
-      "DUI": 578,
+      "DUI": 577,
       "Failure to Appear": 654,
       "Criminal Trespass": 207,
       "Resisting Arrest": 77,
       "Domestic Violence": 613,
       "Malicious Mischief": 63,
+      "Other": 161,
       "Drug Offense": 307,
       "DOC Warrant": 185,
       "Obstruction": 140,
@@ -582,7 +583,6 @@
       "Harassment": 114,
       "Robbery": 19,
       "Theft (3rd Degree)": 231,
-      "Other": 160,
       "Driving While License Suspended": 365,
       "Possession of Stolen Property": 25,
       "Forgery": 10,
@@ -819,16 +819,16 @@
   },
   "chargesBySex": {
     "Male": {
-      "DUI": 535,
+      "DUI": 534,
       "Domestic Violence": 560,
       "Malicious Mischief": 75,
       "Criminal Trespass": 205,
       "Failure to Appear": 598,
       "Attempt to Elude": 40,
+      "Other": 172,
       "Drug Offense": 286,
       "DOC Warrant": 194,
       "Obstruction": 140,
-      "Other": 171,
       "Making False Statements": 66,
       "Robbery": 25,
       "Theft (3rd Degree)": 184,
@@ -1216,8 +1216,8 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1317,
-      "pct": 21.2
+      "count": 1316,
+      "pct": 21.1
     },
     {
       "label": "Violent",
@@ -1236,7 +1236,7 @@
     },
     {
       "label": "Other",
-      "count": 564,
+      "count": 565,
       "pct": 9.1
     },
     {
@@ -1274,7 +1274,7 @@
     {
       "label": "Gross Misdemeanor",
       "count": 2687,
-      "pct": 30.5
+      "pct": 30.4
     },
     {
       "label": "Felony",
@@ -1283,7 +1283,7 @@
     },
     {
       "label": "Unknown",
-      "count": 1385,
+      "count": 1386,
       "pct": 15.7
     }
   ],
@@ -1414,7 +1414,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2781,
+      "count": 2782,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1423,7 +1423,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 309
+          "count": 310
         },
         {
           "label": "Driving While License Suspended",
@@ -1904,7 +1904,7 @@
         },
         {
           "label": "DUI",
-          "count": 93
+          "count": 92
         },
         {
           "label": "Driving While License Suspended",
@@ -2112,7 +2112,7 @@
         },
         {
           "label": "Traffic / DUI",
-          "count": 174
+          "count": 173
         },
         {
           "label": "Violent",
@@ -2124,7 +2124,7 @@
         },
         {
           "label": "Other",
-          "count": 75
+          "count": 76
         },
         {
           "label": "Drug",
@@ -2256,7 +2256,7 @@
         "avgWeight": 181,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 510
+        "n": 509
       },
       {
         "charge": "Driving While License Suspended",
@@ -2312,7 +2312,7 @@
         "avgWeight": 181,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 167
+        "n": 168
       },
       {
         "charge": "Obstruction",
