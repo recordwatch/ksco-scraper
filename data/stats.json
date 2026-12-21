@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T17:56:21.247Z",
+  "generatedAt": "2026-12-21T18:26:18.412Z",
   "bookingCounts": {
-    "total": 4055,
-    "inCustody": 251,
+    "total": 4056,
+    "inCustody": 252,
     "released": 3804
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2762,
+      "count": 2763,
       "pct": 68.1
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2875,
+      "count": 2876,
       "pct": 70.9
     },
     {
@@ -50,14 +50,14 @@
     }
   ],
   "age": {
-    "mean": 38.7,
+    "mean": 38.6,
     "median": 37,
     "min": 18,
     "max": 87,
     "histogram": [
       {
         "label": "18–25",
-        "count": 578
+        "count": 579
       },
       {
         "label": "26–35",
@@ -146,11 +146,11 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3672
+      "count": 3673
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2782
+      "count": 2783
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25598.05,
+    "mean": 25588.44,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2636
+    "count": 2637
   },
   "stay": {
     "mean": 21.5,
@@ -509,8 +509,8 @@
     {
       "category": "Failure to Appear",
       "medianBail": 2500,
-      "meanBail": 8307.28,
-      "count": 449
+      "meanBail": 8289.38,
+      "count": 450
     },
     {
       "category": "Drug Offense",
@@ -569,6 +569,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "Theft (1st Degree)": 26,
       "DUI": 577,
       "Failure to Appear": 654,
       "Criminal Trespass": 207,
@@ -605,7 +606,6 @@
       "PR / Bail Revocation": 22,
       "Burglary (2nd Degree)": 63,
       "Tampering with Evidence": 6,
-      "Theft (1st Degree)": 25,
       "Community Custody Violation": 26,
       "Fugitive from Justice": 18,
       "Vehicle Prowling": 17,
@@ -819,6 +819,7 @@
   },
   "chargesBySex": {
     "Male": {
+      "Theft (1st Degree)": 25,
       "DUI": 534,
       "Domestic Violence": 560,
       "Malicious Mischief": 75,
@@ -854,7 +855,6 @@
       "Tampering with Evidence": 5,
       "Community Custody Violation": 29,
       "Local / Tribal Code": 49,
-      "Theft (1st Degree)": 24,
       "Burglary (2nd Degree)": 57,
       "Theft (2nd Degree)": 70,
       "Fugitive from Justice": 14,
@@ -1037,7 +1037,7 @@
   "recidivism": {
     "rate": 18.2,
     "repeatBookerCount": 579,
-    "totalIndividuals": 3184,
+    "totalIndividuals": 3185,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1210,7 +1210,7 @@
     },
     {
       "month": "2026-12",
-      "count": 321
+      "count": 322
     }
   ],
   "crimeTypes": [
@@ -1231,7 +1231,7 @@
     },
     {
       "label": "Property",
-      "count": 844,
+      "count": 845,
       "pct": 13.6
     },
     {
@@ -1268,7 +1268,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2975,
+      "count": 2976,
       "pct": 33.7
     },
     {
@@ -1278,7 +1278,7 @@
     },
     {
       "label": "Felony",
-      "count": 1777,
+      "count": 1778,
       "pct": 20.1
     },
     {
@@ -1387,7 +1387,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3688,
+      "count": 3689,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1414,12 +1414,12 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2782,
+      "count": 2783,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
           "label": "Failure to Appear",
-          "count": 401
+          "count": 402
         },
         {
           "label": "Domestic Violence",
@@ -1989,7 +1989,7 @@
         },
         {
           "label": "Property",
-          "count": 77
+          "count": 78
         },
         {
           "label": "Order Violations",
@@ -2441,6 +2441,13 @@
         "n": 26
       },
       {
+        "charge": "Theft (1st Degree)",
+        "avgWeight": 181,
+        "avgHeight": "5'9\"",
+        "topRace": "White",
+        "n": 25
+      },
+      {
         "charge": "Robbery",
         "avgWeight": 184,
         "avgHeight": "5'10\"",
@@ -2486,13 +2493,6 @@
         "charge": "PR / Bail Revocation",
         "avgWeight": 183,
         "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 24
-      },
-      {
-        "charge": "Theft (1st Degree)",
-        "avgWeight": 181,
-        "avgHeight": "5'9\"",
         "topRace": "White",
         "n": 24
       },
@@ -2923,12 +2923,12 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 4052
+      "count": 4053
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1491,
-    "resolved": 827,
+    "ftaTotal": 1492,
+    "resolved": 828,
     "unresolved": 664,
     "pctResolved": 55.5,
     "topOriginalCharges": [
@@ -2977,7 +2977,7 @@
         "count": 9
       },
       {
-        "label": "Attempt to Elude",
+        "label": "Theft (1st Degree)",
         "count": 8
       }
     ]
