@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T16:26:05.182Z",
+  "generatedAt": "2026-12-22T16:56:11.695Z",
   "bookingCounts": {
     "total": 4063,
-    "inCustody": 244,
-    "released": 3819
+    "inCustody": 238,
+    "released": 3825
   },
   "gender": [
     {
@@ -186,18 +186,18 @@
     }
   ],
   "bail": {
-    "mean": 25504.34,
+    "mean": 25532.78,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2641
+    "count": 2638
   },
   "stay": {
-    "mean": 21.5,
+    "mean": 21.9,
     "median": 2,
     "min": 0,
     "max": 1233.4,
-    "count": 3813,
+    "count": 3819,
     "histogram": [
       {
         "label": "< 1 day",
@@ -209,7 +209,7 @@
       },
       {
         "label": "4–7 days",
-        "count": 321
+        "count": 322
       },
       {
         "label": "1–2 weeks",
@@ -221,11 +221,11 @@
       },
       {
         "label": "1–3 months",
-        "count": 492
+        "count": 493
       },
       {
         "label": "3+ months",
-        "count": 225
+        "count": 229
       }
     ]
   },
@@ -509,8 +509,8 @@
     {
       "category": "Failure to Appear",
       "medianBail": 2500,
-      "meanBail": 8443.22,
-      "count": 454
+      "meanBail": 8496.05,
+      "count": 451
     },
     {
       "category": "Driving While License Suspended",
@@ -992,7 +992,7 @@
   "releaseReasons": [
     {
       "label": "FTA / Contempt Resolved",
-      "count": 1286
+      "count": 1289
     },
     {
       "label": "Released",
@@ -1000,7 +1000,7 @@
     },
     {
       "label": "Released (Unknown Reason)",
-      "count": 933
+      "count": 935
     },
     {
       "label": "Scheduled Release / Time Served",
@@ -1012,7 +1012,7 @@
     },
     {
       "label": "Failure to Comply",
-      "count": 66
+      "count": 67
     },
     {
       "label": "PR / Bail Revoked",
@@ -1295,16 +1295,16 @@
   },
   "stayByCharge": [
     {
+      "category": "Child Sex Offense",
+      "avgDays": 233.6,
+      "medianDays": 148,
+      "count": 14
+    },
+    {
       "category": "Sex Offense",
       "avgDays": 166.6,
       "medianDays": 87.4,
       "count": 10
-    },
-    {
-      "category": "Child Sex Offense",
-      "avgDays": 163.9,
-      "medianDays": 122.7,
-      "count": 13
     },
     {
       "category": "Failure to Register (Sex Offender)",
@@ -1349,16 +1349,16 @@
       "count": 3
     },
     {
+      "category": "Failure to Comply (Sentence)",
+      "avgDays": 16.4,
+      "medianDays": 3,
+      "count": 43
+    },
+    {
       "category": "Assault",
       "avgDays": 15.8,
       "medianDays": 1.4,
       "count": 85
-    },
-    {
-      "category": "Failure to Comply (Sentence)",
-      "avgDays": 15.2,
-      "medianDays": 2.9,
-      "count": 42
     },
     {
       "category": "DOC Warrant",
@@ -1812,7 +1812,7 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3819,
+    "total": 3825,
     "withBail": 1697,
     "pct": 44.4
   },
