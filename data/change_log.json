@@ -154,8 +154,8 @@
     "inmateId": "50005839",
     "schedRelease": null,
     "firstSeen": "12/21/2026, 21:23:47",
-    "releasedAt": null,
-    "status": "in_custody"
+    "releasedAt": "12/22/2026, 07:53:36",
+    "status": "released"
   },
   {
     "type": "BOOKED",
@@ -303,7 +303,7 @@
         "bondBailType": "C/B",
         "bondAmount": 2000,
         "cashAmount": null,
-        "courtCase": null,
+        "courtCase": "51749401",
         "nextCourtDate": "12/22/2026",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "12/21/2026",
@@ -317,7 +317,7 @@
         "bondBailType": "C/B",
         "bondAmount": null,
         "cashAmount": null,
-        "courtCase": null,
+        "courtCase": "51749401",
         "nextCourtDate": "12/22/2026",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "12/21/2026",
@@ -31598,8 +31598,14 @@
     "inmateId": "50004957",
     "schedRelease": null,
     "firstSeen": "11/02/2026, 16:00:00",
-    "releasedAt": "11/23/2026, 16:12:54",
-    "status": "released"
+    "releasedAt": null,
+    "status": "in_custody",
+    "releaseReversals": [
+      {
+        "releasedAt": "11/23/2026, 16:12:54",
+        "reversedAt": "12/22/2026, 07:53:36"
+      }
+    ]
   },
   {
     "type": "BOOKED",
