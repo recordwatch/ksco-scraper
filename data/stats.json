@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:26:13.046Z",
+  "generatedAt": "2026-12-22T20:55:43.853Z",
   "bookingCounts": {
     "total": 4066,
     "inCustody": 238,
@@ -100,7 +100,7 @@
     },
     {
       "label": "Drug Offense",
-      "count": 396
+      "count": 397
     },
     {
       "label": "Assault",
@@ -124,7 +124,7 @@
     },
     {
       "label": "Other",
-      "count": 237
+      "count": 238
     },
     {
       "label": "Obstruction",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2787
+      "count": 2789
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25589.55,
+    "mean": 25585.51,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2624
+    "count": 2625
   },
   "stay": {
     "mean": 21.9,
@@ -423,16 +423,16 @@
       "count": 1
     },
     {
+      "category": "Other",
+      "medianBail": 5000,
+      "meanBail": 8213.07,
+      "count": 88
+    },
+    {
       "category": "DUI",
       "medianBail": 5000,
       "meanBail": 13922.83,
       "count": 381
-    },
-    {
-      "category": "Other",
-      "medianBail": 5000,
-      "meanBail": 8135.06,
-      "count": 87
     },
     {
       "category": "Malicious Mischief",
@@ -563,10 +563,11 @@
   ],
   "chargesByRace": {
     "White": {
+      "Other": 163,
+      "Drug Offense": 308,
       "DOC Warrant": 186,
       "Failure to Appear": 655,
       "DUI": 579,
-      "Other": 162,
       "Domestic Violence": 614,
       "Driving While License Suspended": 366,
       "Probation Violation": 3,
@@ -574,7 +575,6 @@
       "Criminal Trespass": 207,
       "Resisting Arrest": 77,
       "Malicious Mischief": 63,
-      "Drug Offense": 307,
       "Obstruction": 140,
       "Making False Statements": 70,
       "Harassment": 114,
@@ -815,9 +815,10 @@
   },
   "chargesBySex": {
     "Male": {
+      "Other": 173,
+      "Drug Offense": 287,
       "DOC Warrant": 195,
       "Failure to Register (Sex Offender)": 15,
-      "Other": 172,
       "Driving While License Suspended": 375,
       "Assault": 215,
       "DUI": 535,
@@ -828,7 +829,6 @@
       "Criminal Trespass": 205,
       "Failure to Appear": 598,
       "Attempt to Elude": 40,
-      "Drug Offense": 286,
       "Obstruction": 140,
       "Making False Statements": 66,
       "Robbery": 25,
@@ -1232,7 +1232,7 @@
     },
     {
       "label": "Other",
-      "count": 567,
+      "count": 568,
       "pct": 9.1
     },
     {
@@ -1242,8 +1242,8 @@
     },
     {
       "label": "Drug",
-      "count": 396,
-      "pct": 6.3
+      "count": 397,
+      "pct": 6.4
     },
     {
       "label": "Fraud / Identity",
@@ -1279,7 +1279,7 @@
     },
     {
       "label": "Unknown",
-      "count": 1390,
+      "count": 1392,
       "pct": 15.7
     }
   ],
@@ -1410,7 +1410,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2787,
+      "count": 2789,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1427,7 +1427,7 @@
         },
         {
           "label": "Drug Offense",
-          "count": 214
+          "count": 215
         },
         {
           "label": "Criminal Trespass",
@@ -1908,7 +1908,7 @@
         },
         {
           "label": "Drug Offense",
-          "count": 71
+          "count": 72
         }
       ]
     },
@@ -2120,11 +2120,11 @@
         },
         {
           "label": "Other",
-          "count": 76
+          "count": 77
         },
         {
           "label": "Drug",
-          "count": 71
+          "count": 72
         },
         {
           "label": "Order Violations",
@@ -2266,7 +2266,7 @@
         "avgWeight": 186,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 286
+        "n": 287
       },
       {
         "charge": "Assault",
@@ -2306,9 +2306,9 @@
       {
         "charge": "Other",
         "avgWeight": 181,
-        "avgHeight": "5'10\"",
+        "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 168
+        "n": 169
       },
       {
         "charge": "Obstruction",
