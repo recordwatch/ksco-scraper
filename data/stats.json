@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:26:27.690Z",
+  "generatedAt": "2026-12-22T09:56:02.429Z",
   "bookingCounts": {
     "total": 4063,
     "inCustody": 245,
@@ -88,11 +88,11 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 833
+      "count": 834
     },
     {
       "label": "DUI",
-      "count": 820
+      "count": 821
     },
     {
       "label": "Driving While License Suspended",
@@ -158,7 +158,7 @@
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
-      "count": 343
+      "count": 348
     },
     {
       "label": "WASHINGTON STATE PATROL",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25494.21,
+    "mean": 25485.89,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2638
+    "count": 2643
   },
   "stay": {
     "mean": 21.5,
@@ -425,8 +425,8 @@
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 13929.4,
-      "count": 381
+      "meanBail": 13899.48,
+      "count": 382
     },
     {
       "category": "Other",
@@ -507,16 +507,16 @@
       "count": 10
     },
     {
+      "category": "Failure to Appear",
+      "medianBail": 2500,
+      "meanBail": 8443.22,
+      "count": 454
+    },
+    {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
       "meanBail": 3820.38,
       "count": 287
-    },
-    {
-      "category": "Failure to Appear",
-      "medianBail": 2500,
-      "meanBail": 8289.38,
-      "count": 450
     },
     {
       "category": "Drug Offense",
@@ -569,12 +569,12 @@
   ],
   "chargesByRace": {
     "White": {
-      "DUI": 579,
+      "Failure to Appear": 655,
+      "DUI": 580,
       "Domestic Violence": 614,
       "Other": 161,
       "Driving While License Suspended": 366,
       "Theft (1st Degree)": 26,
-      "Failure to Appear": 654,
       "Criminal Trespass": 207,
       "Resisting Arrest": 77,
       "Malicious Mischief": 63,
@@ -820,14 +820,14 @@
   },
   "chargesBySex": {
     "Female": {
-      "DUI": 176,
+      "Failure to Appear": 217,
+      "DUI": 177,
       "Domestic Violence": 228,
       "Assault": 56,
       "Hit and Run": 19,
       "Bribery": 2,
       "Other": 33,
       "Obstruction": 40,
-      "Failure to Appear": 216,
       "Criminal Trespass": 55,
       "Resisting Arrest": 27,
       "Harassment": 24,
@@ -1217,7 +1217,7 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1320,
+      "count": 1321,
       "pct": 21.2
     },
     {
@@ -1227,7 +1227,7 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1170,
+      "count": 1171,
       "pct": 18.8
     },
     {
@@ -1269,7 +1269,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2981,
+      "count": 2986,
       "pct": 33.7
     },
     {
@@ -1469,12 +1469,12 @@
     },
     {
       "name": "Poulsbo PD",
-      "count": 348,
+      "count": 353,
       "topCharge": "DUI",
       "chargeBreakdown": [
         {
           "label": "DUI",
-          "count": 71
+          "count": 72
         },
         {
           "label": "Driving While License Suspended",
@@ -1482,7 +1482,7 @@
         },
         {
           "label": "Failure to Appear",
-          "count": 35
+          "count": 39
         },
         {
           "label": "Domestic Violence",
@@ -1872,7 +1872,7 @@
       "topCharges": [
         {
           "label": "Failure to Appear",
-          "count": 318
+          "count": 319
         },
         {
           "label": "Domestic Violence",
@@ -1880,7 +1880,7 @@
         },
         {
           "label": "DUI",
-          "count": 192
+          "count": 193
         },
         {
           "label": "Driving While License Suspended",
@@ -2064,11 +2064,11 @@
       "crimeTypes": [
         {
           "label": "Court / Supervision",
-          "count": 436
+          "count": 437
         },
         {
           "label": "Traffic / DUI",
-          "count": 349
+          "count": 350
         },
         {
           "label": "Violent",
@@ -2243,7 +2243,7 @@
         "avgWeight": 157,
         "avgHeight": "5'5\"",
         "topRace": "White",
-        "n": 216
+        "n": 217
       },
       {
         "charge": "Domestic Violence",
@@ -2257,7 +2257,7 @@
         "avgWeight": 155,
         "avgHeight": "5'4\"",
         "topRace": "White",
-        "n": 170
+        "n": 171
       },
       {
         "charge": "Driving While License Suspended",
@@ -2928,10 +2928,10 @@
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1495,
+    "ftaTotal": 1496,
     "resolved": 831,
-    "unresolved": 664,
-    "pctResolved": 55.6,
+    "unresolved": 665,
+    "pctResolved": 55.5,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
