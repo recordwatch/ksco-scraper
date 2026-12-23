@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:56:27.365Z",
+  "generatedAt": "2026-12-23T10:26:01.125Z",
   "bookingCounts": {
     "total": 4078,
     "inCustody": 243,
@@ -92,11 +92,11 @@
     },
     {
       "label": "DUI",
-      "count": 823
+      "count": 825
     },
     {
       "label": "Driving While License Suspended",
-      "count": 515
+      "count": 516
     },
     {
       "label": "Drug Offense",
@@ -119,12 +119,12 @@
       "count": 268
     },
     {
-      "label": "DOC Warrant",
+      "label": "Other",
       "count": 239
     },
     {
-      "label": "Other",
-      "count": 238
+      "label": "DOC Warrant",
+      "count": 239
     },
     {
       "label": "Obstruction",
@@ -146,11 +146,11 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3693
+      "count": 3698
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2796
+      "count": 2797
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25451.56,
+    "mean": 25403.74,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2633
+    "count": 2639
   },
   "stay": {
     "mean": 21.9,
@@ -425,26 +425,26 @@
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 13889.3,
-      "count": 383
+      "meanBail": 13856.1,
+      "count": 385
+    },
+    {
+      "category": "Other",
+      "medianBail": 5000,
+      "meanBail": 8167.61,
+      "count": 88
+    },
+    {
+      "category": "Reckless Driving",
+      "medianBail": 5000,
+      "meanBail": 5357.14,
+      "count": 21
     },
     {
       "category": "Ignition Interlock Violation",
       "medianBail": 5000,
       "meanBail": 6091.67,
       "count": 30
-    },
-    {
-      "category": "Other",
-      "medianBail": 5000,
-      "meanBail": 8250,
-      "count": 87
-    },
-    {
-      "category": "Reckless Driving",
-      "medianBail": 5000,
-      "meanBail": 5375,
-      "count": 20
     },
     {
       "category": "Malicious Mischief",
@@ -501,6 +501,12 @@
       "count": 10
     },
     {
+      "category": "Driving While License Suspended",
+      "medianBail": 2500,
+      "meanBail": 3814.71,
+      "count": 289
+    },
+    {
       "category": "Theft (3rd Degree)",
       "medianBail": 2500,
       "meanBail": 4197.33,
@@ -511,12 +517,6 @@
       "medianBail": 2500,
       "meanBail": 8401.16,
       "count": 448
-    },
-    {
-      "category": "Driving While License Suspended",
-      "medianBail": 2500,
-      "meanBail": 3822.13,
-      "count": 287
     },
     {
       "category": "Making False Statements",
@@ -563,12 +563,13 @@
   ],
   "chargesByRace": {
     "Asian / Pacific Islander": {
+      "DUI": 33,
+      "Driving While License Suspended": 19,
+      "Other": 5,
+      "Reckless Driving": 2,
       "Domestic Violence": 33,
-      "Other": 4,
-      "Driving While License Suspended": 18,
       "Drug Offense": 13,
       "DOC Warrant": 7,
-      "DUI": 32,
       "Harassment": 5,
       "Malicious Mischief": 3,
       "Failure to Appear": 25,
@@ -590,7 +591,6 @@
       "PR / Bail Revocation": 1,
       "Indecent Exposure": 1,
       "Theft (1st Degree)": 1,
-      "Reckless Driving": 1,
       "Attempt to Elude": 1,
       "Criminal Impersonation": 1,
       "Motor Vehicle Theft": 2,
@@ -651,7 +651,7 @@
       "Public Order": 1
     },
     "White": {
-      "DUI": 580,
+      "DUI": 581,
       "Domestic Violence": 615,
       "Other": 163,
       "Drug Offense": 308,
@@ -815,13 +815,14 @@
   },
   "chargesBySex": {
     "Female": {
+      "DUI": 178,
+      "Driving While License Suspended": 105,
+      "Other": 35,
+      "Reckless Driving": 9,
       "Theft (3rd Degree)": 97,
       "Failure to Appear": 218,
-      "DUI": 177,
-      "Driving While License Suspended": 104,
       "Ignition Interlock Violation": 20,
       "Domestic Violence": 229,
-      "Other": 34,
       "Assault": 56,
       "Hit and Run": 19,
       "Bribery": 2,
@@ -859,7 +860,6 @@
       "Fugitive from Justice": 5,
       "Malicious Mischief": 7,
       "Traffic / Obstruction": 3,
-      "Reckless Driving": 8,
       "Burglary (1st Degree)": 1,
       "Kidnapping / Unlawful Imprisonment": 1,
       "Trafficking Stolen Property": 2,
@@ -920,7 +920,7 @@
       "Failure to Comply (Sentence)": 1
     },
     "Male": {
-      "DUI": 536,
+      "DUI": 537,
       "Failure to Appear": 600,
       "Drug Offense": 288,
       "Domestic Violence": 561,
@@ -1212,7 +1212,7 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1323,
+      "count": 1325,
       "pct": 21.2
     },
     {
@@ -1232,7 +1232,7 @@
     },
     {
       "label": "Other",
-      "count": 568,
+      "count": 569,
       "pct": 9.1
     },
     {
@@ -1264,12 +1264,12 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 2994,
+      "count": 2997,
       "pct": 33.7
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2702,
+      "count": 2704,
       "pct": 30.4
     },
     {
@@ -1279,7 +1279,7 @@
     },
     {
       "label": "Unknown",
-      "count": 1393,
+      "count": 1394,
       "pct": 15.7
     }
   ],
@@ -1383,7 +1383,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3709,
+      "count": 3714,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1396,11 +1396,11 @@
         },
         {
           "label": "DUI",
-          "count": 396
+          "count": 397
         },
         {
           "label": "Driving While License Suspended",
-          "count": 241
+          "count": 243
         },
         {
           "label": "Assault",
@@ -1410,7 +1410,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2796,
+      "count": 2797,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1846,7 +1846,7 @@
         },
         {
           "label": "DUI",
-          "count": 246
+          "count": 247
         },
         {
           "label": "Failure to Appear",
@@ -1900,11 +1900,11 @@
         },
         {
           "label": "DUI",
-          "count": 92
+          "count": 93
         },
         {
           "label": "Driving While License Suspended",
-          "count": 76
+          "count": 77
         },
         {
           "label": "Drug Offense",
@@ -2014,7 +2014,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 389
+          "count": 390
         },
         {
           "label": "Court / Supervision",
@@ -2108,7 +2108,7 @@
         },
         {
           "label": "Traffic / DUI",
-          "count": 174
+          "count": 175
         },
         {
           "label": "Violent",
@@ -2120,7 +2120,7 @@
         },
         {
           "label": "Other",
-          "count": 77
+          "count": 78
         },
         {
           "label": "Drug",
@@ -2252,14 +2252,14 @@
         "avgWeight": 156,
         "avgHeight": "5'4\"",
         "topRace": "White",
-        "n": 171
+        "n": 172
       },
       {
         "charge": "Driving While License Suspended",
-        "avgWeight": 163,
+        "avgWeight": 164,
         "avgHeight": "5'4\"",
         "topRace": "White",
-        "n": 103
+        "n": 104
       },
       {
         "charge": "Theft (3rd Degree)",
@@ -2311,18 +2311,18 @@
         "n": 37
       },
       {
+        "charge": "Other",
+        "avgWeight": 182,
+        "avgHeight": "5'5\"",
+        "topRace": "White",
+        "n": 34
+      },
+      {
         "charge": "DOC Warrant",
         "avgWeight": 161,
         "avgHeight": "5'4\"",
         "topRace": "White",
         "n": 34
-      },
-      {
-        "charge": "Other",
-        "avgWeight": 179,
-        "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 33
       },
       {
         "charge": "Resisting Arrest",
@@ -2374,6 +2374,13 @@
         "n": 10
       },
       {
+        "charge": "Reckless Driving",
+        "avgWeight": 169,
+        "avgHeight": "5'4\"",
+        "topRace": "White",
+        "n": 9
+      },
+      {
         "charge": "PR / Bail Revocation",
         "avgWeight": 165,
         "avgHeight": "5'6\"",
@@ -2391,13 +2398,6 @@
         "charge": "Community Custody Violation",
         "avgWeight": 160,
         "avgHeight": "5'5\"",
-        "topRace": "White",
-        "n": 8
-      },
-      {
-        "charge": "Reckless Driving",
-        "avgWeight": 157,
-        "avgHeight": "5'4\"",
         "topRace": "White",
         "n": 8
       },
@@ -2527,7 +2527,7 @@
         "avgWeight": 181,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 510
+        "n": 511
       },
       {
         "charge": "Driving While License Suspended",
@@ -2930,10 +2930,10 @@
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1499,
-    "resolved": 831,
+    "ftaTotal": 1500,
+    "resolved": 832,
     "unresolved": 668,
-    "pctResolved": 55.4,
+    "pctResolved": 55.5,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
@@ -2941,7 +2941,7 @@
       },
       {
         "label": "DUI",
-        "count": 171
+        "count": 172
       },
       {
         "label": "Driving While License Suspended",
