@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T08:27:26.480Z",
+  "generatedAt": "2026-12-23T08:56:10.588Z",
   "bookingCounts": {
-    "total": 4074,
-    "inCustody": 239,
+    "total": 4075,
+    "inCustody": 240,
     "released": 3835
   },
   "gender": [
@@ -18,7 +18,7 @@
     },
     {
       "label": "Unknown",
-      "count": 382,
+      "count": 383,
       "pct": 9.4
     }
   ],
@@ -30,7 +30,7 @@
     },
     {
       "label": "Unknown",
-      "count": 476,
+      "count": 477,
       "pct": 11.7
     },
     {
@@ -50,14 +50,14 @@
     }
   ],
   "age": {
-    "mean": 38.7,
+    "mean": 38.6,
     "median": 37,
     "min": 18,
     "max": 87,
     "histogram": [
       {
         "label": "18–25",
-        "count": 580
+        "count": 581
       },
       {
         "label": "26–35",
@@ -84,7 +84,7 @@
   "topCharges": [
     {
       "label": "Domestic Violence",
-      "count": 876
+      "count": 877
     },
     {
       "label": "Failure to Appear",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2795
+      "count": 2796
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -563,9 +563,9 @@
   ],
   "chargesByRace": {
     "Unknown": {
+      "Domestic Violence": 109,
       "Theft (3rd Degree)": 17,
       "Failure to Appear": 27,
-      "Domestic Violence": 108,
       "DUI": 135,
       "Drug Offense": 25,
       "Driving While License Suspended": 55,
@@ -814,6 +814,54 @@
     }
   },
   "chargesBySex": {
+    "Unknown": {
+      "Domestic Violence": 87,
+      "Theft (3rd Degree)": 13,
+      "DUI": 110,
+      "Drug Offense": 22,
+      "Driving While License Suspended": 36,
+      "Kidnapping / Unlawful Imprisonment": 1,
+      "Harassment": 12,
+      "Assault": 33,
+      "Other": 31,
+      "DOC Warrant": 10,
+      "Hit and Run": 11,
+      "Sex Offense": 6,
+      "Resisting Arrest": 8,
+      "Obstruction": 20,
+      "Making False Statements": 9,
+      "Theft (2nd Degree)": 10,
+      "Motor Vehicle Theft": 3,
+      "Burglary (2nd Degree)": 4,
+      "Malicious Mischief": 12,
+      "Traffic / Obstruction": 4,
+      "Robbery": 2,
+      "Traffic Violation": 2,
+      "Child Exploitation / CSAM": 3,
+      "Failure to Appear": 19,
+      "Child Sex Offense": 4,
+      "Criminal Trespass": 11,
+      "Protection Order Violation": 11,
+      "Stalking": 1,
+      "Vehicle Prowling": 2,
+      "Interference with DV Reporting": 5,
+      "Residential Burglary": 3,
+      "Weapons": 6,
+      "Burglary (1st Degree)": 1,
+      "Reckless Driving": 6,
+      "Attempt to Elude": 7,
+      "Theft (1st Degree)": 3,
+      "Fugitive from Justice": 3,
+      "Assault (Child)": 1,
+      "Possession of Stolen Vehicle": 1,
+      "Local / Tribal Code": 4,
+      "Indecent Exposure": 1,
+      "Ignition Interlock Violation": 5,
+      "Homicide": 1,
+      "Criminal Impersonation": 1,
+      "PR / Bail Revocation": 1,
+      "Failure to Comply (Sentence)": 1
+    },
     "Female": {
       "Theft (3rd Degree)": 97,
       "Failure to Appear": 218,
@@ -934,54 +982,6 @@
       "Criminal Impersonation": 5,
       "Human Trafficking": 2,
       "Theft": 1
-    },
-    "Unknown": {
-      "Domestic Violence": 86,
-      "Theft (3rd Degree)": 13,
-      "DUI": 110,
-      "Drug Offense": 22,
-      "Driving While License Suspended": 36,
-      "Kidnapping / Unlawful Imprisonment": 1,
-      "Harassment": 12,
-      "Assault": 33,
-      "Other": 31,
-      "DOC Warrant": 10,
-      "Hit and Run": 11,
-      "Sex Offense": 6,
-      "Resisting Arrest": 8,
-      "Obstruction": 20,
-      "Making False Statements": 9,
-      "Theft (2nd Degree)": 10,
-      "Motor Vehicle Theft": 3,
-      "Burglary (2nd Degree)": 4,
-      "Malicious Mischief": 12,
-      "Traffic / Obstruction": 4,
-      "Robbery": 2,
-      "Traffic Violation": 2,
-      "Child Exploitation / CSAM": 3,
-      "Failure to Appear": 19,
-      "Child Sex Offense": 4,
-      "Criminal Trespass": 11,
-      "Protection Order Violation": 11,
-      "Stalking": 1,
-      "Vehicle Prowling": 2,
-      "Interference with DV Reporting": 5,
-      "Residential Burglary": 3,
-      "Weapons": 6,
-      "Burglary (1st Degree)": 1,
-      "Reckless Driving": 6,
-      "Attempt to Elude": 7,
-      "Theft (1st Degree)": 3,
-      "Fugitive from Justice": 3,
-      "Assault (Child)": 1,
-      "Possession of Stolen Vehicle": 1,
-      "Local / Tribal Code": 4,
-      "Indecent Exposure": 1,
-      "Ignition Interlock Violation": 5,
-      "Homicide": 1,
-      "Criminal Impersonation": 1,
-      "PR / Bail Revocation": 1,
-      "Failure to Comply (Sentence)": 1
     }
   },
   "releaseReasons": [
@@ -1033,7 +1033,7 @@
   "recidivism": {
     "rate": 18.2,
     "repeatBookerCount": 582,
-    "totalIndividuals": 3199,
+    "totalIndividuals": 3200,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1206,7 +1206,7 @@
     },
     {
       "month": "2026-12",
-      "count": 340
+      "count": 341
     }
   ],
   "crimeTypes": [
@@ -1217,7 +1217,7 @@
     },
     {
       "label": "Violent",
-      "count": 1177,
+      "count": 1178,
       "pct": 18.8
     },
     {
@@ -1269,7 +1269,7 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2701,
+      "count": 2702,
       "pct": 30.4
     },
     {
@@ -1410,7 +1410,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2795,
+      "count": 2796,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1419,7 +1419,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 313
+          "count": 314
         },
         {
           "label": "Driving While License Suspended",
@@ -1821,7 +1821,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 138
+          "count": 139
         },
         {
           "label": "Failure to Appear",
@@ -1973,7 +1973,7 @@
         },
         {
           "label": "Violent",
-          "count": 195
+          "count": 196
         },
         {
           "label": "Court / Supervision",
@@ -2926,7 +2926,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 4071
+      "count": 4072
     }
   ],
   "ftaOriginalCharges": {
