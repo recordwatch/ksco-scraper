@@ -189,7 +189,7 @@ async function run() {
     for (const inmate of newBookings) {
       console.log(`  NEW: ${inmate.lastName}, ${inmate.firstName}`);
 
-      const detail = await fetchDetail(bookingDetailUrl(inmate.bookingNumber));
+      const detail = await fetchDetail(bookingDetailUrl(inmate.bookingNumber), 3);
 
       const entry = {
         ...inmate,
@@ -259,7 +259,7 @@ async function run() {
       }
 
       // Final detail fetch to capture clearance codes and cleared charge status
-      const finalDetail = await fetchDetail(bookingDetailUrl(id));
+      const finalDetail = await fetchDetail(bookingDetailUrl(id), 3);
       if (finalDetail?.charges?.length) {
         roster[id].charges = finalDetail.charges;
         if (logEntry) logEntry.charges = finalDetail.charges;
