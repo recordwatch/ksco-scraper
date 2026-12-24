@@ -110,10 +110,15 @@ export async function fetchRosterWithTotal() {
   return { inmates, total };
 }
 
-export async function fetchDetail(detailUrl) {
+// attempts > 1 retries with getWithRetry's backoff. Callers use that for the few
+// fetches that may not get another chance (a new booking can be released before
+// the next run; the final fetch at release is the last one), not for the per-run
+// refresh of everyone in custody, where retrying ~250 pages against a down site
+// would stretch the run out by hours.
+export async function fetchDetail(detailUrl, attempts = 1) {
   try {
     await delay(500);
-    const response = await axios.get(detailUrl, { headers: HEADERS, timeout: REQUEST_TIMEOUT_MS });
+    const response = await getWithRetry(detailUrl, { headers: HEADERS }, attempts);
     const $ = cheerio.load(response.data);
 
     // Physical description — pull from full body text
@@ -288,7 +293,7 @@ export function formatFeedReleaseDate(raw) {
 // sourced from the sheriff's released-last-24-hours XML feed.
 export async function fetchRecentReleases() {
   try {
-    const response = await axios.get(RELEASES_XML_URL, { headers: HEADERS, timeout: REQUEST_TIMEOUT_MS });
+    const response = await getWithRetry(RELEASES_XML_URL, { headers: HEADERS });
     const $ = cheerio.load(response.data, { xmlMode: true });
     const releases = {};
 
