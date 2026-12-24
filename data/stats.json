@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:26:13.013Z",
+  "generatedAt": "2026-12-24T13:56:10.282Z",
   "bookingCounts": {
     "total": 4097,
     "inCustody": 243,
@@ -104,7 +104,7 @@
     },
     {
       "label": "Assault",
-      "count": 306
+      "count": 305
     },
     {
       "label": "Theft (3rd Degree)",
@@ -120,7 +120,7 @@
     },
     {
       "label": "DOC Warrant",
-      "count": 241
+      "count": 242
     },
     {
       "label": "Other",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25547.74,
+    "mean": 25596.14,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2644
+    "count": 2639
   },
   "stay": {
     "mean": 21.8,
@@ -425,8 +425,8 @@
     {
       "category": "Malicious Mischief",
       "medianBail": 5000,
-      "meanBail": 8328.95,
-      "count": 38
+      "meanBail": 8716.22,
+      "count": 37
     },
     {
       "category": "Other",
@@ -513,6 +513,12 @@
       "count": 288
     },
     {
+      "category": "Drug Offense",
+      "medianBail": 2500,
+      "meanBail": 6925.18,
+      "count": 137
+    },
+    {
       "category": "Theft (3rd Degree)",
       "medianBail": 2500,
       "meanBail": 4172.05,
@@ -523,12 +529,6 @@
       "medianBail": 2500,
       "meanBail": 4041.67,
       "count": 24
-    },
-    {
-      "category": "Drug Offense",
-      "medianBail": 2000,
-      "meanBail": 6839.93,
-      "count": 139
     },
     {
       "category": "Traffic / Obstruction",
@@ -545,8 +545,8 @@
     {
       "category": "Criminal Trespass",
       "medianBail": 1000,
-      "meanBail": 2796.15,
-      "count": 130
+      "meanBail": 2808.59,
+      "count": 128
     },
     {
       "category": "Resisting Arrest",
@@ -566,13 +566,13 @@
       "Criminal Trespass": 209,
       "Drug Offense": 309,
       "Malicious Mischief": 64,
-      "Assault": 190,
+      "DOC Warrant": 189,
       "Other": 164,
       "Theft (2nd Degree)": 92,
       "DUI": 582,
       "Obstruction": 142,
       "Failure to Appear": 660,
-      "DOC Warrant": 188,
+      "Assault": 189,
       "Weapons": 56,
       "Possession of Stolen Vehicle": 35,
       "Protection Order Violation": 196,
@@ -818,7 +818,7 @@
       "Criminal Trespass": 206,
       "Drug Offense": 289,
       "Malicious Mischief": 76,
-      "Assault": 217,
+      "DOC Warrant": 197,
       "Other": 174,
       "Theft (2nd Degree)": 71,
       "DUI": 539,
@@ -826,12 +826,12 @@
       "Obstruction": 142,
       "Failure to Appear": 605,
       "Driving While License Suspended": 376,
+      "Assault": 216,
       "Weapons": 70,
       "Possession of Stolen Vehicle": 32,
       "Protection Order Violation": 196,
       "Community Custody Violation": 30,
       "Assault (Child)": 8,
-      "DOC Warrant": 196,
       "Failure to Register (Sex Offender)": 15,
       "Probation Violation": 3,
       "Reckless Driving": 36,
@@ -1217,12 +1217,12 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1183,
+      "count": 1184,
       "pct": 18.8
     },
     {
       "label": "Violent",
-      "count": 1182,
+      "count": 1181,
       "pct": 18.8
     },
     {
@@ -1404,7 +1404,7 @@
         },
         {
           "label": "Assault",
-          "count": 173
+          "count": 172
         }
       ]
     },
@@ -2029,11 +2029,11 @@
         },
         {
           "label": "Court / Supervision",
-          "count": 369
+          "count": 370
         },
         {
           "label": "Violent",
-          "count": 344
+          "count": 343
         },
         {
           "label": "Property",
@@ -2284,7 +2284,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 211
+        "n": 210
       },
       {
         "charge": "Criminal Trespass",
@@ -2294,18 +2294,18 @@
         "n": 204
       },
       {
-        "charge": "Protection Order Violation",
-        "avgWeight": 192,
+        "charge": "DOC Warrant",
+        "avgWeight": 183,
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 195
       },
       {
-        "charge": "DOC Warrant",
-        "avgWeight": 183,
+        "charge": "Protection Order Violation",
+        "avgWeight": 192,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 194
+        "n": 195
       },
       {
         "charge": "Theft (3rd Degree)",
