@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:55:55.717Z",
+  "generatedAt": "2026-12-24T21:26:01.488Z",
   "bookingCounts": {
     "total": 4099,
     "inCustody": 236,
@@ -116,7 +116,7 @@
     },
     {
       "label": "Protection Order Violation",
-      "count": 270
+      "count": 269
     },
     {
       "label": "DOC Warrant",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3715
+      "count": 3716
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -263,8 +263,8 @@
     {
       "category": "Failure to Comply (Sentence)",
       "medianBail": 150000,
-      "meanBail": 104583.33,
-      "count": 24
+      "meanBail": 102400,
+      "count": 25
     },
     {
       "category": "Child Exploitation / CSAM",
@@ -387,12 +387,6 @@
       "count": 103
     },
     {
-      "category": "Protection Order Violation",
-      "medianBail": 10000,
-      "meanBail": 24601.27,
-      "count": 79
-    },
-    {
       "category": "Weapons",
       "medianBail": 10000,
       "meanBail": 25975,
@@ -403,6 +397,12 @@
       "medianBail": 10000,
       "meanBail": 29904,
       "count": 25
+    },
+    {
+      "category": "Protection Order Violation",
+      "medianBail": 10000,
+      "meanBail": 24275.64,
+      "count": 78
     },
     {
       "category": "Harassment",
@@ -682,10 +682,10 @@
       "Assault": 189,
       "Weapons": 56,
       "Possession of Stolen Vehicle": 35,
-      "Failure to Comply (Sentence)": 55,
-      "Protection Order Violation": 196,
+      "Failure to Comply (Sentence)": 56,
       "Community Custody Violation": 27,
       "Assault (Child)": 9,
+      "Witness Tampering": 8,
       "Driving While License Suspended": 367,
       "Ignition Interlock Violation": 93,
       "Domestic Violence": 615,
@@ -698,6 +698,7 @@
       "Robbery": 19,
       "Possession of Stolen Property": 25,
       "Forgery": 10,
+      "Protection Order Violation": 195,
       "Attempt to Elude": 34,
       "Residential Burglary": 25,
       "Stalking": 16,
@@ -721,7 +722,6 @@
       "Kidnapping / Unlawful Imprisonment": 10,
       "Court Hold": 9,
       "Local / Tribal Code": 21,
-      "Witness Tampering": 7,
       "Indecent Exposure": 12,
       "Arson": 11,
       "Homicide": 20,
@@ -828,11 +828,11 @@
       "Assault": 216,
       "Weapons": 70,
       "Possession of Stolen Vehicle": 32,
-      "Failure to Comply (Sentence)": 60,
+      "Failure to Comply (Sentence)": 61,
       "Failure to Appear": 606,
-      "Protection Order Violation": 196,
       "Community Custody Violation": 30,
       "Assault (Child)": 8,
+      "Witness Tampering": 9,
       "Failure to Register (Sex Offender)": 15,
       "Probation Violation": 3,
       "Reckless Driving": 36,
@@ -842,6 +842,7 @@
       "Robbery": 25,
       "Possession of Stolen Property": 25,
       "Resisting Arrest": 77,
+      "Protection Order Violation": 195,
       "Ignition Interlock Violation": 94,
       "Residential Burglary": 25,
       "Harassment": 129,
@@ -867,7 +868,6 @@
       "Trafficking Stolen Property": 15,
       "Kidnapping / Unlawful Imprisonment": 15,
       "Court Hold": 11,
-      "Witness Tampering": 8,
       "Indecent Exposure": 17,
       "Arson": 11,
       "Homicide": 25,
@@ -1213,11 +1213,11 @@
     {
       "label": "Traffic / DUI",
       "count": 1330,
-      "pct": 21.2
+      "pct": 21.1
     },
     {
       "label": "Court / Supervision",
-      "count": 1186,
+      "count": 1187,
       "pct": 18.9
     },
     {
@@ -1232,12 +1232,12 @@
     },
     {
       "label": "Other",
-      "count": 573,
+      "count": 574,
       "pct": 9.1
     },
     {
       "label": "Order Violations",
-      "count": 466,
+      "count": 465,
       "pct": 7.4
     },
     {
@@ -1269,17 +1269,17 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2717,
+      "count": 2716,
       "pct": 30.4
     },
     {
       "label": "Felony",
-      "count": 1797,
+      "count": 1798,
       "pct": 20.1
     },
     {
       "label": "Unknown",
-      "count": 1400,
+      "count": 1401,
       "pct": 15.7
     }
   ],
@@ -1383,7 +1383,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3731,
+      "count": 3732,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -2045,7 +2045,7 @@
         },
         {
           "label": "Other",
-          "count": 171
+          "count": 172
         },
         {
           "label": "Order Violations",
@@ -2074,7 +2074,7 @@
       "crimeTypes": [
         {
           "label": "Court / Supervision",
-          "count": 441
+          "count": 442
         },
         {
           "label": "Traffic / DUI",
@@ -2098,7 +2098,7 @@
         },
         {
           "label": "Order Violations",
-          "count": 152
+          "count": 151
         },
         {
           "label": "Fraud / Identity",
@@ -2309,7 +2309,7 @@
         "avgWeight": 192,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 195
+        "n": 194
       },
       {
         "charge": "Theft (3rd Degree)",
@@ -2393,7 +2393,7 @@
         "avgWeight": 193,
         "avgHeight": "5'11\"",
         "topRace": "White",
-        "n": 60
+        "n": 61
       },
       {
         "charge": "Burglary (2nd Degree)",
@@ -2592,6 +2592,13 @@
         "n": 10
       },
       {
+        "charge": "Witness Tampering",
+        "avgWeight": 190,
+        "avgHeight": "5'10\"",
+        "topRace": "White",
+        "n": 9
+      },
+      {
         "charge": "Public Order",
         "avgWeight": 182,
         "avgHeight": "5'9\"",
@@ -2615,13 +2622,6 @@
       {
         "charge": "Forgery",
         "avgWeight": 171,
-        "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 8
-      },
-      {
-        "charge": "Witness Tampering",
-        "avgWeight": 188,
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 8
