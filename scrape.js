@@ -4,6 +4,7 @@ import { fileURLToPath } from 'url';
 import { dirname } from 'path';
 import { fetchRosterWithTotal, fetchDetail, fetchRecentReleases, bookingDetailUrl } from './scrapers/kitsap.js';
 import { nowPST } from './utils.js';
+import { nowStamp } from './timestamps.js';
 import { buildStats } from './stats.js';
 import { upgradeFromFeed, applyCorrections } from './releaseTimes.js';
 
@@ -195,7 +196,7 @@ async function run() {
         ...inmate,
         ...(detail || {}),
         status: 'in_custody',
-        firstSeen: nowPST(),
+        firstSeen: nowStamp(),
         releasedAt: null
       };
 
@@ -216,7 +217,7 @@ async function run() {
         eyes: detail?.eyes || null,
         inmateId: detail?.inmateId || null,
         schedRelease: detail?.schedRelease || inmate.schReleaseDate || null,
-        firstSeen: nowPST(),
+        firstSeen: nowStamp(),
         releasedAt: null,
         status: 'in_custody'
       });
@@ -229,7 +230,7 @@ async function run() {
     const reappeared = uniqueInmates.filter(i => roster[i.bookingNumber]?.status === 'released');
     for (const inmate of reappeared) {
       const id = inmate.bookingNumber;
-      const reversal = { releasedAt: roster[id].releasedAt, reversedAt: nowPST() };
+      const reversal = { releasedAt: roster[id].releasedAt, reversedAt: nowStamp() };
       console.log(`  BACK IN CUSTODY: ${roster[id].lastName}, ${roster[id].firstName} (was released ${reversal.releasedAt})`);
       for (const entry of [roster[id], log.find(e => e.bookingNumber === id)]) {
         if (!entry) continue;
@@ -249,7 +250,7 @@ async function run() {
     for (const id of released) {
       const inmate = roster[id];
       console.log(`  RELEASED: ${inmate.lastName}, ${inmate.firstName}`);
-      const releasedAt = recentReleases[id] || nowPST();
+      const releasedAt = recentReleases[id] || nowStamp();
       roster[id].status = 'released';
       roster[id].releasedAt = releasedAt;
       const logEntry = log.find(e => e.bookingNumber === id);
@@ -323,7 +324,7 @@ async function run() {
 
   // Write precomputed stats and status for static frontend
   const inCustody = Object.values(roster).filter(i => i.status === 'in_custody').length;
-  writeJSON(STATUS_FILE, { inCustody, lastUpdated: nowPST() });
+  writeJSON(STATUS_FILE, { inCustody, lastUpdated: nowStamp() });
   writeJSON(STATS_FILE, buildStats(log));
   console.log(`[${nowPST()}] Wrote stats.json and status.json`);
 }
