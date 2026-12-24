@@ -1,5 +1,6 @@
 import axios from 'axios';
 import * as cheerio from 'cheerio';
+import { pacificWallToISO } from '../timestamps.js';
 
 const BASE_URL = 'https://incustody.kitsap.gov';
 const ROSTER_URL = `${BASE_URL}/Home/BookingSearchResult`;
@@ -276,9 +277,11 @@ export async function fetchDetail(detailUrl, attempts = 1) {
   }
 }
 
-// "03/19/2026  3:40PM" → "03/19/2026, 15:40:00", the same shape as nowPST().
-// The feed already gives Pacific wall time, so it is reformatted as-is rather than
-// passed through a Date, which would read it in the server's (UTC) clock.
+// "03/19/2026  3:40PM" → "2026-03-19T15:40:00-07:00", the same shape as nowStamp().
+// The feed gives Pacific wall time, so the fields are kept as-is and the Pacific
+// offset for that date is added, rather than passing the text through a Date, which
+// would read it in the server's (UTC) clock. A time in the hour skipped when
+// clocks spring forward doesn't exist and comes back null, like any unparseable time.
 export function formatFeedReleaseDate(raw) {
   const m = raw.match(/^(\d{2})\/(\d{2})\/(\d{4})\s+(\d{1,2}):(\d{2})(AM|PM)$/i);
   if (!m) return null;
@@ -286,7 +289,7 @@ export function formatFeedReleaseDate(raw) {
   let hour = parseInt(hourStr, 10);
   if (ampm.toUpperCase() === 'PM' && hour !== 12) hour += 12;
   if (ampm.toUpperCase() === 'AM' && hour === 12) hour = 0;
-  return `${month}/${day}/${year}, ${String(hour).padStart(2, '0')}:${min}:00`;
+  return pacificWallToISO(+year, +month, +day, hour, +min, 0);
 }
 
 // Returns a map of bookingNumber -> formatted release datetime string

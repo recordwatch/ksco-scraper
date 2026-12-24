@@ -7,7 +7,7 @@ import BookingCard from './components/BookingCard'
 import HistoryLog from './components/HistoryLog'
 import Stats from './components/Stats'
 import DeepStats from './components/DeepStats'
-import { newestFirst, parseDate } from './dates'
+import { newestFirst, parseDate, stampDay } from './dates'
 
 function InCustodyPage() {
   const [log, setLog] = useState([])
@@ -154,7 +154,7 @@ function StatsPage() {
 
 function getDateLabel(entry, field = 'firstSeen') {
   const raw = entry[field] || entry.firstSeen || entry.bookingDate || ''
-  return raw.split(',')[0].trim()
+  return stampDay(raw)
 }
 
 // "12/09/2026" -> "Wednesday, December 9" (year added when it isn't this

@@ -1,21 +1,11 @@
 // Release times have two sources. The run that notices someone is gone stamps
-// nowPST() (when we noticed). The sheriff's released-in-last-24-hours feed has the
+// nowStamp() (when we noticed). The sheriff's released-in-last-24-hours feed has the
 // county's own release time, but it is a file regenerated on the county's schedule,
 // so a release usually isn't in it yet on the run that notices it. These helpers
 // replace a noticed time with the feed's time once the feed lists the booking.
 
-// "MM/DD/YYYY, HH:MM:SS" -> sortable ms (wall time read as UTC), or null if it
-// doesn't parse. Hour 24 is the old formatter's midnight: 00 of the same date.
-export function parseStamp(s) {
-  const m = /^(\d{2})\/(\d{2})\/(\d{4}), (\d{2}):(\d{2}):(\d{2})$/.exec(s ?? '');
-  if (!m) return null;
-  const [, mo, d, y, h, mi, se] = m.map(Number);
-  if (h > 24 || mi > 59 || se > 59) return null;
-  const t = Date.UTC(y, mo - 1, d, h % 24, mi, se);
-  const day = new Date(t);
-  if (day.getUTCMonth() !== mo - 1 || day.getUTCDate() !== d) return null;
-  return t;
-}
+import { parseStamp } from './timestamps.js';
+export { parseStamp };
 
 // Every log entry for a booking. A booking number normally has one entry; all of
 // them are updated so a duplicate never keeps the old time.
@@ -23,7 +13,7 @@ function logEntriesFor(log, bookingNumber) {
   return log.filter(e => e.bookingNumber === bookingNumber);
 }
 
-// feed: { bookingNumber: "MM/DD/YYYY, HH:MM:00" } from fetchRecentReleases().
+// feed: { bookingNumber: "YYYY-MM-DDTHH:MM:00-08:00" } from fetchRecentReleases().
 // Only bookings already marked released are touched; one still in custody gets the
 // feed time on the run that notices the release. A feed time is used only if it
 // falls between first seen and the noticed time, since a release can't come before
@@ -36,6 +26,8 @@ export function upgradeFromFeed(roster, log, feed) {
     if (r.releasedAt === feedTime) continue;
 
     const feedT = parseStamp(feedTime), seenT = parseStamp(r.firstSeen), noticedT = parseStamp(r.releasedAt);
+    // Already the feed's time, stored in the old format: leave the stored value as is.
+    if (feedT != null && feedT === noticedT) continue;
     let reason = null;
     if (feedT == null) reason = 'feed time does not parse';
     else if (seenT == null || noticedT == null) reason = 'stored time does not parse';

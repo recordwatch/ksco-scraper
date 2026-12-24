@@ -4,6 +4,7 @@
 
 import { normalizeCharge, normalizeRace, normalizeSex, getChargeSeverity, getCrimeType, resolveEffectiveCategory, MASKING_CATEGORIES } from './chargeMap.js';
 import { normalizeReleaseReason } from './releaseReasonMap.js';
+import { parseStamp } from './timestamps.js';
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
@@ -41,11 +42,9 @@ function stayDays(entry) {
   if (!entry.releasedAt) return null;
   // Use the actual booking date from the roster, not firstSeen (scraper arrival time).
   // bookingDate is MM/DD/YYYY; releasedAt is the scraper-observed release timestamp.
-  const start = entry.bookingDate
-    ? new Date(entry.bookingDate)   // "08/13/2025" — JS parses MM/DD/YYYY fine
-    : new Date(entry.firstSeen);
-  const end = new Date(entry.releasedAt);
-  if (isNaN(start) || isNaN(end) || end < start) return null;
+  const start = parseStamp(entry.bookingDate || entry.firstSeen);
+  const end = parseStamp(entry.releasedAt);
+  if (start == null || end == null || end < start) return null;
   return (end - start) / (1000 * 60 * 60 * 24);
 }
 
@@ -342,8 +341,8 @@ export function getRecidivism(log) {
   // Gap between consecutive bookings: releasedAt[i] → bookingDate[i+1], in days
   function computeGaps(bookings) {
     const sorted = [...bookings].sort((a, b) => {
-      const da = new Date(a.bookingDate || a.firstSeen);
-      const db = new Date(b.bookingDate || b.firstSeen);
+      const da = parseStamp(a.bookingDate || a.firstSeen) ?? NaN;
+      const db = parseStamp(b.bookingDate || b.firstSeen) ?? NaN;
       return da - db;
     });
     // Dedupe by bookingNumber
@@ -358,9 +357,9 @@ export function getRecidivism(log) {
       const prev = uniq[i - 1];
       const curr = uniq[i];
       if (!prev.releasedAt || !curr.bookingDate) continue;
-      const released = new Date(prev.releasedAt);
-      const rebooked = new Date(curr.bookingDate);
-      if (isNaN(released) || isNaN(rebooked)) continue;
+      const released = parseStamp(prev.releasedAt);
+      const rebooked = parseStamp(curr.bookingDate);
+      if (released == null || rebooked == null) continue;
       const days = (rebooked - released) / (1000 * 60 * 60 * 24);
       if (days >= 0) gaps.push(+days.toFixed(1));
     }
@@ -430,9 +429,10 @@ export function getBookingsByMonth(log) {
   const counts = {};
   log.forEach(entry => {
     if (!entry.firstSeen) return;
-    const d = new Date(entry.firstSeen);
-    if (isNaN(d)) return;
-    const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+    const t = parseStamp(entry.firstSeen);
+    if (t == null) return;
+    const d = new Date(t); // wall time on the UTC scale, so read it with UTC getters
+    const key = `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}`;
     counts[key] = (counts[key] || 0) + 1;
   });
   return Object.entries(counts)
@@ -708,9 +708,9 @@ export function getBookingsByYear(log) {
   const counts = {};
   log.forEach(entry => {
     if (!entry.firstSeen) return;
-    const d = new Date(entry.firstSeen);
-    if (isNaN(d)) return;
-    const year = String(d.getFullYear());
+    const t = parseStamp(entry.firstSeen);
+    if (t == null) return;
+    const year = String(new Date(t).getUTCFullYear());
     counts[year] = (counts[year] || 0) + 1;
   });
   return Object.entries(counts).sort((a, b) => a[0].localeCompare(b[0])).map(([year, count]) => ({ year, count }));
