@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T14:26:02.583Z",
+  "generatedAt": "2026-12-26T14:56:20.158Z",
   "bookingCounts": {
-    "total": 4125,
-    "inCustody": 247,
+    "total": 4126,
+    "inCustody": 248,
     "released": 3878
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2804,
+      "count": 2805,
       "pct": 68
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2920,
+      "count": 2921,
       "pct": 70.8
     },
     {
@@ -65,7 +65,7 @@
       },
       {
         "label": "36–45",
-        "count": 1232
+        "count": 1233
       },
       {
         "label": "46–55",
@@ -88,11 +88,11 @@
     },
     {
       "label": "Failure to Appear",
-      "count": 845
+      "count": 846
     },
     {
       "label": "DUI",
-      "count": 840
+      "count": 841
     },
     {
       "label": "Driving While License Suspended",
@@ -128,7 +128,7 @@
     },
     {
       "label": "Obstruction",
-      "count": 203
+      "count": 204
     },
     {
       "label": "Harassment",
@@ -154,7 +154,7 @@
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
-      "count": 463
+      "count": 464
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
@@ -174,7 +174,7 @@
     },
     {
       "label": "BAINBRIDGE ISLAND POLICE DEPARTMENT",
-      "count": 89
+      "count": 91
     },
     {
       "label": "PORT GAMBLE POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25518.21,
+    "mean": 25497.92,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2661
+    "count": 2664
   },
   "stay": {
     "mean": 21.7,
@@ -423,10 +423,16 @@
       "count": 46
     },
     {
+      "category": "Obstruction",
+      "medianBail": 5000,
+      "meanBail": 5265.96,
+      "count": 47
+    },
+    {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 13775.38,
-      "count": 398
+      "meanBail": 13759.65,
+      "count": 399
     },
     {
       "category": "Malicious Mischief",
@@ -439,12 +445,6 @@
       "medianBail": 5000,
       "meanBail": 8213.07,
       "count": 88
-    },
-    {
-      "category": "Obstruction",
-      "medianBail": 5000,
-      "meanBail": 5271.74,
-      "count": 46
     },
     {
       "category": "Ignition Interlock Violation",
@@ -501,16 +501,16 @@
       "count": 10
     },
     {
+      "category": "Failure to Appear",
+      "medianBail": 2500,
+      "meanBail": 8590.49,
+      "count": 450
+    },
+    {
       "category": "Driving While License Suspended",
       "medianBail": 2500,
       "meanBail": 3854.28,
       "count": 292
-    },
-    {
-      "category": "Failure to Appear",
-      "medianBail": 2500,
-      "meanBail": 8587.35,
-      "count": 449
     },
     {
       "category": "Drug Offense",
@@ -563,12 +563,13 @@
   ],
   "chargesByRace": {
     "White": {
+      "Obstruction": 143,
+      "Failure to Appear": 663,
       "Residential Burglary": 27,
+      "DUI": 592,
       "Criminal Trespass": 210,
-      "DUI": 591,
       "DOC Warrant": 190,
       "Driving While License Suspended": 369,
-      "Failure to Appear": 662,
       "Weapons": 57,
       "Drug Offense": 312,
       "Domestic Violence": 616,
@@ -579,7 +580,6 @@
       "Other": 164,
       "Assault": 190,
       "Harassment": 115,
-      "Obstruction": 142,
       "Possession of Stolen Vehicle": 35,
       "Failure to Comply (Sentence)": 56,
       "Community Custody Violation": 28,
@@ -815,12 +815,13 @@
   },
   "chargesBySex": {
     "Male": {
+      "Obstruction": 143,
+      "Failure to Appear": 609,
       "Residential Burglary": 27,
+      "DUI": 547,
       "Criminal Trespass": 207,
-      "DUI": 546,
       "Driving While License Suspended": 379,
       "DOC Warrant": 199,
-      "Failure to Appear": 608,
       "Weapons": 71,
       "Drug Offense": 291,
       "Domestic Violence": 563,
@@ -829,7 +830,6 @@
       "Theft (2nd Degree)": 72,
       "Assault": 217,
       "Harassment": 130,
-      "Obstruction": 142,
       "Possession of Stolen Vehicle": 32,
       "Failure to Comply (Sentence)": 61,
       "Community Custody Violation": 31,
@@ -1033,7 +1033,7 @@
   "recidivism": {
     "rate": 18.3,
     "repeatBookerCount": 592,
-    "totalIndividuals": 3231,
+    "totalIndividuals": 3232,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1206,18 +1206,18 @@
     },
     {
       "month": "2026-12",
-      "count": 391
+      "count": 392
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1342,
+      "count": 1343,
       "pct": 21.2
     },
     {
       "label": "Court / Supervision",
-      "count": 1191,
+      "count": 1192,
       "pct": 18.8
     },
     {
@@ -1232,7 +1232,7 @@
     },
     {
       "label": "Other",
-      "count": 575,
+      "count": 576,
       "pct": 9.1
     },
     {
@@ -1264,18 +1264,18 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 3023,
+      "count": 3024,
       "pct": 33.7
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2735,
+      "count": 2736,
       "pct": 30.5
     },
     {
       "label": "Felony",
-      "count": 1807,
-      "pct": 20.1
+      "count": 1808,
+      "pct": 20.2
     },
     {
       "label": "Unknown",
@@ -1437,7 +1437,7 @@
     },
     {
       "name": "Port Orchard PD",
-      "count": 464,
+      "count": 465,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1450,7 +1450,7 @@
         },
         {
           "label": "DUI",
-          "count": 38
+          "count": 39
         },
         {
           "label": "Assault",
@@ -1572,7 +1572,7 @@
     },
     {
       "name": "BAINBRIDGE ISLAND POLICE DEPARTMENT",
-      "count": 89,
+      "count": 91,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1592,7 +1592,7 @@
           "count": 6
         },
         {
-          "label": "Driving While License Suspended",
+          "label": "Obstruction",
           "count": 5
         }
       ]
@@ -1882,7 +1882,7 @@
       "topCharges": [
         {
           "label": "Failure to Appear",
-          "count": 323
+          "count": 324
         },
         {
           "label": "Domestic Violence",
@@ -1890,7 +1890,7 @@
         },
         {
           "label": "DUI",
-          "count": 198
+          "count": 199
         },
         {
           "label": "Driving While License Suspended",
@@ -2074,11 +2074,11 @@
       "crimeTypes": [
         {
           "label": "Court / Supervision",
-          "count": 444
+          "count": 445
         },
         {
           "label": "Traffic / DUI",
-          "count": 355
+          "count": 356
         },
         {
           "label": "Violent",
@@ -2090,7 +2090,7 @@
         },
         {
           "label": "Other",
-          "count": 182
+          "count": 183
         },
         {
           "label": "Drug",
@@ -2253,7 +2253,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 604
+        "n": 605
       },
       {
         "charge": "Domestic Violence",
@@ -2267,7 +2267,7 @@
         "avgWeight": 181,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 521
+        "n": 522
       },
       {
         "charge": "Driving While License Suspended",
@@ -2327,10 +2327,10 @@
       },
       {
         "charge": "Obstruction",
-        "avgWeight": 181,
+        "avgWeight": 180,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 142
+        "n": 143
       },
       {
         "charge": "Harassment",
@@ -2941,13 +2941,13 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 4125
+      "count": 4126
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1516,
-    "resolved": 839,
-    "unresolved": 677,
+    "ftaTotal": 1518,
+    "resolved": 840,
+    "unresolved": 678,
     "pctResolved": 55.3,
     "topOriginalCharges": [
       {
@@ -2956,7 +2956,7 @@
       },
       {
         "label": "DUI",
-        "count": 175
+        "count": 176
       },
       {
         "label": "Driving While License Suspended",
