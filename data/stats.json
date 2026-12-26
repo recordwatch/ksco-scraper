@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T02:27:26.209Z",
+  "generatedAt": "2026-12-26T02:56:02.217Z",
   "bookingCounts": {
-    "total": 4112,
-    "inCustody": 239,
+    "total": 4114,
+    "inCustody": 241,
     "released": 3873
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2793,
+      "count": 2795,
       "pct": 67.9
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2910,
+      "count": 2912,
       "pct": 70.8
     },
     {
@@ -57,7 +57,7 @@
     "histogram": [
       {
         "label": "18–25",
-        "count": 587
+        "count": 588
       },
       {
         "label": "26–35",
@@ -69,7 +69,7 @@
       },
       {
         "label": "46–55",
-        "count": 616
+        "count": 617
       },
       {
         "label": "56–65",
@@ -92,7 +92,7 @@
     },
     {
       "label": "DUI",
-      "count": 835
+      "count": 836
     },
     {
       "label": "Driving While License Suspended",
@@ -100,7 +100,7 @@
     },
     {
       "label": "Drug Offense",
-      "count": 401
+      "count": 402
     },
     {
       "label": "Assault",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2823
+      "count": 2826
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25555.24,
+    "mean": 25565.93,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2647
+    "count": 2650
   },
   "stay": {
     "mean": 21.7,
@@ -387,6 +387,12 @@
       "count": 8
     },
     {
+      "category": "Weapons",
+      "medianBail": 10000,
+      "meanBail": 27119.05,
+      "count": 21
+    },
+    {
       "category": "Theft (2nd Degree)",
       "medianBail": 10000,
       "meanBail": 25901.25,
@@ -397,12 +403,6 @@
       "medianBail": 10000,
       "meanBail": 75432.69,
       "count": 104
-    },
-    {
-      "category": "Weapons",
-      "medianBail": 10000,
-      "meanBail": 25975,
-      "count": 20
     },
     {
       "category": "Attempt to Elude",
@@ -425,8 +425,8 @@
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 13875.89,
-      "count": 394
+      "meanBail": 13853.42,
+      "count": 395
     },
     {
       "category": "Malicious Mischief",
@@ -501,6 +501,12 @@
       "count": 10
     },
     {
+      "category": "Drug Offense",
+      "medianBail": 2500,
+      "meanBail": 7281.02,
+      "count": 137
+    },
+    {
       "category": "Making False Statements",
       "medianBail": 2500,
       "meanBail": 3980,
@@ -517,12 +523,6 @@
       "medianBail": 2500,
       "meanBail": 3856.23,
       "count": 289
-    },
-    {
-      "category": "Drug Offense",
-      "medianBail": 2500,
-      "meanBail": 6966.91,
-      "count": 136
     },
     {
       "category": "Theft (3rd Degree)",
@@ -563,13 +563,14 @@
   ],
   "chargesByRace": {
     "White": {
+      "DUI": 589,
+      "Weapons": 57,
+      "Drug Offense": 312,
       "Domestic Violence": 616,
       "Making False Statements": 71,
-      "DUI": 588,
       "Protection Order Violation": 196,
       "Theft (2nd Degree)": 94,
       "Criminal Trespass": 209,
-      "Drug Offense": 311,
       "Malicious Mischief": 64,
       "DOC Warrant": 189,
       "Other": 164,
@@ -577,7 +578,6 @@
       "Harassment": 115,
       "Obstruction": 142,
       "Failure to Appear": 660,
-      "Weapons": 56,
       "Possession of Stolen Vehicle": 35,
       "Failure to Comply (Sentence)": 56,
       "Community Custody Violation": 28,
@@ -815,12 +815,13 @@
   },
   "chargesBySex": {
     "Male": {
+      "DUI": 543,
+      "Weapons": 71,
+      "Drug Offense": 291,
       "Domestic Violence": 563,
       "DOC Warrant": 198,
-      "DUI": 542,
       "Failure to Appear": 606,
       "Criminal Trespass": 206,
-      "Drug Offense": 290,
       "Malicious Mischief": 76,
       "Other": 174,
       "Theft (2nd Degree)": 72,
@@ -828,7 +829,6 @@
       "Harassment": 130,
       "Obstruction": 142,
       "Driving While License Suspended": 376,
-      "Weapons": 70,
       "Possession of Stolen Vehicle": 32,
       "Failure to Comply (Sentence)": 61,
       "Community Custody Violation": 31,
@@ -1032,8 +1032,8 @@
   ],
   "recidivism": {
     "rate": 18.3,
-    "repeatBookerCount": 590,
-    "totalIndividuals": 3221,
+    "repeatBookerCount": 591,
+    "totalIndividuals": 3222,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1206,13 +1206,13 @@
     },
     {
       "month": "2026-12",
-      "count": 378
+      "count": 380
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1336,
+      "count": 1337,
       "pct": 21.2
     },
     {
@@ -1242,7 +1242,7 @@
     },
     {
       "label": "Drug",
-      "count": 401,
+      "count": 402,
       "pct": 6.4
     },
     {
@@ -1257,7 +1257,7 @@
     },
     {
       "label": "Weapons",
-      "count": 83,
+      "count": 84,
       "pct": 1.3
     }
   ],
@@ -1269,17 +1269,17 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2729,
+      "count": 2730,
       "pct": 30.5
     },
     {
       "label": "Felony",
-      "count": 1802,
+      "count": 1803,
       "pct": 20.1
     },
     {
       "label": "Unknown",
-      "count": 1402,
+      "count": 1403,
       "pct": 15.7
     }
   ],
@@ -1410,7 +1410,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2823,
+      "count": 2826,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1427,7 +1427,7 @@
         },
         {
           "label": "Drug Offense",
-          "count": 217
+          "count": 218
         },
         {
           "label": "Criminal Trespass",
@@ -1832,7 +1832,7 @@
       "topCharges": [
         {
           "label": "DUI",
-          "count": 169
+          "count": 170
         },
         {
           "label": "Domestic Violence",
@@ -1873,7 +1873,7 @@
         },
         {
           "label": "Drug Offense",
-          "count": 113
+          "count": 114
         }
       ]
     },
@@ -1984,7 +1984,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 232
+          "count": 233
         },
         {
           "label": "Violent",
@@ -2053,7 +2053,7 @@
         },
         {
           "label": "Drug",
-          "count": 113
+          "count": 114
         },
         {
           "label": "Fraud / Identity",
@@ -2061,7 +2061,7 @@
         },
         {
           "label": "Weapons",
-          "count": 30
+          "count": 31
         },
         {
           "label": "Sex Offense",
@@ -2281,7 +2281,7 @@
         "avgWeight": 186,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 290
+        "n": 291
       },
       {
         "charge": "Assault",
@@ -2379,7 +2379,7 @@
         "avgWeight": 183,
         "avgHeight": "5'11\"",
         "topRace": "White",
-        "n": 69
+        "n": 70
       },
       {
         "charge": "Making False Statements",
@@ -2941,7 +2941,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 4112
+      "count": 4114
     }
   ],
   "ftaOriginalCharges": {
