@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T21:26:05.077Z",
+  "generatedAt": "2026-12-26T21:55:58.145Z",
   "bookingCounts": {
     "total": 4127,
-    "inCustody": 247,
-    "released": 3880
+    "inCustody": 246,
+    "released": 3881
   },
   "gender": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "label": "DUI",
-      "count": 841
+      "count": 842
     },
     {
       "label": "Driving While License Suspended",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2828
+      "count": 2830
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,18 +186,18 @@
     }
   ],
   "bail": {
-    "mean": 25497.92,
+    "mean": 25481.05,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2664
+    "count": 2666
   },
   "stay": {
     "mean": 21.7,
     "median": 2,
     "min": 0,
     "max": 1233.4,
-    "count": 3880,
+    "count": 3881,
     "histogram": [
       {
         "label": "< 1 day",
@@ -205,7 +205,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 869
+        "count": 870
       },
       {
         "label": "4–7 days",
@@ -423,16 +423,16 @@
       "count": 46
     },
     {
+      "category": "DUI",
+      "medianBail": 5000,
+      "meanBail": 13737.75,
+      "count": 400
+    },
+    {
       "category": "Obstruction",
       "medianBail": 5000,
       "meanBail": 5265.96,
       "count": 47
-    },
-    {
-      "category": "DUI",
-      "medianBail": 5000,
-      "meanBail": 13759.65,
-      "count": 399
     },
     {
       "category": "Malicious Mischief",
@@ -531,16 +531,16 @@
       "count": 126
     },
     {
-      "category": "Traffic / Obstruction",
-      "medianBail": 1750,
-      "meanBail": 3416.67,
-      "count": 6
-    },
-    {
       "category": "Local / Tribal Code",
       "medianBail": 1750,
       "meanBail": 3461.54,
       "count": 26
+    },
+    {
+      "category": "Traffic / Obstruction",
+      "medianBail": 1000,
+      "meanBail": 3071.43,
+      "count": 7
     },
     {
       "category": "Criminal Trespass",
@@ -563,10 +563,11 @@
   ],
   "chargesByRace": {
     "White": {
+      "DUI": 593,
+      "Traffic / Obstruction": 11,
       "Obstruction": 143,
       "Failure to Appear": 663,
       "Residential Burglary": 27,
-      "DUI": 592,
       "Criminal Trespass": 210,
       "DOC Warrant": 190,
       "Driving While License Suspended": 369,
@@ -608,7 +609,6 @@
       "Vehicle Prowling": 17,
       "Interference with DV Reporting": 31,
       "Burglary Tools": 9,
-      "Traffic / Obstruction": 10,
       "Failure to Register (Sex Offender)": 11,
       "Burglary (1st Degree)": 10,
       "Trafficking Stolen Property": 15,
@@ -815,10 +815,11 @@
   },
   "chargesBySex": {
     "Male": {
+      "DUI": 548,
+      "Traffic / Obstruction": 10,
       "Obstruction": 143,
       "Failure to Appear": 609,
       "Residential Burglary": 27,
-      "DUI": 547,
       "Criminal Trespass": 207,
       "Driving While License Suspended": 379,
       "DOC Warrant": 199,
@@ -861,7 +862,6 @@
       "Vehicle Prowling": 20,
       "Interference with DV Reporting": 30,
       "Burglary Tools": 10,
-      "Traffic / Obstruction": 9,
       "Traffic Violation": 7,
       "Burglary (1st Degree)": 17,
       "Forgery": 8,
@@ -991,7 +991,7 @@
     },
     {
       "label": "Released",
-      "count": 965
+      "count": 966
     },
     {
       "label": "Released (Unknown Reason)",
@@ -1212,7 +1212,7 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1343,
+      "count": 1344,
       "pct": 21.2
     },
     {
@@ -1269,17 +1269,17 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2736,
+      "count": 2737,
       "pct": 30.5
     },
     {
       "label": "Felony",
       "count": 1808,
-      "pct": 20.2
+      "pct": 20.1
     },
     {
       "label": "Unknown",
-      "count": 1403,
+      "count": 1404,
       "pct": 15.6
     }
   ],
@@ -1410,7 +1410,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2828,
+      "count": 2830,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1822,9 +1822,9 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3880,
+    "total": 3881,
     "withBail": 1721,
-    "pct": 44.4
+    "pct": 44.3
   },
   "chargesByAgeGroup": [
     {
@@ -1890,7 +1890,7 @@
         },
         {
           "label": "DUI",
-          "count": 198
+          "count": 199
         },
         {
           "label": "Driving While License Suspended",
@@ -2078,7 +2078,7 @@
         },
         {
           "label": "Traffic / DUI",
-          "count": 355
+          "count": 356
         },
         {
           "label": "Violent",
@@ -2267,7 +2267,7 @@
         "avgWeight": 181,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 522
+        "n": 523
       },
       {
         "charge": "Driving While License Suspended",
@@ -2585,6 +2585,13 @@
         "n": 11
       },
       {
+        "charge": "Traffic / Obstruction",
+        "avgWeight": 176,
+        "avgHeight": "5'11\"",
+        "topRace": "White",
+        "n": 10
+      },
+      {
         "charge": "Burglary Tools",
         "avgWeight": 166,
         "avgHeight": "5'8\"",
@@ -2602,13 +2609,6 @@
         "charge": "Public Order",
         "avgWeight": 182,
         "avgHeight": "5'9\"",
-        "topRace": "White",
-        "n": 9
-      },
-      {
-        "charge": "Traffic / Obstruction",
-        "avgWeight": 173,
-        "avgHeight": "5'11\"",
         "topRace": "White",
         "n": 9
       },
