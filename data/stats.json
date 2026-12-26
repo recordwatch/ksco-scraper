@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-26T13:55:59.685Z",
+  "generatedAt": "2026-12-26T14:26:02.583Z",
   "bookingCounts": {
-    "total": 4123,
-    "inCustody": 245,
+    "total": 4125,
+    "inCustody": 247,
     "released": 3878
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2802,
+      "count": 2804,
       "pct": 68
     },
     {
       "label": "Female",
       "count": 930,
-      "pct": 22.6
+      "pct": 22.5
     },
     {
       "label": "Unknown",
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2918,
+      "count": 2920,
       "pct": 70.8
     },
     {
@@ -46,7 +46,7 @@
     {
       "label": "Asian / Pacific Islander",
       "count": 134,
-      "pct": 3.3
+      "pct": 3.2
     }
   ],
   "age": {
@@ -61,11 +61,11 @@
       },
       {
         "label": "26–35",
-        "count": 1167
+        "count": 1168
       },
       {
         "label": "36–45",
-        "count": 1231
+        "count": 1232
       },
       {
         "label": "46–55",
@@ -154,7 +154,7 @@
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
-      "count": 461
+      "count": 463
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25499.8,
+    "mean": 25518.21,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2659
+    "count": 2661
   },
   "stay": {
     "mean": 21.7,
@@ -285,6 +285,12 @@
       "count": 3
     },
     {
+      "category": "Residential Burglary",
+      "medianBail": 50000,
+      "meanBail": 80555.56,
+      "count": 9
+    },
+    {
       "category": "PR / Bail Revocation",
       "medianBail": 50000,
       "meanBail": 54428.57,
@@ -307,12 +313,6 @@
       "medianBail": 50000,
       "meanBail": 51250,
       "count": 8
-    },
-    {
-      "category": "Residential Burglary",
-      "medianBail": 50000,
-      "meanBail": 89285.71,
-      "count": 7
     },
     {
       "category": "Witness Tampering",
@@ -563,6 +563,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "Residential Burglary": 27,
       "Criminal Trespass": 210,
       "DUI": 591,
       "DOC Warrant": 190,
@@ -593,7 +594,6 @@
       "Possession of Stolen Property": 25,
       "Forgery": 10,
       "Attempt to Elude": 34,
-      "Residential Burglary": 25,
       "Stalking": 16,
       "Motor Vehicle Theft": 27,
       "Public Order": 12,
@@ -815,6 +815,7 @@
   },
   "chargesBySex": {
     "Male": {
+      "Residential Burglary": 27,
       "Criminal Trespass": 207,
       "DUI": 546,
       "Driving While License Suspended": 379,
@@ -845,7 +846,6 @@
       "Resisting Arrest": 77,
       "Protection Order Violation": 195,
       "Ignition Interlock Violation": 94,
-      "Residential Burglary": 25,
       "PR / Bail Revocation": 24,
       "Hit and Run": 78,
       "Stalking": 18,
@@ -1033,7 +1033,7 @@
   "recidivism": {
     "rate": 18.3,
     "repeatBookerCount": 592,
-    "totalIndividuals": 3230,
+    "totalIndividuals": 3231,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1206,7 +1206,7 @@
     },
     {
       "month": "2026-12",
-      "count": 389
+      "count": 391
     }
   ],
   "crimeTypes": [
@@ -1227,7 +1227,7 @@
     },
     {
       "label": "Property",
-      "count": 853,
+      "count": 855,
       "pct": 13.5
     },
     {
@@ -1274,7 +1274,7 @@
     },
     {
       "label": "Felony",
-      "count": 1805,
+      "count": 1807,
       "pct": 20.1
     },
     {
@@ -1437,7 +1437,7 @@
     },
     {
       "name": "Port Orchard PD",
-      "count": 462,
+      "count": 464,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -2041,7 +2041,7 @@
         },
         {
           "label": "Property",
-          "count": 218
+          "count": 219
         },
         {
           "label": "Other",
@@ -2086,7 +2086,7 @@
         },
         {
           "label": "Property",
-          "count": 315
+          "count": 316
         },
         {
           "label": "Other",
@@ -2445,6 +2445,13 @@
         "n": 30
       },
       {
+        "charge": "Residential Burglary",
+        "avgWeight": 187,
+        "avgHeight": "5'10\"",
+        "topRace": "White",
+        "n": 27
+      },
+      {
         "charge": "Child Sex Offense",
         "avgWeight": 217,
         "avgHeight": "5'11\"",
@@ -2461,13 +2468,6 @@
       {
         "charge": "Possession of Stolen Property",
         "avgWeight": 189,
-        "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 25
-      },
-      {
-        "charge": "Residential Burglary",
-        "avgWeight": 188,
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 25
@@ -2941,7 +2941,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 4123
+      "count": 4125
     }
   ],
   "ftaOriginalCharges": {
