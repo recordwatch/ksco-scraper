@@ -7,6 +7,7 @@ import { nowPST } from './utils.js';
 import { nowStamp } from './timestamps.js';
 import { buildStats } from './stats.js';
 import { upgradeFromFeed, applyCorrections } from './releaseTimes.js';
+import { fillBlankBookingDates } from './bookingDates.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -271,6 +272,10 @@ async function run() {
     const upgrade = upgradeFromFeed(roster, log, recentReleases);
     for (const u of upgrade.upgraded) console.log(`  RELEASE TIME from feed: ${u.bookingNumber} ${u.from} -> ${u.to}`);
     for (const s of upgrade.skipped) console.warn(`  Feed time not used for ${s.bookingNumber} (${s.feedTime}, stored ${s.stored}): ${s.reason}`);
+
+    // The county fills in a booking date after first listing someone: fill blanks only.
+    const datesFilled = fillBlankBookingDates(roster, log, uniqueInmates);
+    if (datesFilled) console.log(`  Filled ${datesFilled} blank booking date(s) from the county list.`);
 
     // ── Detail refresh: re-fetch all existing in-custody inmates ─────────────
     // Skips inmates just processed as new bookings (already fetched above).
