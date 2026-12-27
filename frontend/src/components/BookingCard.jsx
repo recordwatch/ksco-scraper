@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { parseDate, showStamp } from '../dates'
+import { parseDate, showStamp, stampDay } from '../dates'
 import { displayName } from '../names'
 
 function formatHeight(raw) {
@@ -93,6 +93,16 @@ export default function BookingCard({ entry }) {
             <span className="detail-label">Released</span>
             <span className="detail-value">
               {showStamp(entry.releasedAt)}{timeHeld && <span className="inmate-held"> · Time held: {timeHeld}</span>}
+            </span>
+          </div>
+        )}
+        {isReleased && entry.docCheck?.result === 'match' && entry.docCheck.match && (
+          <div className="detail-row">
+            <span className="detail-label">Possible DOC match</span>
+            <span className="detail-value">
+              Same name and age in state prison intake ({entry.docCheck.match.location},
+              DOC #{entry.docCheck.match.docNumber}) as of {stampDay(entry.docCheck.checkedAt)}.
+              Not confirmed to be the same person.
             </span>
           </div>
         )}

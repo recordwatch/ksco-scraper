@@ -1,0 +1,60 @@
+name: DOC possible matches
+
+# Once a day: look up people released in the last 14 days on the WA DOC
+# incarcerated search (doc-check.js). GitHub's schedule can run hours late,
+# which doesn't matter for a daily check. The site picks the results up on the
+# next scrape run's deploy.
+on:
+  schedule:
+    - cron: '17 15 * * *'   # 07:17 PST / 08:17 PDT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Same group as the scrape workflow, so this never runs while a scrape is
+# writing data/ and the two commits can't clobber each other.
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  doc-check:
+    runs-on: ubuntu-latest
+    # Stay well inside the 30 minutes between scrapes.
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install backend deps
+        run: npm install
+
+      - name: Check recent releases against DOC
+        run: node doc-check.js
+
+      # Runs even if the check stopped early, to keep the lookups that worked.
+      # If main moved under data/ (shouldn't happen with the shared concurrency
+      # group), give up rather than merge two versions of change_log.json;
+      # tomorrow's run checks again.
+      - name: Commit results
+        if: '!cancelled()'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/change_log.json
+          git diff --cached --quiet && echo "No changes to commit." && exit 0
+          git commit -m "chore: DOC check $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git push && exit 0
+          git fetch origin main
+          if ! git diff --quiet HEAD~1 origin/main -- data/; then
+            echo "main has new changes under data/; not merging. The next run checks again." >&2
+            exit 1
+          fi
+          git rebase --onto origin/main HEAD~1 && git push
