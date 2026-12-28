@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T19:26:12.645Z",
+  "generatedAt": "2026-12-28T19:56:04.894Z",
   "bookingCounts": {
-    "total": 4154,
-    "inCustody": 247,
+    "total": 4155,
+    "inCustody": 248,
     "released": 3907
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2822,
+      "count": 2823,
       "pct": 67.9
     },
     {
@@ -26,7 +26,7 @@
     {
       "label": "White",
       "count": 2939,
-      "pct": 70.8
+      "pct": 70.7
     },
     {
       "label": "Unknown",
@@ -35,7 +35,7 @@
     },
     {
       "label": "Black",
-      "count": 457,
+      "count": 458,
       "pct": 11
     },
     {
@@ -61,7 +61,7 @@
       },
       {
         "label": "26–35",
-        "count": 1172
+        "count": 1173
       },
       {
         "label": "36–45",
@@ -100,7 +100,7 @@
     },
     {
       "label": "Drug Offense",
-      "count": 404
+      "count": 405
     },
     {
       "label": "Assault",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3753
+      "count": 3754
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26472.28,
+    "mean": 26464.3,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2689
+    "count": 2690
   },
   "stay": {
     "mean": 21.6,
@@ -501,6 +501,12 @@
       "count": 10
     },
     {
+      "category": "Drug Offense",
+      "medianBail": 2500,
+      "meanBail": 7626.81,
+      "count": 138
+    },
+    {
       "category": "Failure to Appear",
       "medianBail": 2500,
       "meanBail": 8519.08,
@@ -517,12 +523,6 @@
       "medianBail": 2500,
       "meanBail": 3854.28,
       "count": 292
-    },
-    {
-      "category": "Drug Offense",
-      "medianBail": 2500,
-      "meanBail": 7645.99,
-      "count": 137
     },
     {
       "category": "Making False Statements",
@@ -563,6 +563,7 @@
   ],
   "chargesByRace": {
     "Black": {
+      "Drug Offense": 39,
       "DUI": 57,
       "Criminal Trespass": 29,
       "Malicious Mischief": 12,
@@ -571,7 +572,6 @@
       "Failure to Appear": 92,
       "Assault": 49,
       "Other": 28,
-      "Drug Offense": 38,
       "Theft (3rd Degree)": 26,
       "Obstruction": 22,
       "Protection Order Violation": 41,
@@ -815,12 +815,12 @@
   },
   "chargesBySex": {
     "Male": {
+      "Drug Offense": 293,
       "DUI": 553,
       "Other": 175,
       "Failure to Appear": 613,
       "Protection Order Violation": 196,
       "Local / Tribal Code": 51,
-      "Drug Offense": 292,
       "Criminal Trespass": 209,
       "Possession of Stolen Property": 26,
       "Domestic Violence": 564,
@@ -1033,7 +1033,7 @@
   "recidivism": {
     "rate": 18.5,
     "repeatBookerCount": 600,
-    "totalIndividuals": 3248,
+    "totalIndividuals": 3249,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1206,7 +1206,7 @@
     },
     {
       "month": "2026-12",
-      "count": 420
+      "count": 421
     }
   ],
   "crimeTypes": [
@@ -1242,8 +1242,8 @@
     },
     {
       "label": "Drug",
-      "count": 404,
-      "pct": 6.3
+      "count": 405,
+      "pct": 6.4
     },
     {
       "label": "Fraud / Identity",
@@ -1264,7 +1264,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 3037,
+      "count": 3038,
       "pct": 33.7
     },
     {
@@ -1280,7 +1280,7 @@
     {
       "label": "Unknown",
       "count": 1412,
-      "pct": 15.7
+      "pct": 15.6
     }
   ],
   "avgCharges": {
@@ -1383,7 +1383,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3769,
+      "count": 3770,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1873,7 +1873,7 @@
         },
         {
           "label": "Drug Offense",
-          "count": 114
+          "count": 115
         }
       ]
     },
@@ -2053,7 +2053,7 @@
         },
         {
           "label": "Drug",
-          "count": 114
+          "count": 115
         },
         {
           "label": "Fraud / Identity",
@@ -2279,9 +2279,9 @@
       {
         "charge": "Drug Offense",
         "avgWeight": 186,
-        "avgHeight": "5'10\"",
+        "avgHeight": "5'11\"",
         "topRace": "White",
-        "n": 292
+        "n": 293
       },
       {
         "charge": "Assault",
@@ -2941,14 +2941,14 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 4154
+      "count": 4155
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1526,
-    "resolved": 843,
+    "ftaTotal": 1527,
+    "resolved": 844,
     "unresolved": 683,
-    "pctResolved": 55.2,
+    "pctResolved": 55.3,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
@@ -2972,7 +2972,7 @@
       },
       {
         "label": "Drug Offense",
-        "count": 29
+        "count": 30
       },
       {
         "label": "Assault",
