@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:56:10.483Z",
+  "generatedAt": "2026-12-28T04:26:24.135Z",
   "bookingCounts": {
     "total": 4151,
     "inCustody": 253,
@@ -92,7 +92,7 @@
     },
     {
       "label": "DUI",
-      "count": 846
+      "count": 847
     },
     {
       "label": "Driving While License Suspended",
@@ -100,11 +100,11 @@
     },
     {
       "label": "Drug Offense",
-      "count": 403
+      "count": 404
     },
     {
       "label": "Assault",
-      "count": 308
+      "count": 310
     },
     {
       "label": "Theft (3rd Degree)",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3745
+      "count": 3749
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -162,7 +162,7 @@
     },
     {
       "label": "WASHINGTON STATE PATROL",
-      "count": 335
+      "count": 336
     },
     {
       "label": "GIG HARBOR POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26204.88,
+    "mean": 26475.91,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2688
+    "count": 2689
   },
   "stay": {
     "mean": 21.6,
@@ -263,7 +263,7 @@
     {
       "category": "Robbery",
       "medianBail": 177500,
-      "meanBail": 402678.57,
+      "meanBail": 456250,
       "count": 14
     },
     {
@@ -423,16 +423,16 @@
       "count": 46
     },
     {
+      "category": "DUI",
+      "medianBail": 5000,
+      "meanBail": 13696.77,
+      "count": 402
+    },
+    {
       "category": "Malicious Mischief",
       "medianBail": 5000,
       "meanBail": 8618.42,
       "count": 38
-    },
-    {
-      "category": "DUI",
-      "medianBail": 5000,
-      "meanBail": 13718.45,
-      "count": 401
     },
     {
       "category": "Obstruction",
@@ -563,12 +563,12 @@
   ],
   "chargesByRace": {
     "White": {
+      "DUI": 596,
       "Failure to Appear": 666,
       "Protection Order Violation": 198,
       "Local / Tribal Code": 23,
       "Drug Offense": 313,
       "Criminal Trespass": 212,
-      "DUI": 595,
       "Domestic Violence": 617,
       "Obstruction": 144,
       "Weapons": 58,
@@ -630,6 +630,8 @@
     "Unknown": {
       "Robbery": 4,
       "Weapons": 8,
+      "Assault": 44,
+      "Drug Offense": 26,
       "DUI": 139,
       "Domestic Violence": 112,
       "Resisting Arrest": 10,
@@ -637,11 +639,9 @@
       "Theft (3rd Degree)": 18,
       "Failure to Appear": 27,
       "Hit and Run": 17,
-      "Drug Offense": 25,
       "Driving While License Suspended": 55,
       "Kidnapping / Unlawful Imprisonment": 3,
       "Harassment": 14,
-      "Assault": 42,
       "Other": 39,
       "Sex Offense": 9,
       "Obstruction": 21,
@@ -815,19 +815,19 @@
   },
   "chargesBySex": {
     "Unknown": {
+      "DUI": 116,
       "Robbery": 4,
       "Weapons": 8,
-      "DUI": 115,
+      "Assault": 35,
+      "Drug Offense": 23,
       "Domestic Violence": 90,
       "Resisting Arrest": 9,
       "Protection Order Violation": 12,
       "Theft (3rd Degree)": 14,
       "Hit and Run": 12,
-      "Drug Offense": 22,
       "Driving While License Suspended": 36,
       "Kidnapping / Unlawful Imprisonment": 1,
       "Harassment": 12,
-      "Assault": 33,
       "Other": 31,
       "DOC Warrant": 10,
       "Sex Offense": 6,
@@ -1212,7 +1212,7 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1348,
+      "count": 1349,
       "pct": 21.2
     },
     {
@@ -1223,7 +1223,7 @@
     {
       "label": "Violent",
       "count": 1192,
-      "pct": 18.8
+      "pct": 18.7
     },
     {
       "label": "Property",
@@ -1242,8 +1242,8 @@
     },
     {
       "label": "Drug",
-      "count": 403,
-      "pct": 6.3
+      "count": 404,
+      "pct": 6.4
     },
     {
       "label": "Fraud / Identity",
@@ -1269,17 +1269,17 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2749,
+      "count": 2750,
       "pct": 30.5
     },
     {
       "label": "Felony",
-      "count": 1818,
+      "count": 1821,
       "pct": 20.2
     },
     {
       "label": "Unknown",
-      "count": 1409,
+      "count": 1410,
       "pct": 15.6
     }
   ],
@@ -1383,7 +1383,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3761,
+      "count": 3765,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1404,7 +1404,7 @@
         },
         {
           "label": "Assault",
-          "count": 173
+          "count": 175
         }
       ]
     },
@@ -1491,12 +1491,12 @@
     },
     {
       "name": "WASHINGTON STATE PATROL",
-      "count": 335,
+      "count": 336,
       "topCharge": "DUI",
       "chargeBreakdown": [
         {
           "label": "DUI",
-          "count": 137
+          "count": 138
         },
         {
           "label": "Driving While License Suspended",
@@ -1832,7 +1832,7 @@
       "topCharges": [
         {
           "label": "DUI",
-          "count": 173
+          "count": 174
         },
         {
           "label": "Domestic Violence",
@@ -1848,7 +1848,7 @@
         },
         {
           "label": "Assault",
-          "count": 55
+          "count": 57
         }
       ]
     },
@@ -1984,7 +1984,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 236
+          "count": 237
         },
         {
           "label": "Violent",
@@ -2008,7 +2008,7 @@
         },
         {
           "label": "Drug",
-          "count": 20
+          "count": 21
         },
         {
           "label": "Weapons",
