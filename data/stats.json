@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:55:54.766Z",
+  "generatedAt": "2026-12-28T17:26:07.999Z",
   "bookingCounts": {
     "total": 4152,
     "inCustody": 250,
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3750
+      "count": 3751
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 26477.77,
+    "mean": 26467.09,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2689
+    "count": 2690
   },
   "stay": {
     "mean": 21.6,
@@ -375,16 +375,16 @@
       "count": 2
     },
     {
+      "category": "Possession of Stolen Property",
+      "medianBail": 15000,
+      "meanBail": 16955.56,
+      "count": 9
+    },
+    {
       "category": "Forgery",
       "medianBail": 12500,
       "meanBail": 10012.5,
       "count": 4
-    },
-    {
-      "category": "Possession of Stolen Property",
-      "medianBail": 11250,
-      "meanBail": 17200,
-      "count": 8
     },
     {
       "category": "Weapons",
@@ -503,8 +503,8 @@
     {
       "category": "Failure to Appear",
       "medianBail": 2500,
-      "meanBail": 8537.21,
-      "count": 456
+      "meanBail": 8519.08,
+      "count": 457
     },
     {
       "category": "Theft (3rd Degree)",
@@ -527,8 +527,8 @@
     {
       "category": "Making False Statements",
       "medianBail": 2500,
-      "meanBail": 3980,
-      "count": 25
+      "meanBail": 4041.67,
+      "count": 24
     },
     {
       "category": "Traffic / Obstruction",
@@ -545,7 +545,7 @@
     {
       "category": "Criminal Trespass",
       "medianBail": 1000,
-      "meanBail": 2823.53,
+      "meanBail": 2713.24,
       "count": 136
     },
     {
@@ -569,6 +569,7 @@
       "Local / Tribal Code": 23,
       "Drug Offense": 313,
       "Criminal Trespass": 212,
+      "Possession of Stolen Property": 26,
       "Domestic Violence": 617,
       "Obstruction": 144,
       "Weapons": 58,
@@ -587,14 +588,13 @@
       "Harassment": 115,
       "Possession of Stolen Vehicle": 35,
       "Failure to Comply (Sentence)": 56,
-      "Community Custody Violation": 28,
+      "Community Custody Violation": 27,
       "Assault (Child)": 9,
       "Witness Tampering": 8,
       "Ignition Interlock Violation": 93,
       "Probation Violation": 3,
       "Reckless Driving": 34,
       "Robbery": 19,
-      "Possession of Stolen Property": 25,
       "Forgery": 10,
       "Attempt to Elude": 34,
       "Stalking": 16,
@@ -821,6 +821,7 @@
       "Local / Tribal Code": 51,
       "Drug Offense": 292,
       "Criminal Trespass": 209,
+      "Possession of Stolen Property": 26,
       "Domestic Violence": 564,
       "Obstruction": 144,
       "Weapons": 72,
@@ -837,7 +838,7 @@
       "Harassment": 130,
       "Possession of Stolen Vehicle": 32,
       "Failure to Comply (Sentence)": 61,
-      "Community Custody Violation": 31,
+      "Community Custody Violation": 30,
       "Assault (Child)": 8,
       "Witness Tampering": 9,
       "Failure to Register (Sex Offender)": 15,
@@ -847,7 +848,6 @@
       "Theft (3rd Degree)": 186,
       "Making False Statements": 66,
       "Robbery": 25,
-      "Possession of Stolen Property": 25,
       "Ignition Interlock Violation": 94,
       "PR / Bail Revocation": 24,
       "Stalking": 18,
@@ -1227,7 +1227,7 @@
     },
     {
       "label": "Property",
-      "count": 862,
+      "count": 863,
       "pct": 13.6
     },
     {
@@ -1279,7 +1279,7 @@
     },
     {
       "label": "Unknown",
-      "count": 1410,
+      "count": 1411,
       "pct": 15.6
     }
   ],
@@ -1383,7 +1383,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3766,
+      "count": 3767,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -2086,7 +2086,7 @@
         },
         {
           "label": "Property",
-          "count": 316
+          "count": 317
         },
         {
           "label": "Other",
@@ -2435,7 +2435,7 @@
         "avgWeight": 197,
         "avgHeight": "5'11\"",
         "topRace": "White",
-        "n": 31
+        "n": 30
       },
       {
         "charge": "Interference with DV Reporting",
@@ -2452,6 +2452,13 @@
         "n": 27
       },
       {
+        "charge": "Possession of Stolen Property",
+        "avgWeight": 190,
+        "avgHeight": "5'10\"",
+        "topRace": "White",
+        "n": 26
+      },
+      {
         "charge": "Child Sex Offense",
         "avgWeight": 217,
         "avgHeight": "5'11\"",
@@ -2461,13 +2468,6 @@
       {
         "charge": "Robbery",
         "avgWeight": 184,
-        "avgHeight": "5'10\"",
-        "topRace": "White",
-        "n": 25
-      },
-      {
-        "charge": "Possession of Stolen Property",
-        "avgWeight": 189,
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 25
