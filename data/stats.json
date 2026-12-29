@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-29T23:25:53.700Z",
+  "generatedAt": "2026-12-29T23:56:01.003Z",
   "bookingCounts": {
-    "total": 4170,
-    "inCustody": 236,
+    "total": 4171,
+    "inCustody": 237,
     "released": 3934
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2832,
+      "count": 2833,
       "pct": 67.9
     },
     {
@@ -25,8 +25,8 @@
   "race": [
     {
       "label": "White",
-      "count": 2950,
-      "pct": 70.7
+      "count": 2951,
+      "pct": 70.8
     },
     {
       "label": "Unknown",
@@ -65,7 +65,7 @@
       },
       {
         "label": "36–45",
-        "count": 1246
+        "count": 1247
       },
       {
         "label": "46–55",
@@ -92,7 +92,7 @@
     },
     {
       "label": "DUI",
-      "count": 851
+      "count": 852
     },
     {
       "label": "Driving While License Suspended",
@@ -119,11 +119,11 @@
       "count": 272
     },
     {
-      "label": "Other",
-      "count": 244
+      "label": "DOC Warrant",
+      "count": 245
     },
     {
-      "label": "DOC Warrant",
+      "label": "Other",
       "count": 244
     },
     {
@@ -146,11 +146,11 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3766
+      "count": 3767
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2876
+      "count": 2877
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25380.16,
+    "mean": 25366.24,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2685
+    "count": 2686
   },
   "stay": {
     "mean": 21.7,
@@ -381,12 +381,6 @@
       "count": 21
     },
     {
-      "category": "Possession of Stolen Property",
-      "medianBail": 15000,
-      "meanBail": 16955.56,
-      "count": 9
-    },
-    {
       "category": "Forgery",
       "medianBail": 12500,
       "meanBail": 10012.5,
@@ -429,16 +423,22 @@
       "count": 2
     },
     {
+      "category": "DUI",
+      "medianBail": 5000,
+      "meanBail": 13868.08,
+      "count": 401
+    },
+    {
       "category": "Other",
       "medianBail": 5000,
       "meanBail": 8099.43,
       "count": 88
     },
     {
-      "category": "DUI",
+      "category": "Possession of Stolen Property",
       "medianBail": 5000,
-      "meanBail": 13865.25,
-      "count": 400
+      "meanBail": 15844.44,
+      "count": 9
     },
     {
       "category": "Domestic Violence",
@@ -527,7 +527,7 @@
     {
       "category": "Drug Offense",
       "medianBail": 2500,
-      "meanBail": 7594.2,
+      "meanBail": 7471.01,
       "count": 138
     },
     {
@@ -563,8 +563,8 @@
   ],
   "chargesByRace": {
     "White": {
+      "DUI": 599,
       "Weapons": 59,
-      "DUI": 598,
       "Theft (3rd Degree)": 236,
       "Criminal Trespass": 216,
       "Domestic Violence": 619,
@@ -772,7 +772,7 @@
       "Traffic Violation": 1
     },
     "Native American": {
-      "DOC Warrant": 7,
+      "DOC Warrant": 8,
       "Failure to Appear": 39,
       "DUI": 22,
       "Driving While License Suspended": 17,
@@ -815,8 +815,8 @@
   },
   "chargesBySex": {
     "Male": {
+      "DUI": 555,
       "Weapons": 73,
-      "DUI": 554,
       "Theft (3rd Degree)": 190,
       "Criminal Trespass": 214,
       "Other": 176,
@@ -834,7 +834,7 @@
       "Traffic / Obstruction": 10,
       "Obstruction": 143,
       "Residential Burglary": 27,
-      "DOC Warrant": 199,
+      "DOC Warrant": 200,
       "Malicious Mischief": 76,
       "Theft (2nd Degree)": 72,
       "Harassment": 130,
@@ -1033,7 +1033,7 @@
   "recidivism": {
     "rate": 18.5,
     "repeatBookerCount": 602,
-    "totalIndividuals": 3260,
+    "totalIndividuals": 3261,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1206,13 +1206,13 @@
     },
     {
       "month": "2026-12",
-      "count": 436
+      "count": 437
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1356,
+      "count": 1357,
       "pct": 21.2
     },
     {
@@ -1264,18 +1264,18 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 3054,
+      "count": 3055,
       "pct": 33.7
     },
     {
       "label": "Gross Misdemeanor",
       "count": 2759,
-      "pct": 30.5
+      "pct": 30.4
     },
     {
       "label": "Felony",
-      "count": 1825,
-      "pct": 20.1
+      "count": 1826,
+      "pct": 20.2
     },
     {
       "label": "Unknown",
@@ -1383,7 +1383,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3782,
+      "count": 3783,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1410,7 +1410,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2876,
+      "count": 2877,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1890,7 +1890,7 @@
         },
         {
           "label": "DUI",
-          "count": 200
+          "count": 201
         },
         {
           "label": "Driving While License Suspended",
@@ -2078,7 +2078,7 @@
         },
         {
           "label": "Traffic / DUI",
-          "count": 359
+          "count": 360
         },
         {
           "label": "Violent",
@@ -2267,7 +2267,7 @@
         "avgWeight": 182,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 529
+        "n": 530
       },
       {
         "charge": "Driving While License Suspended",
@@ -2299,10 +2299,10 @@
       },
       {
         "charge": "DOC Warrant",
-        "avgWeight": 183,
+        "avgWeight": 182,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 197
+        "n": 198
       },
       {
         "charge": "Protection Order Violation",
@@ -2941,12 +2941,12 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 4170
+      "count": 4171
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1532,
-    "resolved": 845,
+    "ftaTotal": 1533,
+    "resolved": 846,
     "unresolved": 687,
     "pctResolved": 55.2,
     "topOriginalCharges": [
@@ -2956,7 +2956,7 @@
       },
       {
         "label": "DUI",
-        "count": 177
+        "count": 178
       },
       {
         "label": "Driving While License Suspended",
