@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-29T20:56:08.509Z",
+  "generatedAt": "2026-12-29T21:26:00.514Z",
   "bookingCounts": {
-    "total": 4169,
+    "total": 4170,
     "inCustody": 238,
-    "released": 3931
+    "released": 3932
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2831,
+      "count": 2832,
       "pct": 67.9
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2949,
+      "count": 2950,
       "pct": 70.7
     },
     {
@@ -61,7 +61,7 @@
       },
       {
         "label": "26–35",
-        "count": 1176
+        "count": 1177
       },
       {
         "label": "36–45",
@@ -92,7 +92,7 @@
     },
     {
       "label": "DUI",
-      "count": 850
+      "count": 851
     },
     {
       "label": "Driving While License Suspended",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3763
+      "count": 3766
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,18 +186,18 @@
     }
   ],
   "bail": {
-    "mean": 25381.79,
+    "mean": 25365.36,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2684
+    "count": 2687
   },
   "stay": {
     "mean": 21.7,
     "median": 2,
     "min": 0,
     "max": 1233.4,
-    "count": 3931,
+    "count": 3932,
     "histogram": [
       {
         "label": "< 1 day",
@@ -209,7 +209,7 @@
       },
       {
         "label": "4–7 days",
-        "count": 338
+        "count": 339
       },
       {
         "label": "1–2 weeks",
@@ -387,16 +387,16 @@
       "count": 4
     },
     {
+      "category": "Weapons",
+      "medianBail": 10000,
+      "meanBail": 25934.78,
+      "count": 23
+    },
+    {
       "category": "Protection Order Violation",
       "medianBail": 10000,
       "meanBail": 24285.71,
       "count": 77
-    },
-    {
-      "category": "Weapons",
-      "medianBail": 10000,
-      "meanBail": 27119.05,
-      "count": 21
     },
     {
       "category": "Assault",
@@ -429,16 +429,16 @@
       "count": 2
     },
     {
+      "category": "DUI",
+      "medianBail": 5000,
+      "meanBail": 13833.17,
+      "count": 401
+    },
+    {
       "category": "Other",
       "medianBail": 5000,
       "meanBail": 8099.43,
       "count": 88
-    },
-    {
-      "category": "DUI",
-      "medianBail": 5000,
-      "meanBail": 13855.25,
-      "count": 400
     },
     {
       "category": "Domestic Violence",
@@ -563,6 +563,8 @@
   ],
   "chargesByRace": {
     "White": {
+      "Weapons": 59,
+      "DUI": 598,
       "Theft (3rd Degree)": 236,
       "Criminal Trespass": 216,
       "Domestic Violence": 619,
@@ -570,11 +572,9 @@
       "Failure to Appear": 670,
       "Driving While License Suspended": 372,
       "Drug Offense": 314,
-      "DUI": 597,
       "Protection Order Violation": 198,
       "Local / Tribal Code": 23,
       "Possession of Stolen Property": 26,
-      "Weapons": 58,
       "Assault": 192,
       "Hit and Run": 74,
       "Resisting Arrest": 78,
@@ -815,6 +815,8 @@
   },
   "chargesBySex": {
     "Male": {
+      "Weapons": 73,
+      "DUI": 554,
       "Theft (3rd Degree)": 190,
       "Criminal Trespass": 214,
       "Other": 176,
@@ -822,12 +824,10 @@
       "Failure to Register (Sex Offender)": 16,
       "Driving While License Suspended": 380,
       "Drug Offense": 294,
-      "DUI": 553,
       "Protection Order Violation": 196,
       "Local / Tribal Code": 51,
       "Possession of Stolen Property": 26,
       "Domestic Violence": 565,
-      "Weapons": 72,
       "Assault": 219,
       "Hit and Run": 79,
       "Resisting Arrest": 78,
@@ -995,7 +995,7 @@
     },
     {
       "label": "Released (Unknown Reason)",
-      "count": 961
+      "count": 962
     },
     {
       "label": "Scheduled Release / Time Served",
@@ -1033,7 +1033,7 @@
   "recidivism": {
     "rate": 18.5,
     "repeatBookerCount": 602,
-    "totalIndividuals": 3259,
+    "totalIndividuals": 3260,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1160,12 +1160,12 @@
       {
         "label": "6+ months",
         "max": null,
-        "count": 15
+        "count": 16
       }
     ],
-    "avgDaysFree": 67,
+    "avgDaysFree": 67.7,
     "medDaysFree": 55.8,
-    "gapCount": 242
+    "gapCount": 243
   },
   "bookingsByMonth": [
     {
@@ -1206,13 +1206,13 @@
     },
     {
       "month": "2026-12",
-      "count": 435
+      "count": 436
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1355,
+      "count": 1356,
       "pct": 21.2
     },
     {
@@ -1257,7 +1257,7 @@
     },
     {
       "label": "Weapons",
-      "count": 87,
+      "count": 88,
       "pct": 1.4
     }
   ],
@@ -1269,17 +1269,17 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2758,
+      "count": 2759,
       "pct": 30.5
     },
     {
       "label": "Felony",
       "count": 1825,
-      "pct": 20.2
+      "pct": 20.1
     },
     {
       "label": "Unknown",
-      "count": 1420,
+      "count": 1422,
       "pct": 15.7
     }
   ],
@@ -1383,7 +1383,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3779,
+      "count": 3782,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1396,7 +1396,7 @@
         },
         {
           "label": "DUI",
-          "count": 407
+          "count": 408
         },
         {
           "label": "Driving While License Suspended",
@@ -1822,8 +1822,8 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3931,
-    "withBail": 1746,
+    "total": 3932,
+    "withBail": 1747,
     "pct": 44.4
   },
   "chargesByAgeGroup": [
@@ -1861,7 +1861,7 @@
         },
         {
           "label": "DUI",
-          "count": 253
+          "count": 254
         },
         {
           "label": "Failure to Appear",
@@ -2029,7 +2029,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 398
+          "count": 399
         },
         {
           "label": "Court / Supervision",
@@ -2061,7 +2061,7 @@
         },
         {
           "label": "Weapons",
-          "count": 31
+          "count": 32
         },
         {
           "label": "Sex Offense",
@@ -2267,7 +2267,7 @@
         "avgWeight": 182,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 528
+        "n": 529
       },
       {
         "charge": "Driving While License Suspended",
@@ -2368,18 +2368,18 @@
         "n": 74
       },
       {
+        "charge": "Weapons",
+        "avgWeight": 182,
+        "avgHeight": "5'11\"",
+        "topRace": "White",
+        "n": 72
+      },
+      {
         "charge": "Theft (2nd Degree)",
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
         "n": 72
-      },
-      {
-        "charge": "Weapons",
-        "avgWeight": 182,
-        "avgHeight": "5'11\"",
-        "topRace": "White",
-        "n": 71
       },
       {
         "charge": "Making False Statements",
@@ -2941,7 +2941,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 4169
+      "count": 4170
     }
   ],
   "ftaOriginalCharges": {
