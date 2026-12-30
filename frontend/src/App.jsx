@@ -53,7 +53,7 @@ function InCustodyPage() {
       {loading ? (
         <div className="loading">Loading records...</div>
       ) : (
-        <BookingLog entries={filtered} grouped />
+        <BookingLog entries={filtered} grouped showCount={search.trim() !== ''} />
       )}
     </div>
   )
@@ -167,7 +167,7 @@ function dayHeading(date) {
   return d.toLocaleDateString('en-US', opts)
 }
 
-function BookingLog({ entries, grouped = false, groupBy = 'firstSeen' }) {
+function BookingLog({ entries, grouped = false, groupBy = 'firstSeen', showCount = true }) {
   if (entries.length === 0) {
     return <div className="empty">No records match your search.</div>
   }
@@ -175,7 +175,7 @@ function BookingLog({ entries, grouped = false, groupBy = 'firstSeen' }) {
   if (!grouped) {
     return (
       <div className="log">
-        <div className="log-count">{entries.length} record{entries.length !== 1 ? 's' : ''}</div>
+        {showCount && <div className="log-count">{entries.length} record{entries.length !== 1 ? 's' : ''}</div>}
         {entries.map(entry => (
           <BookingCard key={entry.bookingNumber} entry={entry} />
         ))}
@@ -197,7 +197,7 @@ function BookingLog({ entries, grouped = false, groupBy = 'firstSeen' }) {
 
   return (
     <div className="log">
-      <div className="log-count">{entries.length} record{entries.length !== 1 ? 's' : ''}</div>
+      {showCount && <div className="log-count">{entries.length} record{entries.length !== 1 ? 's' : ''}</div>}
       {groups.map(({ date, entries: group }) => (
         <div key={date}>
           <h2 className="date-label serif">{dayHeading(date)}</h2>
