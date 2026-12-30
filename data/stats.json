@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30T18:56:02.282Z",
+  "generatedAt": "2026-12-30T19:25:45.589Z",
   "bookingCounts": {
-    "total": 4182,
-    "inCustody": 241,
+    "total": 4183,
+    "inCustody": 242,
     "released": 3941
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2840,
+      "count": 2841,
       "pct": 67.9
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2959,
+      "count": 2960,
       "pct": 70.8
     },
     {
@@ -69,7 +69,7 @@
       },
       {
         "label": "46–55",
-        "count": 631
+        "count": 632
       },
       {
         "label": "56–65",
@@ -100,7 +100,7 @@
     },
     {
       "label": "Drug Offense",
-      "count": 407
+      "count": 408
     },
     {
       "label": "Assault",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2889
+      "count": 2891
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25357.86,
+    "mean": 25780.55,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2687
+    "count": 2686
   },
   "stay": {
     "mean": 21.7,
@@ -381,12 +381,6 @@
       "count": 4
     },
     {
-      "category": "Harassment",
-      "medianBail": 10000,
-      "meanBail": 55755.32,
-      "count": 47
-    },
-    {
       "category": "Protection Order Violation",
       "medianBail": 10000,
       "meanBail": 24102.56,
@@ -409,6 +403,12 @@
       "medianBail": 10000,
       "meanBail": 29904,
       "count": 25
+    },
+    {
+      "category": "Harassment",
+      "medianBail": 7500,
+      "meanBail": 56750,
+      "count": 46
     },
     {
       "category": "Failure to Register (Sex Offender)",
@@ -443,8 +443,8 @@
     {
       "category": "Domestic Violence",
       "medianBail": 5000,
-      "meanBail": 36727,
-      "count": 237
+      "meanBail": 36755.51,
+      "count": 236
     },
     {
       "category": "Ignition Interlock Violation",
@@ -501,6 +501,12 @@
       "count": 10
     },
     {
+      "category": "Drug Offense",
+      "medianBail": 2500,
+      "meanBail": 15690.65,
+      "count": 139
+    },
+    {
       "category": "Failure to Appear",
       "medianBail": 2500,
       "meanBail": 8504.87,
@@ -517,12 +523,6 @@
       "medianBail": 2500,
       "meanBail": 4316.8,
       "count": 125
-    },
-    {
-      "category": "Drug Offense",
-      "medianBail": 2500,
-      "meanBail": 7471.01,
-      "count": 138
     },
     {
       "category": "Making False Statements",
@@ -557,6 +557,8 @@
   ],
   "chargesByRace": {
     "White": {
+      "Weapons": 60,
+      "Drug Offense": 316,
       "DUI": 600,
       "Assault": 193,
       "Hit and Run": 75,
@@ -569,10 +571,8 @@
       "Resisting Arrest": 79,
       "Harassment": 116,
       "Driving While License Suspended": 373,
-      "Weapons": 59,
       "Theft (3rd Degree)": 236,
       "Other": 167,
-      "Drug Offense": 315,
       "Protection Order Violation": 198,
       "Local / Tribal Code": 23,
       "Possession of Stolen Property": 26,
@@ -809,6 +809,8 @@
   },
   "chargesBySex": {
     "Male": {
+      "Weapons": 74,
+      "Drug Offense": 295,
       "DUI": 556,
       "Domestic Violence": 567,
       "Kidnapping / Unlawful Imprisonment": 16,
@@ -819,11 +821,9 @@
       "Resisting Arrest": 79,
       "Harassment": 131,
       "Driving While License Suspended": 381,
-      "Weapons": 73,
       "Theft (3rd Degree)": 190,
       "Other": 176,
       "Failure to Register (Sex Offender)": 16,
-      "Drug Offense": 294,
       "Protection Order Violation": 196,
       "Local / Tribal Code": 51,
       "Possession of Stolen Property": 26,
@@ -1200,7 +1200,7 @@
     },
     {
       "month": "2026-12",
-      "count": 448
+      "count": 449
     }
   ],
   "crimeTypes": [
@@ -1236,8 +1236,8 @@
     },
     {
       "label": "Drug",
-      "count": 407,
-      "pct": 6.3
+      "count": 408,
+      "pct": 6.4
     },
     {
       "label": "Fraud / Identity",
@@ -1251,7 +1251,7 @@
     },
     {
       "label": "Weapons",
-      "count": 88,
+      "count": 89,
       "pct": 1.4
     }
   ],
@@ -1268,12 +1268,12 @@
     },
     {
       "label": "Felony",
-      "count": 1831,
+      "count": 1832,
       "pct": 20.2
     },
     {
       "label": "Unknown",
-      "count": 1426,
+      "count": 1427,
       "pct": 15.7
     }
   ],
@@ -1404,7 +1404,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2889,
+      "count": 2891,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1421,7 +1421,7 @@
         },
         {
           "label": "Drug Offense",
-          "count": 222
+          "count": 223
         },
         {
           "label": "Criminal Trespass",
@@ -1917,7 +1917,7 @@
         },
         {
           "label": "Drug Offense",
-          "count": 72
+          "count": 73
         }
       ]
     },
@@ -2133,7 +2133,7 @@
         },
         {
           "label": "Drug",
-          "count": 72
+          "count": 73
         },
         {
           "label": "Order Violations",
@@ -2149,7 +2149,7 @@
         },
         {
           "label": "Weapons",
-          "count": 9
+          "count": 10
         }
       ]
     },
@@ -2275,7 +2275,7 @@
         "avgWeight": 187,
         "avgHeight": "5'11\"",
         "topRace": "White",
-        "n": 294
+        "n": 295
       },
       {
         "charge": "Criminal Trespass",
@@ -2366,7 +2366,7 @@
         "avgWeight": 182,
         "avgHeight": "5'11\"",
         "topRace": "White",
-        "n": 72
+        "n": 73
       },
       {
         "charge": "Theft (2nd Degree)",
@@ -2935,7 +2935,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 4182
+      "count": 4183
     }
   ],
   "ftaOriginalCharges": {
