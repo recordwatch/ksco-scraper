@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:26:01.753Z",
+  "generatedAt": "2026-12-30T03:56:12.617Z",
   "bookingCounts": {
     "total": 4173,
     "inCustody": 238,
@@ -69,11 +69,11 @@
       },
       {
         "label": "46–55",
-        "count": 630
+        "count": 629
       },
       {
         "label": "56–65",
-        "count": 297
+        "count": 298
       },
       {
         "label": "65+",
@@ -96,7 +96,7 @@
     },
     {
       "label": "Driving While License Suspended",
-      "count": 524
+      "count": 525
     },
     {
       "label": "Drug Offense",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2878
+      "count": 2879
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -170,7 +170,7 @@
     },
     {
       "label": "SUQUAMISH TRIBAL POLICE DEPARTMENT",
-      "count": 114
+      "count": 115
     },
     {
       "label": "BAINBRIDGE ISLAND POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25366.24,
+    "mean": 25357.58,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2686
+    "count": 2687
   },
   "stay": {
     "mean": 21.7,
@@ -507,6 +507,12 @@
       "count": 10
     },
     {
+      "category": "Driving While License Suspended",
+      "medianBail": 2500,
+      "meanBail": 3836.9,
+      "count": 294
+    },
+    {
       "category": "Theft (3rd Degree)",
       "medianBail": 2500,
       "meanBail": 4286.51,
@@ -517,12 +523,6 @@
       "medianBail": 2500,
       "meanBail": 8539.41,
       "count": 456
-    },
-    {
-      "category": "Driving While License Suspended",
-      "medianBail": 2500,
-      "meanBail": 3842.83,
-      "count": 293
     },
     {
       "category": "Drug Offense",
@@ -563,6 +563,7 @@
   ],
   "chargesByRace": {
     "White": {
+      "Driving While License Suspended": 373,
       "Domestic Violence": 620,
       "DUI": 599,
       "Weapons": 59,
@@ -570,7 +571,6 @@
       "Criminal Trespass": 216,
       "Other": 167,
       "Failure to Appear": 670,
-      "Driving While License Suspended": 372,
       "Drug Offense": 314,
       "Protection Order Violation": 198,
       "Local / Tribal Code": 23,
@@ -815,6 +815,7 @@
   },
   "chargesBySex": {
     "Male": {
+      "Driving While License Suspended": 381,
       "Domestic Violence": 566,
       "DUI": 555,
       "Weapons": 73,
@@ -823,7 +824,6 @@
       "Other": 176,
       "Failure to Appear": 617,
       "Failure to Register (Sex Offender)": 16,
-      "Driving While License Suspended": 380,
       "Drug Offense": 294,
       "Protection Order Violation": 196,
       "Local / Tribal Code": 51,
@@ -1212,7 +1212,7 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1357,
+      "count": 1358,
       "pct": 21.2
     },
     {
@@ -1243,7 +1243,7 @@
     {
       "label": "Drug",
       "count": 406,
-      "pct": 6.4
+      "pct": 6.3
     },
     {
       "label": "Fraud / Identity",
@@ -1264,13 +1264,13 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 3055,
+      "count": 3056,
       "pct": 33.7
     },
     {
       "label": "Gross Misdemeanor",
       "count": 2760,
-      "pct": 30.5
+      "pct": 30.4
     },
     {
       "label": "Felony",
@@ -1279,7 +1279,7 @@
     },
     {
       "label": "Unknown",
-      "count": 1423,
+      "count": 1424,
       "pct": 15.7
     }
   ],
@@ -1410,7 +1410,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2878,
+      "count": 2879,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1545,7 +1545,7 @@
     },
     {
       "name": "Suquamish Tribal Police",
-      "count": 114,
+      "count": 115,
       "topCharge": "Local / Tribal Code",
       "chargeBreakdown": [
         {
@@ -1943,12 +1943,12 @@
           "count": 41
         },
         {
-          "label": "Drug Offense",
+          "label": "Driving While License Suspended",
           "count": 29
         },
         {
-          "label": "Driving While License Suspended",
-          "count": 28
+          "label": "Drug Offense",
+          "count": 29
         }
       ]
     },
@@ -2164,7 +2164,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 92
+          "count": 93
         },
         {
           "label": "Violent",
@@ -2274,7 +2274,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 371
+        "n": 372
       },
       {
         "charge": "Drug Offense",
@@ -2945,8 +2945,8 @@
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1533,
-    "resolved": 846,
+    "ftaTotal": 1534,
+    "resolved": 847,
     "unresolved": 687,
     "pctResolved": 55.2,
     "topOriginalCharges": [
@@ -2960,7 +2960,7 @@
       },
       {
         "label": "Driving While License Suspended",
-        "count": 139
+        "count": 140
       },
       {
         "label": "Theft (3rd Degree)",
