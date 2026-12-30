@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30T07:25:59.466Z",
+  "generatedAt": "2026-12-30T07:56:04.151Z",
   "bookingCounts": {
-    "total": 4176,
-    "inCustody": 238,
+    "total": 4177,
+    "inCustody": 239,
     "released": 3938
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2837,
+      "count": 2838,
       "pct": 67.9
     },
     {
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2955,
+      "count": 2956,
       "pct": 70.8
     },
     {
@@ -61,7 +61,7 @@
       },
       {
         "label": "26–35",
-        "count": 1179
+        "count": 1180
       },
       {
         "label": "36–45",
@@ -135,11 +135,11 @@
       "count": 167
     },
     {
-      "label": "Theft (2nd Degree)",
-      "count": 120
+      "label": "Ignition Interlock Violation",
+      "count": 121
     },
     {
-      "label": "Ignition Interlock Violation",
+      "label": "Theft (2nd Degree)",
       "count": 120
     }
   ],
@@ -158,7 +158,7 @@
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
-      "count": 355
+      "count": 357
     },
     {
       "label": "WASHINGTON STATE PATROL",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25282.1,
+    "mean": 25285.7,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2697
+    "count": 2698
   },
   "stay": {
     "mean": 21.7,
@@ -253,12 +253,6 @@
       "medianBail": 250000,
       "meanBail": 220384.62,
       "count": 13
-    },
-    {
-      "category": "Kidnapping / Unlawful Imprisonment",
-      "medianBail": 182500,
-      "meanBail": 182500,
-      "count": 2
     },
     {
       "category": "Failure to Comply (Sentence)",
@@ -325,6 +319,12 @@
       "medianBail": 37500,
       "meanBail": 42583.33,
       "count": 12
+    },
+    {
+      "category": "Kidnapping / Unlawful Imprisonment",
+      "medianBail": 35000,
+      "meanBail": 133333.33,
+      "count": 3
     },
     {
       "category": "Sex Offense",
@@ -563,6 +563,8 @@
   ],
   "chargesByRace": {
     "White": {
+      "Kidnapping / Unlawful Imprisonment": 11,
+      "Ignition Interlock Violation": 94,
       "Failure to Appear": 671,
       "Criminal Trespass": 217,
       "Obstruction": 144,
@@ -591,7 +593,6 @@
       "Community Custody Violation": 27,
       "Assault (Child)": 9,
       "Witness Tampering": 8,
-      "Ignition Interlock Violation": 93,
       "Probation Violation": 3,
       "Reckless Driving": 34,
       "Robbery": 19,
@@ -613,7 +614,6 @@
       "Failure to Register (Sex Offender)": 11,
       "Burglary (1st Degree)": 10,
       "Trafficking Stolen Property": 15,
-      "Kidnapping / Unlawful Imprisonment": 10,
       "Court Hold": 9,
       "Indecent Exposure": 12,
       "Arson": 11,
@@ -815,6 +815,8 @@
   },
   "chargesBySex": {
     "Male": {
+      "Kidnapping / Unlawful Imprisonment": 16,
+      "Ignition Interlock Violation": 95,
       "Failure to Appear": 618,
       "Criminal Trespass": 215,
       "Obstruction": 144,
@@ -848,7 +850,6 @@
       "Reckless Driving": 36,
       "Attempt to Elude": 40,
       "Robbery": 25,
-      "Ignition Interlock Violation": 94,
       "PR / Bail Revocation": 24,
       "Stalking": 18,
       "Motor Vehicle Theft": 25,
@@ -866,7 +867,6 @@
       "Burglary (1st Degree)": 17,
       "Forgery": 8,
       "Trafficking Stolen Property": 15,
-      "Kidnapping / Unlawful Imprisonment": 15,
       "Court Hold": 11,
       "Indecent Exposure": 17,
       "Arson": 11,
@@ -1033,7 +1033,7 @@
   "recidivism": {
     "rate": 18.5,
     "repeatBookerCount": 603,
-    "totalIndividuals": 3264,
+    "totalIndividuals": 3265,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1206,13 +1206,13 @@
     },
     {
       "month": "2026-12",
-      "count": 442
+      "count": 443
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1358,
+      "count": 1359,
       "pct": 21.2
     },
     {
@@ -1222,7 +1222,7 @@
     },
     {
       "label": "Violent",
-      "count": 1196,
+      "count": 1197,
       "pct": 18.7
     },
     {
@@ -1264,7 +1264,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 3058,
+      "count": 3059,
       "pct": 33.7
     },
     {
@@ -1274,7 +1274,7 @@
     },
     {
       "label": "Felony",
-      "count": 1828,
+      "count": 1829,
       "pct": 20.1
     },
     {
@@ -1464,7 +1464,7 @@
     },
     {
       "name": "Poulsbo PD",
-      "count": 360,
+      "count": 362,
       "topCharge": "DUI",
       "chargeBreakdown": [
         {
@@ -2029,7 +2029,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 398
+          "count": 399
         },
         {
           "label": "Court / Supervision",
@@ -2037,7 +2037,7 @@
         },
         {
           "label": "Violent",
-          "count": 347
+          "count": 348
         },
         {
           "label": "Property",
@@ -2344,7 +2344,7 @@
         "avgWeight": 175,
         "avgHeight": "5'8\"",
         "topRace": "White",
-        "n": 93
+        "n": 94
       },
       {
         "charge": "Resisting Arrest",
@@ -2550,6 +2550,13 @@
         "n": 16
       },
       {
+        "charge": "Kidnapping / Unlawful Imprisonment",
+        "avgWeight": 168,
+        "avgHeight": "5'8\"",
+        "topRace": "White",
+        "n": 15
+      },
+      {
         "charge": "Fugitive from Justice",
         "avgWeight": 202,
         "avgHeight": "5'11\"",
@@ -2560,13 +2567,6 @@
         "charge": "Trafficking Stolen Property",
         "avgWeight": 188,
         "avgHeight": "5'11\"",
-        "topRace": "White",
-        "n": 14
-      },
-      {
-        "charge": "Kidnapping / Unlawful Imprisonment",
-        "avgWeight": 168,
-        "avgHeight": "5'8\"",
         "topRace": "White",
         "n": 14
       },
@@ -2941,7 +2941,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 4176
+      "count": 4177
     }
   ],
   "ftaOriginalCharges": {
