@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30T22:26:01.175Z",
+  "generatedAt": "2026-12-30T22:56:14.621Z",
   "bookingCounts": {
-    "total": 4185,
+    "total": 4186,
     "inCustody": 239,
-    "released": 3946
+    "released": 3947
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2843,
+      "count": 2844,
       "pct": 67.9
     },
     {
@@ -30,8 +30,8 @@
     },
     {
       "label": "Unknown",
-      "count": 491,
-      "pct": 11.7
+      "count": 492,
+      "pct": 11.8
     },
     {
       "label": "Black",
@@ -61,7 +61,7 @@
       },
       {
         "label": "26–35",
-        "count": 1180
+        "count": 1181
       },
       {
         "label": "36–45",
@@ -112,7 +112,7 @@
     },
     {
       "label": "Criminal Trespass",
-      "count": 286
+      "count": 287
     },
     {
       "label": "Protection Order Violation",
@@ -120,7 +120,7 @@
     },
     {
       "label": "DOC Warrant",
-      "count": 245
+      "count": 246
     },
     {
       "label": "Other",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2896
+      "count": 2898
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,22 +186,22 @@
     }
   ],
   "bail": {
-    "mean": 25810.5,
+    "mean": 25801.26,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2683
+    "count": 2684
   },
   "stay": {
     "mean": 21.7,
     "median": 2,
     "min": 0,
     "max": 1233.4,
-    "count": 3946,
+    "count": 3947,
     "histogram": [
       {
         "label": "< 1 day",
-        "count": 1375
+        "count": 1376
       },
       {
         "label": "1–3 days",
@@ -545,8 +545,8 @@
     {
       "category": "Criminal Trespass",
       "medianBail": 1000,
-      "meanBail": 2778.57,
-      "count": 140
+      "meanBail": 2765.96,
+      "count": 141
     },
     {
       "category": "Resisting Arrest",
@@ -556,6 +556,57 @@
     }
   ],
   "chargesByRace": {
+    "Unknown": {
+      "DOC Warrant": 11,
+      "Criminal Trespass": 18,
+      "Theft (1st Degree)": 3,
+      "Domestic Violence": 114,
+      "DUI": 140,
+      "Other": 40,
+      "Robbery": 4,
+      "Weapons": 8,
+      "Assault": 44,
+      "Drug Offense": 26,
+      "Local / Tribal Code": 7,
+      "Resisting Arrest": 10,
+      "Protection Order Violation": 14,
+      "Theft (3rd Degree)": 18,
+      "Failure to Appear": 27,
+      "Hit and Run": 17,
+      "Driving While License Suspended": 55,
+      "Kidnapping / Unlawful Imprisonment": 3,
+      "Harassment": 14,
+      "Sex Offense": 9,
+      "Obstruction": 21,
+      "Making False Statements": 11,
+      "Theft (2nd Degree)": 10,
+      "Motor Vehicle Theft": 3,
+      "Burglary (2nd Degree)": 4,
+      "Malicious Mischief": 13,
+      "Traffic / Obstruction": 4,
+      "Traffic Violation": 2,
+      "Child Exploitation / CSAM": 4,
+      "Child Sex Offense": 5,
+      "Trafficking Stolen Property": 1,
+      "Stalking": 2,
+      "Vehicle Prowling": 2,
+      "Interference with DV Reporting": 5,
+      "Residential Burglary": 3,
+      "Reckless Driving": 8,
+      "Burglary (1st Degree)": 3,
+      "Attempt to Elude": 8,
+      "Incest": 1,
+      "Assault (Child)": 1,
+      "Possession of Stolen Vehicle": 2,
+      "Ignition Interlock Violation": 9,
+      "Fugitive from Justice": 2,
+      "Indecent Exposure": 2,
+      "Homicide": 2,
+      "Criminal Impersonation": 1,
+      "PR / Bail Revocation": 1,
+      "Failure to Comply (Sentence)": 1,
+      "Public Order": 1
+    },
     "White": {
       "Driving While License Suspended": 374,
       "Ignition Interlock Violation": 95,
@@ -620,57 +671,6 @@
       "Incest": 1,
       "Theft": 1,
       "Bribery": 1
-    },
-    "Unknown": {
-      "Theft (1st Degree)": 3,
-      "Domestic Violence": 114,
-      "DUI": 140,
-      "Other": 40,
-      "Robbery": 4,
-      "Weapons": 8,
-      "Assault": 44,
-      "Drug Offense": 26,
-      "Local / Tribal Code": 7,
-      "Resisting Arrest": 10,
-      "Protection Order Violation": 14,
-      "Theft (3rd Degree)": 18,
-      "Failure to Appear": 27,
-      "Hit and Run": 17,
-      "Driving While License Suspended": 55,
-      "Kidnapping / Unlawful Imprisonment": 3,
-      "Harassment": 14,
-      "Sex Offense": 9,
-      "Obstruction": 21,
-      "Making False Statements": 11,
-      "Theft (2nd Degree)": 10,
-      "Motor Vehicle Theft": 3,
-      "Burglary (2nd Degree)": 4,
-      "Malicious Mischief": 13,
-      "Traffic / Obstruction": 4,
-      "DOC Warrant": 10,
-      "Traffic Violation": 2,
-      "Child Exploitation / CSAM": 4,
-      "Child Sex Offense": 5,
-      "Criminal Trespass": 17,
-      "Trafficking Stolen Property": 1,
-      "Stalking": 2,
-      "Vehicle Prowling": 2,
-      "Interference with DV Reporting": 5,
-      "Residential Burglary": 3,
-      "Reckless Driving": 8,
-      "Burglary (1st Degree)": 3,
-      "Attempt to Elude": 8,
-      "Incest": 1,
-      "Assault (Child)": 1,
-      "Possession of Stolen Vehicle": 2,
-      "Ignition Interlock Violation": 9,
-      "Fugitive from Justice": 2,
-      "Indecent Exposure": 2,
-      "Homicide": 2,
-      "Criminal Impersonation": 1,
-      "PR / Bail Revocation": 1,
-      "Failure to Comply (Sentence)": 1,
-      "Public Order": 1
     },
     "Black": {
       "Failure to Appear": 94,
@@ -809,6 +809,8 @@
   },
   "chargesBySex": {
     "Male": {
+      "DOC Warrant": 201,
+      "Criminal Trespass": 216,
       "Driving While License Suspended": 382,
       "Ignition Interlock Violation": 96,
       "Community Custody Violation": 31,
@@ -818,7 +820,6 @@
       "DUI": 556,
       "Domestic Violence": 567,
       "Kidnapping / Unlawful Imprisonment": 16,
-      "Criminal Trespass": 215,
       "Obstruction": 144,
       "Resisting Arrest": 79,
       "Harassment": 131,
@@ -832,7 +833,6 @@
       "Hit and Run": 79,
       "Traffic / Obstruction": 10,
       "Residential Burglary": 27,
-      "DOC Warrant": 200,
       "Malicious Mischief": 76,
       "Theft (2nd Degree)": 72,
       "Making False Statements": 67,
@@ -989,7 +989,7 @@
     },
     {
       "label": "Released (Unknown Reason)",
-      "count": 965
+      "count": 966
     },
     {
       "label": "Scheduled Release / Time Served",
@@ -1200,7 +1200,7 @@
     },
     {
       "month": "2026-12",
-      "count": 451
+      "count": 452
     }
   ],
   "crimeTypes": [
@@ -1211,7 +1211,7 @@
     },
     {
       "label": "Court / Supervision",
-      "count": 1206,
+      "count": 1207,
       "pct": 18.8
     },
     {
@@ -1221,7 +1221,7 @@
     },
     {
       "label": "Property",
-      "count": 872,
+      "count": 873,
       "pct": 13.6
     },
     {
@@ -1258,7 +1258,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 3061,
+      "count": 3062,
       "pct": 33.7
     },
     {
@@ -1268,7 +1268,7 @@
     },
     {
       "label": "Felony",
-      "count": 1836,
+      "count": 1837,
       "pct": 20.2
     },
     {
@@ -1404,7 +1404,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2896,
+      "count": 2898,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1425,7 +1425,7 @@
         },
         {
           "label": "Criminal Trespass",
-          "count": 205
+          "count": 206
         }
       ]
     },
@@ -1816,8 +1816,8 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3946,
-    "withBail": 1752,
+    "total": 3947,
+    "withBail": 1753,
     "pct": 44.4
   },
   "chargesByAgeGroup": [
@@ -2027,7 +2027,7 @@
         },
         {
           "label": "Court / Supervision",
-          "count": 378
+          "count": 379
         },
         {
           "label": "Violent",
@@ -2035,7 +2035,7 @@
         },
         {
           "label": "Property",
-          "count": 223
+          "count": 224
         },
         {
           "label": "Other",
@@ -2296,7 +2296,7 @@
         "avgWeight": 182,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 198
+        "n": 199
       },
       {
         "charge": "Protection Order Violation",
@@ -2935,7 +2935,7 @@
   "bookingsByYear": [
     {
       "year": "2026",
-      "count": 4185
+      "count": 4186
     }
   ],
   "ftaOriginalCharges": {
