@@ -59,6 +59,27 @@ export function showStamp(str) {
     `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`
 }
 
+// Page-wide look for dates, matching the dateline at the top ("Tuesday,
+// December 29, 2026"): the month is spelled out and times are 12-hour with no
+// seconds. A stored date with no time ("12/29/2026") shows without one.
+const hasTime = str => ISO.test(str.trim()) || /,\s*\d{1,2}:\d{2}/.test(str)
+const pretty = { month: 'short', day: 'numeric', year: 'numeric' }
+const clock = { hour: 'numeric', minute: '2-digit' }
+export function prettyStamp(str) {
+  const d = parseDate(str)
+  if (!d) return str || ''
+  const day = d.toLocaleDateString('en-US', pretty)
+  return hasTime(str) ? `${day}, ${d.toLocaleTimeString('en-US', clock)}` : day
+}
+
+// "Tuesday, December 29, 2026, 10:56 AM" for the last-updated line.
+export function longStamp(str) {
+  const d = parseDate(str)
+  if (!d) return str || ''
+  const day = d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' })
+  return hasTime(str) ? `${day}, ${d.toLocaleTimeString('en-US', clock)}` : day
+}
+
 // The date part, "12/24/2026", for grouping by day.
 export function stampDay(str) {
   return (showStamp(str) || '').split(',')[0].trim()

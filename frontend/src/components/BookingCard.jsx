@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { parseDate, showStamp, stampDay } from '../dates'
+import { parseDate, prettyStamp, stampDay } from '../dates'
 import { displayName } from '../names'
 
 function formatHeight(raw) {
@@ -57,7 +57,7 @@ export default function BookingCard({ entry }) {
   const [open, setOpen] = useState(false)
   const isReleased = entry.status === 'released'
   const timeHeld = isReleased ? calcTimeHeld(entry.firstSeen, entry.releasedAt) : null
-  const booked = entry.bookingDate || showStamp(entry.firstSeen)
+  const booked = prettyStamp(entry.bookingDate || entry.firstSeen)
 
   const description = [
     ['Age', entry.age || 'N/A'],
@@ -92,7 +92,7 @@ export default function BookingCard({ entry }) {
           <div className="detail-row">
             <span className="detail-label">Released</span>
             <span className="detail-value">
-              {showStamp(entry.releasedAt)}{timeHeld && <span className="inmate-held"> · Time held: {timeHeld}</span>}
+              {prettyStamp(entry.releasedAt)}{timeHeld && <span className="inmate-held"> · Time held: {timeHeld}</span>}
             </span>
           </div>
         )}
