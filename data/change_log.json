@@ -268,7 +268,7 @@
         "bondAmount": 2500,
         "cashAmount": null,
         "courtCase": "51389210",
-        "nextCourtDate": "12/31/2026",
+        "nextCourtDate": "01/04/2027",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/30/2026",
         "courtType": "BM"
@@ -511,7 +511,7 @@
         "nextCourtDate": "12/31/2026",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "12/30/2026",
-        "courtType": "BM"
+        "courtType": "DOC"
       },
       {
         "violation": "9A.52.080(2) - CRIMINAL TRESPASS-2",
@@ -833,7 +833,7 @@
         "nextCourtDate": "12/31/2026",
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/30/2026",
-        "courtType": "SC"
+        "courtType": "DS"
       }
     ],
     "age": "21",
@@ -994,7 +994,7 @@
         "bondAmount": 6500,
         "cashAmount": null,
         "courtCase": "51244938",
-        "nextCourtDate": "12/31/2026",
+        "nextCourtDate": "01/04/2027",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "12/29/2026",
         "courtType": "BM"
@@ -1008,7 +1008,7 @@
         "bondAmount": null,
         "cashAmount": null,
         "courtCase": "51244938",
-        "nextCourtDate": "12/31/2026",
+        "nextCourtDate": "01/04/2027",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "12/29/2026",
         "courtType": "BM"
@@ -1050,7 +1050,7 @@
         "bondAmount": null,
         "cashAmount": null,
         "courtCase": "51244937",
-        "nextCourtDate": "12/31/2026",
+        "nextCourtDate": "01/04/2027",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "12/29/2026",
         "courtType": "BM"
@@ -1429,14 +1429,14 @@
       },
       {
         "violation": "9A.36.041(2) - ASSAULT-4 - DV",
-        "cleared": false,
+        "cleared": true,
         "addDesc": null,
-        "clearance": null,
-        "bondBailType": "NOBD",
+        "clearance": "PR",
+        "bondBailType": "PR",
         "bondAmount": null,
         "cashAmount": null,
         "courtCase": "51751701",
-        "nextCourtDate": "02/18/2027",
+        "nextCourtDate": "02/17/2027",
         "arrestAgency": "BREMERTON POLICE DEPARTMENT",
         "arrestDate": "12/29/2026",
         "courtType": "BM"
@@ -10879,7 +10879,7 @@
     "hair": "BLK",
     "eyes": "BRO",
     "inmateId": "50000735",
-    "schedRelease": "01/05/2027",
+    "schedRelease": "01/15/2027",
     "firstSeen": "12/16/2026, 14:23:38",
     "releasedAt": null,
     "status": "in_custody"
@@ -20708,45 +20708,45 @@
     "charges": [
       {
         "violation": "9A.76.190(3)(B) - FAILURE TO APPEAR / CONTEMPT OF COURT - MISD",
-        "cleared": false,
+        "cleared": true,
         "addDesc": "INDECENT EXP",
-        "clearance": null,
-        "bondBailType": "C/B",
-        "bondAmount": 750,
+        "clearance": "TS",
+        "bondBailType": "GL",
+        "bondAmount": null,
         "cashAmount": null,
         "courtCase": "50173406",
-        "nextCourtDate": "12/31/2026",
+        "nextCourtDate": null,
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/03/2026",
-        "courtType": "BM"
+        "courtType": null
       },
       {
         "violation": "9A.76.190(3)(B) - FAILURE TO APPEAR / CONTEMPT OF COURT - MISD",
-        "cleared": false,
+        "cleared": true,
         "addDesc": "THEFT 3",
-        "clearance": null,
-        "bondBailType": "C/B",
-        "bondAmount": 750,
+        "clearance": "TS",
+        "bondBailType": "GL",
+        "bondAmount": null,
         "cashAmount": null,
         "courtCase": "50173405",
-        "nextCourtDate": "12/31/2026",
+        "nextCourtDate": null,
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/03/2026",
-        "courtType": "BM"
+        "courtType": null
       },
       {
         "violation": "9A.76.190(3)(B) - FAILURE TO APPEAR / CONTEMPT OF COURT - MISD",
-        "cleared": false,
+        "cleared": true,
         "addDesc": "DISP WEAP",
-        "clearance": null,
-        "bondBailType": "C/B",
-        "bondAmount": 750,
+        "clearance": "TS",
+        "bondBailType": "GL",
+        "bondAmount": null,
         "cashAmount": null,
         "courtCase": "50173404",
-        "nextCourtDate": "12/31/2026",
+        "nextCourtDate": null,
         "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
         "arrestDate": "12/03/2026",
-        "courtType": "BM"
+        "courtType": null
       },
       {
         "violation": "10.88.320 - FUGITIVE FROM JUSTICE",
@@ -20771,7 +20771,7 @@
     "hair": "BLK",
     "eyes": "BLK",
     "inmateId": "30036163",
-    "schedRelease": null,
+    "schedRelease": "12/22/2026",
     "firstSeen": "12/03/2026, 21:23:40",
     "releasedAt": null,
     "status": "in_custody"
@@ -26958,8 +26958,8 @@
     "inmateId": "40138534",
     "schedRelease": "12/31/2026",
     "firstSeen": "11/24/2026, 10:23:31",
-    "releasedAt": null,
-    "status": "in_custody"
+    "releasedAt": "2026-12-31T09:53:34-08:00",
+    "status": "released"
   },
   {
     "type": "BOOKED",
