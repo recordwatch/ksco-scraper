@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:56:04.413Z",
+  "generatedAt": "2026-12-31T10:26:10.525Z",
   "bookingCounts": {
     "total": 4194,
     "inCustody": 238,
@@ -65,7 +65,7 @@
       },
       {
         "label": "36–45",
-        "count": 1250
+        "count": 1251
       },
       {
         "label": "46–55",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2902
+      "count": 2903
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25686.46,
+    "mean": 25695.49,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2690
+    "count": 2691
   },
   "stay": {
     "mean": 21.6,
@@ -279,6 +279,12 @@
       "count": 3
     },
     {
+      "category": "Possession of Stolen Vehicle",
+      "medianBail": 50000,
+      "meanBail": 62392.86,
+      "count": 14
+    },
+    {
       "category": "PR / Bail Revocation",
       "medianBail": 50000,
       "meanBail": 51133.33,
@@ -289,12 +295,6 @@
       "medianBail": 50000,
       "meanBail": 353333.33,
       "count": 3
-    },
-    {
-      "category": "Possession of Stolen Vehicle",
-      "medianBail": 50000,
-      "meanBail": 63346.15,
-      "count": 13
     },
     {
       "category": "Motor Vehicle Theft",
@@ -622,6 +622,7 @@
       "Bribery": 1
     },
     "Unknown": {
+      "Possession of Stolen Vehicle": 3,
       "DOC Warrant": 11,
       "Criminal Trespass": 18,
       "Theft (1st Degree)": 3,
@@ -662,7 +663,6 @@
       "Attempt to Elude": 8,
       "Incest": 1,
       "Assault (Child)": 1,
-      "Possession of Stolen Vehicle": 2,
       "Ignition Interlock Violation": 9,
       "Fugitive from Justice": 2,
       "Indecent Exposure": 2,
@@ -873,6 +873,7 @@
       "Theft": 1
     },
     "Unknown": {
+      "Possession of Stolen Vehicle": 2,
       "Theft (1st Degree)": 4,
       "Domestic Violence": 92,
       "DUI": 117,
@@ -912,7 +913,6 @@
       "Attempt to Elude": 7,
       "Fugitive from Justice": 3,
       "Assault (Child)": 1,
-      "Possession of Stolen Vehicle": 1,
       "Indecent Exposure": 1,
       "Ignition Interlock Violation": 5,
       "Homicide": 1,
@@ -1144,7 +1144,7 @@
       {
         "label": "1–3 months",
         "max": 90,
-        "count": 99
+        "count": 100
       },
       {
         "label": "3–6 months",
@@ -1157,9 +1157,9 @@
         "count": 20
       }
     ],
-    "avgDaysFree": 68.7,
+    "avgDaysFree": 68.8,
     "medDaysFree": 55.8,
-    "gapCount": 252
+    "gapCount": 253
   },
   "bookingsByMonth": [
     {
@@ -1221,7 +1221,7 @@
     },
     {
       "label": "Property",
-      "count": 874,
+      "count": 875,
       "pct": 13.6
     },
     {
@@ -1268,7 +1268,7 @@
     },
     {
       "label": "Felony",
-      "count": 1838,
+      "count": 1839,
       "pct": 20.2
     },
     {
@@ -1404,7 +1404,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2902,
+      "count": 2903,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -2080,7 +2080,7 @@
         },
         {
           "label": "Property",
-          "count": 321
+          "count": 322
         },
         {
           "label": "Other",
