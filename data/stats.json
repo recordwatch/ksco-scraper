@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:55:58.965Z",
+  "generatedAt": "2027-01-01T22:26:06.238Z",
   "bookingCounts": {
     "total": 4225,
     "inCustody": 241,
@@ -84,7 +84,7 @@
   "topCharges": [
     {
       "label": "Domestic Violence",
-      "count": 898
+      "count": 899
     },
     {
       "label": "DUI",
@@ -96,7 +96,7 @@
     },
     {
       "label": "Driving While License Suspended",
-      "count": 528
+      "count": 529
     },
     {
       "label": "Drug Offense",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3801
+      "count": 3803
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25677.7,
+    "mean": 25661.49,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2703
+    "count": 2705
   },
   "stay": {
     "mean": 21.6,
@@ -411,6 +411,12 @@
       "count": 45
     },
     {
+      "category": "Domestic Violence",
+      "medianBail": 5000,
+      "meanBail": 36211.67,
+      "count": 240
+    },
+    {
       "category": "DUI",
       "medianBail": 5000,
       "meanBail": 13739.9,
@@ -421,12 +427,6 @@
       "medianBail": 5000,
       "meanBail": 23681.82,
       "count": 11
-    },
-    {
-      "category": "Domestic Violence",
-      "medianBail": 5000,
-      "meanBail": 36352.72,
-      "count": 239
     },
     {
       "category": "Other",
@@ -501,6 +501,12 @@
       "count": 124
     },
     {
+      "category": "Driving While License Suspended",
+      "medianBail": 2500,
+      "meanBail": 3890,
+      "count": 295
+    },
+    {
       "category": "Failure to Appear",
       "medianBail": 2500,
       "meanBail": 8568.98,
@@ -511,12 +517,6 @@
       "medianBail": 2500,
       "meanBail": 7419.06,
       "count": 139
-    },
-    {
-      "category": "Driving While License Suspended",
-      "medianBail": 2500,
-      "meanBail": 3886.22,
-      "count": 294
     },
     {
       "category": "Making False Statements",
@@ -557,7 +557,8 @@
   ],
   "chargesByRace": {
     "Black": {
-      "Domestic Violence": 105,
+      "Driving While License Suspended": 61,
+      "Domestic Violence": 106,
       "Failure to Appear": 95,
       "Protection Order Violation": 43,
       "Obstruction": 24,
@@ -567,7 +568,6 @@
       "Theft (3rd Degree)": 27,
       "DUI": 57,
       "Malicious Mischief": 12,
-      "Driving While License Suspended": 60,
       "Assault": 49,
       "Other": 28,
       "Harassment": 28,
@@ -809,12 +809,12 @@
   },
   "chargesBySex": {
     "Male": {
+      "Driving While License Suspended": 385,
+      "Domestic Violence": 575,
       "Indecent Exposure": 18,
-      "Domestic Violence": 574,
       "DUI": 563,
       "Hit and Run": 80,
       "Reckless Driving": 38,
-      "Driving While License Suspended": 384,
       "Protection Order Violation": 198,
       "Failure to Appear": 622,
       "Criminal Trespass": 217,
@@ -1210,7 +1210,7 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1380,
+      "count": 1381,
       "pct": 21.3
     },
     {
@@ -1220,7 +1220,7 @@
     },
     {
       "label": "Violent",
-      "count": 1208,
+      "count": 1209,
       "pct": 18.7
     },
     {
@@ -1262,7 +1262,7 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 3071,
+      "count": 3073,
       "pct": 33.5
     },
     {
@@ -1381,12 +1381,12 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3817,
+      "count": 3819,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
           "label": "Domestic Violence",
-          "count": 661
+          "count": 662
         },
         {
           "label": "Failure to Appear",
@@ -1398,7 +1398,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 247
+          "count": 248
         },
         {
           "label": "Assault",
@@ -1884,7 +1884,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 276
+          "count": 277
         },
         {
           "label": "DUI",
@@ -1892,7 +1892,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 171
+          "count": 172
         },
         {
           "label": "Drug Offense",
@@ -2076,11 +2076,11 @@
         },
         {
           "label": "Traffic / DUI",
-          "count": 364
+          "count": 365
         },
         {
           "label": "Violent",
-          "count": 353
+          "count": 354
         },
         {
           "label": "Property",
@@ -2258,7 +2258,7 @@
         "avgWeight": 188,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 562
+        "n": 563
       },
       {
         "charge": "DUI",
@@ -2272,7 +2272,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 375
+        "n": 376
       },
       {
         "charge": "Drug Offense",
@@ -2947,14 +2947,14 @@
     }
   ],
   "ftaOriginalCharges": {
-    "ftaTotal": 1546,
-    "resolved": 852,
+    "ftaTotal": 1547,
+    "resolved": 853,
     "unresolved": 694,
     "pctResolved": 55.1,
     "topOriginalCharges": [
       {
         "label": "Domestic Violence",
-        "count": 237
+        "count": 238
       },
       {
         "label": "DUI",
