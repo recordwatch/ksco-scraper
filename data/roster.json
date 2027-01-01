@@ -180212,9 +180212,9 @@
     "charges": [
       {
         "violation": "9A.36.041(2) - ASSAULT-4",
-        "cleared": false,
+        "cleared": true,
         "addDesc": null,
-        "clearance": null,
+        "clearance": "TS",
         "bondBailType": "GL",
         "bondAmount": null,
         "cashAmount": null,
@@ -210571,9 +210571,9 @@
       }
     ],
     "totalBond": 10000,
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2027-01-01T04:23:34-08:00",
-    "releasedAt": null
+    "releasedAt": "2027-01-01T09:54:39-08:00"
   },
   "2027000007": {
     "bookingNumber": "2027000007",
@@ -210738,10 +210738,64 @@
     "weight": "240",
     "hair": "BRO",
     "eyes": "BRO",
-    "charges": [],
+    "charges": [
+      {
+        "violation": "9A.76.190(3)(B) - FAILURE TO APPEAR / CONTEMPT OF COURT - MISD",
+        "cleared": false,
+        "addDesc": "ASLT-4 DV, STALKING DV",
+        "clearance": null,
+        "bondBailType": "C/B",
+        "bondAmount": 5000,
+        "cashAmount": null,
+        "courtCase": "350436980",
+        "nextCourtDate": "01/04/2027",
+        "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
+        "arrestDate": "01/01/2027",
+        "courtType": "DS"
+      }
+    ],
     "totalBond": null,
     "status": "in_custody",
     "firstSeen": "2027-01-01T09:24:47-08:00",
+    "releasedAt": null
+  },
+  "2027000011": {
+    "bookingNumber": "2027000011",
+    "firstName": "ISAIAH",
+    "lastName": "SORENSEN",
+    "middleName": "WOLFGANG",
+    "race": "",
+    "sex": "",
+    "bookingDate": "",
+    "releaseDate": "",
+    "schReleaseDate": "",
+    "detailUrl": "https://incustody.kitsap.gov/Home/BookingSearchResult?LastName=%25&FirstName=&BookingFrom=&BookingTo=&ValidSearch=&sort=BookingDate&sortdir=DESC&page=16&BookingNumber=14",
+    "inmateId": "50005896",
+    "schedRelease": null,
+    "age": "18",
+    "height": null,
+    "weight": null,
+    "hair": "Eyes",
+    "eyes": "Height",
+    "charges": [
+      {
+        "violation": "46.61.502(5) - DUI -GM- DRIVING UNDER THE INFLUENCE",
+        "cleared": false,
+        "addDesc": "UNDER-21",
+        "clearance": null,
+        "bondBailType": "C/B",
+        "bondAmount": 5000,
+        "cashAmount": null,
+        "courtCase": null,
+        "nextCourtDate": "01/11/2027",
+        "arrestAgency": "KITSAP COUNTY SHERIFFS OFFICE",
+        "arrestDate": "01/01/2027",
+        "courtType": "DS"
+      }
+    ],
+    "totalBond": 5000,
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T09:54:39-08:00",
     "releasedAt": null
   }
 }
