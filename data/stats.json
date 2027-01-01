@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:26:02.564Z",
+  "generatedAt": "2027-01-01T08:55:51.138Z",
   "bookingCounts": {
     "total": 4211,
     "inCustody": 238,
@@ -65,11 +65,11 @@
       },
       {
         "label": "36–45",
-        "count": 1256
+        "count": 1255
       },
       {
         "label": "46–55",
-        "count": 635
+        "count": 636
       },
       {
         "label": "56–65",
@@ -84,7 +84,7 @@
   "topCharges": [
     {
       "label": "Domestic Violence",
-      "count": 895
+      "count": 896
     },
     {
       "label": "Failure to Appear",
@@ -100,7 +100,7 @@
     },
     {
       "label": "Drug Offense",
-      "count": 409
+      "count": 410
     },
     {
       "label": "Assault",
@@ -112,7 +112,7 @@
     },
     {
       "label": "Criminal Trespass",
-      "count": 287
+      "count": 288
     },
     {
       "label": "Protection Order Violation",
@@ -154,7 +154,7 @@
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
-      "count": 471
+      "count": 472
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
@@ -170,7 +170,7 @@
     },
     {
       "label": "SUQUAMISH TRIBAL POLICE DEPARTMENT",
-      "count": 115
+      "count": 117
     },
     {
       "label": "BAINBRIDGE ISLAND POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25756.99,
+    "mean": 25748.17,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2692
+    "count": 2693
   },
   "stay": {
     "mean": 21.6,
@@ -537,16 +537,16 @@
       "count": 28
     },
     {
+      "category": "Criminal Trespass",
+      "medianBail": 1000,
+      "meanBail": 2760.56,
+      "count": 142
+    },
+    {
       "category": "Resisting Arrest",
       "medianBail": 1000,
       "meanBail": 2194.44,
       "count": 18
-    },
-    {
-      "category": "Criminal Trespass",
-      "medianBail": 1000,
-      "meanBail": 2765.96,
-      "count": 141
     },
     {
       "category": "Failure to Register (Sex Offender)",
@@ -559,7 +559,9 @@
     "White": {
       "Driving While License Suspended": 376,
       "Protection Order Violation": 200,
-      "Domestic Violence": 625,
+      "Domestic Violence": 626,
+      "Criminal Trespass": 218,
+      "Drug Offense": 318,
       "DUI": 604,
       "Other": 168,
       "Hit and Run": 76,
@@ -567,7 +569,6 @@
       "Harassment": 117,
       "Probation Violation": 4,
       "Failure to Appear": 675,
-      "Drug Offense": 317,
       "DOC Warrant": 192,
       "Obstruction": 146,
       "Making False Statements": 73,
@@ -578,7 +579,6 @@
       "Weapons": 60,
       "Assault": 193,
       "Kidnapping / Unlawful Imprisonment": 11,
-      "Criminal Trespass": 217,
       "Theft (3rd Degree)": 236,
       "Local / Tribal Code": 23,
       "Possession of Stolen Property": 26,
@@ -811,18 +811,18 @@
     "Male": {
       "Driving While License Suspended": 384,
       "Protection Order Violation": 198,
-      "Domestic Violence": 572,
+      "Domestic Violence": 573,
       "Failure to Appear": 622,
+      "Criminal Trespass": 217,
+      "Drug Offense": 297,
       "Harassment": 132,
       "Probation Violation": 4,
-      "Drug Offense": 296,
       "DOC Warrant": 203,
       "Obstruction": 146,
       "Making False Statements": 68,
       "DUI": 559,
       "Reckless Driving": 37,
       "PR / Bail Revocation": 25,
-      "Criminal Trespass": 216,
       "Ignition Interlock Violation": 96,
       "Community Custody Violation": 31,
       "Weapons": 74,
@@ -1144,7 +1144,7 @@
       {
         "label": "1–3 months",
         "max": 90,
-        "count": 102
+        "count": 103
       },
       {
         "label": "3–6 months",
@@ -1157,9 +1157,9 @@
         "count": 20
       }
     ],
-    "avgDaysFree": 69.4,
-    "medDaysFree": 56.1,
-    "gapCount": 257
+    "avgDaysFree": 69.5,
+    "medDaysFree": 56.7,
+    "gapCount": 258
   },
   "bookingsByMonth": [
     {
@@ -1220,13 +1220,13 @@
     },
     {
       "label": "Violent",
-      "count": 1205,
+      "count": 1206,
       "pct": 18.7
     },
     {
       "label": "Property",
-      "count": 874,
-      "pct": 13.5
+      "count": 875,
+      "pct": 13.6
     },
     {
       "label": "Other",
@@ -1240,8 +1240,8 @@
     },
     {
       "label": "Drug",
-      "count": 409,
-      "pct": 6.3
+      "count": 410,
+      "pct": 6.4
     },
     {
       "label": "Fraud / Identity",
@@ -1267,17 +1267,17 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2796,
+      "count": 2797,
       "pct": 30.6
     },
     {
       "label": "Felony",
-      "count": 1845,
+      "count": 1846,
       "pct": 20.2
     },
     {
       "label": "Unknown",
-      "count": 1432,
+      "count": 1433,
       "pct": 15.7
     }
   ],
@@ -1435,12 +1435,12 @@
     },
     {
       "name": "Port Orchard PD",
-      "count": 472,
+      "count": 473,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
           "label": "Domestic Violence",
-          "count": 79
+          "count": 80
         },
         {
           "label": "Failure to Appear",
@@ -1543,7 +1543,7 @@
     },
     {
       "name": "Suquamish Tribal Police",
-      "count": 115,
+      "count": 117,
       "topCharge": "Local / Tribal Code",
       "chargeBreakdown": [
         {
@@ -1559,12 +1559,12 @@
           "count": 8
         },
         {
-          "label": "DUI",
+          "label": "Drug Offense",
           "count": 7
         },
         {
-          "label": "DOC Warrant",
-          "count": 6
+          "label": "DUI",
+          "count": 7
         }
       ]
     },
@@ -1834,7 +1834,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 146
+          "count": 147
         },
         {
           "label": "Failure to Appear",
@@ -1921,7 +1921,7 @@
         },
         {
           "label": "Drug Offense",
-          "count": 73
+          "count": 74
         }
       ]
     },
@@ -1986,7 +1986,7 @@
         },
         {
           "label": "Violent",
-          "count": 205
+          "count": 206
         },
         {
           "label": "Court / Supervision",
@@ -2125,7 +2125,7 @@
         },
         {
           "label": "Property",
-          "count": 164
+          "count": 165
         },
         {
           "label": "Violent",
@@ -2137,7 +2137,7 @@
         },
         {
           "label": "Drug",
-          "count": 73
+          "count": 74
         },
         {
           "label": "Order Violations",
@@ -2258,7 +2258,7 @@
         "avgWeight": 188,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 560
+        "n": 561
       },
       {
         "charge": "DUI",
@@ -2279,14 +2279,14 @@
         "avgWeight": 186,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 296
+        "n": 297
       },
       {
         "charge": "Criminal Trespass",
         "avgWeight": 181,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 213
+        "n": 214
       },
       {
         "charge": "Assault",
