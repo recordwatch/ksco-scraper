@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-02T06:26:17.850Z",
+  "generatedAt": "2027-01-02T06:56:15.480Z",
   "bookingCounts": {
-    "total": 4234,
+    "total": 4235,
     "inCustody": 246,
-    "released": 3988
+    "released": 3989
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2873,
+      "count": 2874,
       "pct": 67.9
     },
     {
@@ -39,12 +39,12 @@
       "pct": 11
     },
     {
-      "label": "Native American",
-      "count": 136,
+      "label": "Asian / Pacific Islander",
+      "count": 137,
       "pct": 3.2
     },
     {
-      "label": "Asian / Pacific Islander",
+      "label": "Native American",
       "count": 136,
       "pct": 3.2
     }
@@ -61,7 +61,7 @@
       },
       {
         "label": "26–35",
-        "count": 1198
+        "count": 1199
       },
       {
         "label": "36–45",
@@ -88,7 +88,7 @@
     },
     {
       "label": "DUI",
-      "count": 869
+      "count": 870
     },
     {
       "label": "Failure to Appear",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2919
+      "count": 2920
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,22 +186,22 @@
     }
   ],
   "bail": {
-    "mean": 25620.32,
+    "mean": 25612.72,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2712
+    "count": 2713
   },
   "stay": {
     "mean": 21.6,
     "median": 2,
     "min": 0,
     "max": 1233.4,
-    "count": 3988,
+    "count": 3989,
     "histogram": [
       {
         "label": "< 1 day",
-        "count": 1387
+        "count": 1388
       },
       {
         "label": "1–3 days",
@@ -411,16 +411,16 @@
       "count": 25
     },
     {
+      "category": "DUI",
+      "medianBail": 5000,
+      "meanBail": 13718.69,
+      "count": 412
+    },
+    {
       "category": "Domestic Violence",
       "medianBail": 5000,
       "meanBail": 35937.19,
       "count": 242
-    },
-    {
-      "category": "DUI",
-      "medianBail": 5000,
-      "meanBail": 13739.9,
-      "count": 411
     },
     {
       "category": "Indecent Exposure",
@@ -556,6 +556,43 @@
     }
   ],
   "chargesByRace": {
+    "Asian / Pacific Islander": {
+      "DUI": 35,
+      "Failure to Appear": 26,
+      "Criminal Trespass": 12,
+      "Obstruction": 7,
+      "Driving While License Suspended": 20,
+      "Other": 5,
+      "Reckless Driving": 2,
+      "Domestic Violence": 33,
+      "Drug Offense": 13,
+      "DOC Warrant": 7,
+      "Harassment": 5,
+      "Malicious Mischief": 3,
+      "Assault": 8,
+      "Ignition Interlock Violation": 8,
+      "Protection Order Violation": 13,
+      "Theft (2nd Degree)": 2,
+      "Hit and Run": 3,
+      "Theft (3rd Degree)": 8,
+      "Community Custody Violation": 2,
+      "Vehicle Prowling": 2,
+      "Weapons": 4,
+      "Making False Statements": 1,
+      "Resisting Arrest": 4,
+      "Fugitive from Justice": 1,
+      "Kidnapping / Unlawful Imprisonment": 1,
+      "PR / Bail Revocation": 1,
+      "Indecent Exposure": 1,
+      "Theft (1st Degree)": 1,
+      "Attempt to Elude": 1,
+      "Criminal Impersonation": 1,
+      "Motor Vehicle Theft": 2,
+      "Residential Burglary": 1,
+      "Forgery": 1,
+      "Possession of Stolen Vehicle": 1,
+      "Traffic Violation": 1
+    },
     "White": {
       "Driving While License Suspended": 378,
       "Ignition Interlock Violation": 97,
@@ -768,53 +805,16 @@
       "Theft (2nd Degree)": 2,
       "Homicide": 1,
       "Burglary (2nd Degree)": 1
-    },
-    "Asian / Pacific Islander": {
-      "Failure to Appear": 26,
-      "Criminal Trespass": 12,
-      "Obstruction": 7,
-      "Driving While License Suspended": 20,
-      "DUI": 34,
-      "Other": 5,
-      "Reckless Driving": 2,
-      "Domestic Violence": 33,
-      "Drug Offense": 13,
-      "DOC Warrant": 7,
-      "Harassment": 5,
-      "Malicious Mischief": 3,
-      "Assault": 8,
-      "Ignition Interlock Violation": 8,
-      "Protection Order Violation": 13,
-      "Theft (2nd Degree)": 2,
-      "Hit and Run": 3,
-      "Theft (3rd Degree)": 8,
-      "Community Custody Violation": 2,
-      "Vehicle Prowling": 2,
-      "Weapons": 4,
-      "Making False Statements": 1,
-      "Resisting Arrest": 4,
-      "Fugitive from Justice": 1,
-      "Kidnapping / Unlawful Imprisonment": 1,
-      "PR / Bail Revocation": 1,
-      "Indecent Exposure": 1,
-      "Theft (1st Degree)": 1,
-      "Attempt to Elude": 1,
-      "Criminal Impersonation": 1,
-      "Motor Vehicle Theft": 2,
-      "Residential Burglary": 1,
-      "Forgery": 1,
-      "Possession of Stolen Vehicle": 1,
-      "Traffic Violation": 1
     }
   },
   "chargesBySex": {
     "Male": {
+      "DUI": 564,
       "Driving While License Suspended": 387,
       "Ignition Interlock Violation": 98,
       "Domestic Violence": 577,
       "DOC Warrant": 204,
       "Indecent Exposure": 18,
-      "DUI": 563,
       "Hit and Run": 80,
       "Reckless Driving": 38,
       "Protection Order Violation": 198,
@@ -985,7 +985,7 @@
     },
     {
       "label": "Released",
-      "count": 994
+      "count": 995
     },
     {
       "label": "Released (Unknown Reason)",
@@ -1027,7 +1027,7 @@
   "recidivism": {
     "rate": 18.6,
     "repeatBookerCount": 613,
-    "totalIndividuals": 3302,
+    "totalIndividuals": 3303,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1204,14 +1204,14 @@
     },
     {
       "month": "2027-01",
-      "count": 25
+      "count": 26
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1383,
-      "pct": 21.3
+      "count": 1384,
+      "pct": 21.4
     },
     {
       "label": "Court / Supervision",
@@ -1267,7 +1267,7 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2815,
+      "count": 2816,
       "pct": 30.7
     },
     {
@@ -1408,7 +1408,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2919,
+      "count": 2920,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1820,8 +1820,8 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3988,
-    "withBail": 1774,
+    "total": 3989,
+    "withBail": 1775,
     "pct": 44.5
   },
   "chargesByAgeGroup": [
@@ -1859,7 +1859,7 @@
         },
         {
           "label": "DUI",
-          "count": 260
+          "count": 261
         },
         {
           "label": "Failure to Appear",
@@ -2027,7 +2027,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 406
+          "count": 407
         },
         {
           "label": "Court / Supervision",
@@ -2265,7 +2265,7 @@
         "avgWeight": 181,
         "avgHeight": "5'9\"",
         "topRace": "White",
-        "n": 538
+        "n": 539
       },
       {
         "charge": "Driving While License Suspended",
@@ -2943,7 +2943,7 @@
     },
     {
       "year": "2027",
-      "count": 25
+      "count": 26
     }
   ],
   "ftaOriginalCharges": {
