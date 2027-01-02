@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-02T05:56:50.870Z",
+  "generatedAt": "2027-01-02T06:26:17.850Z",
   "bookingCounts": {
-    "total": 4233,
+    "total": 4234,
     "inCustody": 246,
-    "released": 3987
+    "released": 3988
   },
   "gender": [
     {
       "label": "Male",
-      "count": 2872,
-      "pct": 67.8
+      "count": 2873,
+      "pct": 67.9
     },
     {
       "label": "Female",
@@ -25,7 +25,7 @@
   "race": [
     {
       "label": "White",
-      "count": 2992,
+      "count": 2993,
       "pct": 70.7
     },
     {
@@ -73,7 +73,7 @@
       },
       {
         "label": "56–65",
-        "count": 302
+        "count": 303
       },
       {
         "label": "65+",
@@ -96,7 +96,7 @@
     },
     {
       "label": "Driving While License Suspended",
-      "count": 530
+      "count": 531
     },
     {
       "label": "Drug Offense",
@@ -136,7 +136,7 @@
     },
     {
       "label": "Ignition Interlock Violation",
-      "count": 123
+      "count": 124
     },
     {
       "label": "Theft (2nd Degree)",
@@ -146,7 +146,7 @@
   "topAgencies": [
     {
       "label": "KITSAP COUNTY SHERIFFS OFFICE",
-      "count": 3807
+      "count": 3809
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
@@ -186,18 +186,18 @@
     }
   ],
   "bail": {
-    "mean": 25629.04,
+    "mean": 25620.32,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2711
+    "count": 2712
   },
   "stay": {
     "mean": 21.6,
     "median": 2,
     "min": 0,
     "max": 1233.4,
-    "count": 3987,
+    "count": 3988,
     "histogram": [
       {
         "label": "< 1 day",
@@ -205,7 +205,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 893
+        "count": 894
       },
       {
         "label": "4–7 days",
@@ -501,16 +501,16 @@
       "count": 124
     },
     {
+      "category": "Driving While License Suspended",
+      "medianBail": 2500,
+      "meanBail": 3904.21,
+      "count": 297
+    },
+    {
       "category": "Failure to Appear",
       "medianBail": 2500,
       "meanBail": 8583.27,
       "count": 450
-    },
-    {
-      "category": "Driving While License Suspended",
-      "medianBail": 2500,
-      "meanBail": 3910.64,
-      "count": 296
     },
     {
       "category": "Drug Offense",
@@ -557,14 +557,14 @@
   ],
   "chargesByRace": {
     "White": {
+      "Driving While License Suspended": 378,
+      "Ignition Interlock Violation": 97,
       "Domestic Violence": 629,
       "Theft (2nd Degree)": 95,
       "Burglary (2nd Degree)": 64,
       "Failure to Appear": 676,
       "Harassment": 118,
       "DOC Warrant": 193,
-      "Driving While License Suspended": 377,
-      "Ignition Interlock Violation": 96,
       "Indecent Exposure": 13,
       "DUI": 608,
       "Hit and Run": 77,
@@ -809,10 +809,10 @@
   },
   "chargesBySex": {
     "Male": {
+      "Driving While License Suspended": 387,
+      "Ignition Interlock Violation": 98,
       "Domestic Violence": 577,
       "DOC Warrant": 204,
-      "Driving While License Suspended": 386,
-      "Ignition Interlock Violation": 97,
       "Indecent Exposure": 18,
       "DUI": 563,
       "Hit and Run": 80,
@@ -989,7 +989,7 @@
     },
     {
       "label": "Released (Unknown Reason)",
-      "count": 972
+      "count": 973
     },
     {
       "label": "Scheduled Release / Time Served",
@@ -1025,8 +1025,8 @@
     }
   ],
   "recidivism": {
-    "rate": 18.5,
-    "repeatBookerCount": 612,
+    "rate": 18.6,
+    "repeatBookerCount": 613,
     "totalIndividuals": 3302,
     "repeatBookers": [
       {
@@ -1204,13 +1204,13 @@
     },
     {
       "month": "2027-01",
-      "count": 24
+      "count": 25
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1382,
+      "count": 1383,
       "pct": 21.3
     },
     {
@@ -1231,7 +1231,7 @@
     {
       "label": "Other",
       "count": 593,
-      "pct": 9.2
+      "pct": 9.1
     },
     {
       "label": "Order Violations",
@@ -1262,8 +1262,8 @@
   "severity": [
     {
       "label": "Misdemeanor",
-      "count": 3078,
-      "pct": 33.5
+      "count": 3080,
+      "pct": 33.6
     },
     {
       "label": "Gross Misdemeanor",
@@ -1381,7 +1381,7 @@
   "agencyBreakdown": [
     {
       "name": "Kitsap County Sheriff",
-      "count": 3823,
+      "count": 3825,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
@@ -1398,7 +1398,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 249
+          "count": 250
         },
         {
           "label": "Assault",
@@ -1820,8 +1820,8 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3987,
-    "withBail": 1773,
+    "total": 3988,
+    "withBail": 1774,
     "pct": 44.5
   },
   "chargesByAgeGroup": [
@@ -1942,7 +1942,7 @@
         },
         {
           "label": "Driving While License Suspended",
-          "count": 30
+          "count": 31
         },
         {
           "label": "Drug Offense",
@@ -2162,7 +2162,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 96
+          "count": 97
         },
         {
           "label": "Violent",
@@ -2272,7 +2272,7 @@
         "avgWeight": 185,
         "avgHeight": "5'10\"",
         "topRace": "White",
-        "n": 377
+        "n": 378
       },
       {
         "charge": "Drug Offense",
@@ -2342,7 +2342,7 @@
         "avgWeight": 175,
         "avgHeight": "5'8\"",
         "topRace": "White",
-        "n": 96
+        "n": 97
       },
       {
         "charge": "Hit and Run",
@@ -2943,7 +2943,7 @@
     },
     {
       "year": "2027",
-      "count": 24
+      "count": 25
     }
   ],
   "ftaOriginalCharges": {
