@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-02T12:56:07.519Z",
+  "generatedAt": "2027-01-02T13:26:01.362Z",
   "bookingCounts": {
-    "total": 4242,
-    "inCustody": 248,
+    "total": 4243,
+    "inCustody": 249,
     "released": 3994
   },
   "gender": [
@@ -18,8 +18,8 @@
     },
     {
       "label": "Unknown",
-      "count": 413,
-      "pct": 9.7
+      "count": 414,
+      "pct": 9.8
     }
   ],
   "race": [
@@ -30,7 +30,7 @@
     },
     {
       "label": "Unknown",
-      "count": 507,
+      "count": 508,
       "pct": 12
     },
     {
@@ -57,7 +57,7 @@
     "histogram": [
       {
         "label": "18–25",
-        "count": 612
+        "count": 613
       },
       {
         "label": "26–35",
@@ -88,7 +88,7 @@
     },
     {
       "label": "DUI",
-      "count": 873
+      "count": 874
     },
     {
       "label": "Failure to Appear",
@@ -150,7 +150,7 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2924
+      "count": 2925
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25604.86,
+    "mean": 25598.21,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2721
+    "count": 2722
   },
   "stay": {
     "mean": 21.6,
@@ -413,8 +413,8 @@
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 13661.69,
-      "count": 415
+      "meanBail": 13646.88,
+      "count": 416
     },
     {
       "category": "Reckless Driving",
@@ -556,6 +556,57 @@
     }
   ],
   "chargesByRace": {
+    "Unknown": {
+      "DUI": 151,
+      "Assault": 45,
+      "Reckless Driving": 10,
+      "Protection Order Violation": 15,
+      "Domestic Violence": 116,
+      "Resisting Arrest": 11,
+      "Other": 42,
+      "Obstruction": 23,
+      "Possession of Stolen Vehicle": 3,
+      "DOC Warrant": 11,
+      "Criminal Trespass": 18,
+      "Theft (1st Degree)": 3,
+      "Robbery": 4,
+      "Weapons": 8,
+      "Drug Offense": 26,
+      "Local / Tribal Code": 7,
+      "Theft (3rd Degree)": 18,
+      "Failure to Appear": 27,
+      "Hit and Run": 17,
+      "Driving While License Suspended": 55,
+      "Kidnapping / Unlawful Imprisonment": 3,
+      "Harassment": 14,
+      "Sex Offense": 9,
+      "Making False Statements": 11,
+      "Theft (2nd Degree)": 10,
+      "Motor Vehicle Theft": 3,
+      "Burglary (2nd Degree)": 4,
+      "Malicious Mischief": 13,
+      "Traffic / Obstruction": 4,
+      "Traffic Violation": 2,
+      "Child Exploitation / CSAM": 4,
+      "Child Sex Offense": 5,
+      "Trafficking Stolen Property": 1,
+      "Stalking": 2,
+      "Vehicle Prowling": 2,
+      "Interference with DV Reporting": 5,
+      "Residential Burglary": 3,
+      "Burglary (1st Degree)": 3,
+      "Attempt to Elude": 8,
+      "Incest": 1,
+      "Assault (Child)": 1,
+      "Ignition Interlock Violation": 9,
+      "Fugitive from Justice": 2,
+      "Indecent Exposure": 2,
+      "Homicide": 2,
+      "Criminal Impersonation": 1,
+      "PR / Bail Revocation": 1,
+      "Failure to Comply (Sentence)": 1,
+      "Public Order": 1
+    },
     "Black": {
       "Domestic Violence": 107,
       "DUI": 58,
@@ -611,57 +662,6 @@
       "Motor Vehicle Theft": 3,
       "Witness Tampering": 1,
       "Possession of Stolen Vehicle": 1
-    },
-    "Unknown": {
-      "DUI": 150,
-      "Assault": 45,
-      "Reckless Driving": 10,
-      "Protection Order Violation": 15,
-      "Domestic Violence": 116,
-      "Resisting Arrest": 11,
-      "Other": 42,
-      "Obstruction": 23,
-      "Possession of Stolen Vehicle": 3,
-      "DOC Warrant": 11,
-      "Criminal Trespass": 18,
-      "Theft (1st Degree)": 3,
-      "Robbery": 4,
-      "Weapons": 8,
-      "Drug Offense": 26,
-      "Local / Tribal Code": 7,
-      "Theft (3rd Degree)": 18,
-      "Failure to Appear": 27,
-      "Hit and Run": 17,
-      "Driving While License Suspended": 55,
-      "Kidnapping / Unlawful Imprisonment": 3,
-      "Harassment": 14,
-      "Sex Offense": 9,
-      "Making False Statements": 11,
-      "Theft (2nd Degree)": 10,
-      "Motor Vehicle Theft": 3,
-      "Burglary (2nd Degree)": 4,
-      "Malicious Mischief": 13,
-      "Traffic / Obstruction": 4,
-      "Traffic Violation": 2,
-      "Child Exploitation / CSAM": 4,
-      "Child Sex Offense": 5,
-      "Trafficking Stolen Property": 1,
-      "Stalking": 2,
-      "Vehicle Prowling": 2,
-      "Interference with DV Reporting": 5,
-      "Residential Burglary": 3,
-      "Burglary (1st Degree)": 3,
-      "Attempt to Elude": 8,
-      "Incest": 1,
-      "Assault (Child)": 1,
-      "Ignition Interlock Violation": 9,
-      "Fugitive from Justice": 2,
-      "Indecent Exposure": 2,
-      "Homicide": 2,
-      "Criminal Impersonation": 1,
-      "PR / Bail Revocation": 1,
-      "Failure to Comply (Sentence)": 1,
-      "Public Order": 1
     },
     "White": {
       "Domestic Violence": 630,
@@ -809,8 +809,8 @@
   },
   "chargesBySex": {
     "Unknown": {
+      "DUI": 127,
       "Domestic Violence": 94,
-      "DUI": 126,
       "Assault": 36,
       "Reckless Driving": 8,
       "Protection Order Violation": 13,
@@ -1027,7 +1027,7 @@
   "recidivism": {
     "rate": 18.6,
     "repeatBookerCount": 614,
-    "totalIndividuals": 3308,
+    "totalIndividuals": 3309,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1149,7 +1149,7 @@
       {
         "label": "3–6 months",
         "max": 180,
-        "count": 57
+        "count": 58
       },
       {
         "label": "6+ months",
@@ -1157,9 +1157,9 @@
         "count": 21
       }
     ],
-    "avgDaysFree": 70.5,
-    "medDaysFree": 58.2,
-    "gapCount": 263
+    "avgDaysFree": 70.7,
+    "medDaysFree": 58.4,
+    "gapCount": 264
   },
   "bookingsByMonth": [
     {
@@ -1204,13 +1204,13 @@
     },
     {
       "month": "2027-01",
-      "count": 33
+      "count": 34
     }
   ],
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1388,
+      "count": 1389,
       "pct": 21.4
     },
     {
@@ -1267,7 +1267,7 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2822,
+      "count": 2823,
       "pct": 30.7
     },
     {
@@ -1408,7 +1408,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2924,
+      "count": 2925,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1830,7 +1830,7 @@
       "topCharges": [
         {
           "label": "DUI",
-          "count": 181
+          "count": 182
         },
         {
           "label": "Domestic Violence",
@@ -1982,7 +1982,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 244
+          "count": 245
         },
         {
           "label": "Violent",
@@ -2943,7 +2943,7 @@
     },
     {
       "year": "2027",
-      "count": 33
+      "count": 34
     }
   ],
   "ftaOriginalCharges": {
