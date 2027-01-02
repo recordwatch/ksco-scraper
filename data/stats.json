@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-02T12:26:04.930Z",
+  "generatedAt": "2027-01-02T12:56:07.519Z",
   "bookingCounts": {
-    "total": 4241,
-    "inCustody": 247,
+    "total": 4242,
+    "inCustody": 248,
     "released": 3994
   },
   "gender": [
@@ -18,7 +18,7 @@
     },
     {
       "label": "Unknown",
-      "count": 412,
+      "count": 413,
       "pct": 9.7
     }
   ],
@@ -35,7 +35,7 @@
     },
     {
       "label": "Black",
-      "count": 465,
+      "count": 466,
       "pct": 11
     },
     {
@@ -57,7 +57,7 @@
     "histogram": [
       {
         "label": "18–25",
-        "count": 611
+        "count": 612
       },
       {
         "label": "26–35",
@@ -84,7 +84,7 @@
   "topCharges": [
     {
       "label": "Domestic Violence",
-      "count": 903
+      "count": 904
     },
     {
       "label": "DUI",
@@ -104,7 +104,7 @@
     },
     {
       "label": "Assault",
-      "count": 311
+      "count": 312
     },
     {
       "label": "Theft (3rd Degree)",
@@ -150,11 +150,11 @@
     },
     {
       "label": "BREMERTON POLICE DEPARTMENT",
-      "count": 2923
+      "count": 2924
     },
     {
       "label": "PORT ORCHARD POLICE DEPARTMENT",
-      "count": 473
+      "count": 474
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
@@ -186,11 +186,11 @@
     }
   ],
   "bail": {
-    "mean": 25559.13,
+    "mean": 25604.86,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2720
+    "count": 2721
   },
   "stay": {
     "mean": 21.6,
@@ -381,6 +381,12 @@
       "count": 4
     },
     {
+      "category": "Assault",
+      "medianBail": 10000,
+      "meanBail": 76367.92,
+      "count": 106
+    },
+    {
       "category": "Theft (2nd Degree)",
       "medianBail": 10000,
       "meanBail": 25757.32,
@@ -397,12 +403,6 @@
       "medianBail": 10000,
       "meanBail": 24430.38,
       "count": 79
-    },
-    {
-      "category": "Assault",
-      "medianBail": 10000,
-      "meanBail": 75666.67,
-      "count": 105
     },
     {
       "category": "Attempt to Elude",
@@ -556,61 +556,10 @@
     }
   ],
   "chargesByRace": {
-    "Unknown": {
-      "DUI": 150,
-      "Reckless Driving": 10,
-      "Protection Order Violation": 15,
-      "Domestic Violence": 116,
-      "Resisting Arrest": 11,
-      "Other": 42,
-      "Obstruction": 23,
-      "Possession of Stolen Vehicle": 3,
-      "DOC Warrant": 11,
-      "Criminal Trespass": 18,
-      "Theft (1st Degree)": 3,
-      "Robbery": 4,
-      "Weapons": 8,
-      "Assault": 44,
-      "Drug Offense": 26,
-      "Local / Tribal Code": 7,
-      "Theft (3rd Degree)": 18,
-      "Failure to Appear": 27,
-      "Hit and Run": 17,
-      "Driving While License Suspended": 55,
-      "Kidnapping / Unlawful Imprisonment": 3,
-      "Harassment": 14,
-      "Sex Offense": 9,
-      "Making False Statements": 11,
-      "Theft (2nd Degree)": 10,
-      "Motor Vehicle Theft": 3,
-      "Burglary (2nd Degree)": 4,
-      "Malicious Mischief": 13,
-      "Traffic / Obstruction": 4,
-      "Traffic Violation": 2,
-      "Child Exploitation / CSAM": 4,
-      "Child Sex Offense": 5,
-      "Trafficking Stolen Property": 1,
-      "Stalking": 2,
-      "Vehicle Prowling": 2,
-      "Interference with DV Reporting": 5,
-      "Residential Burglary": 3,
-      "Burglary (1st Degree)": 3,
-      "Attempt to Elude": 8,
-      "Incest": 1,
-      "Assault (Child)": 1,
-      "Ignition Interlock Violation": 9,
-      "Fugitive from Justice": 2,
-      "Indecent Exposure": 2,
-      "Homicide": 2,
-      "Criminal Impersonation": 1,
-      "PR / Bail Revocation": 1,
-      "Failure to Comply (Sentence)": 1,
-      "Public Order": 1
-    },
     "Black": {
+      "Domestic Violence": 107,
       "DUI": 58,
       "Driving While License Suspended": 61,
-      "Domestic Violence": 106,
       "Failure to Appear": 95,
       "Protection Order Violation": 43,
       "Obstruction": 24,
@@ -662,6 +611,57 @@
       "Motor Vehicle Theft": 3,
       "Witness Tampering": 1,
       "Possession of Stolen Vehicle": 1
+    },
+    "Unknown": {
+      "DUI": 150,
+      "Assault": 45,
+      "Reckless Driving": 10,
+      "Protection Order Violation": 15,
+      "Domestic Violence": 116,
+      "Resisting Arrest": 11,
+      "Other": 42,
+      "Obstruction": 23,
+      "Possession of Stolen Vehicle": 3,
+      "DOC Warrant": 11,
+      "Criminal Trespass": 18,
+      "Theft (1st Degree)": 3,
+      "Robbery": 4,
+      "Weapons": 8,
+      "Drug Offense": 26,
+      "Local / Tribal Code": 7,
+      "Theft (3rd Degree)": 18,
+      "Failure to Appear": 27,
+      "Hit and Run": 17,
+      "Driving While License Suspended": 55,
+      "Kidnapping / Unlawful Imprisonment": 3,
+      "Harassment": 14,
+      "Sex Offense": 9,
+      "Making False Statements": 11,
+      "Theft (2nd Degree)": 10,
+      "Motor Vehicle Theft": 3,
+      "Burglary (2nd Degree)": 4,
+      "Malicious Mischief": 13,
+      "Traffic / Obstruction": 4,
+      "Traffic Violation": 2,
+      "Child Exploitation / CSAM": 4,
+      "Child Sex Offense": 5,
+      "Trafficking Stolen Property": 1,
+      "Stalking": 2,
+      "Vehicle Prowling": 2,
+      "Interference with DV Reporting": 5,
+      "Residential Burglary": 3,
+      "Burglary (1st Degree)": 3,
+      "Attempt to Elude": 8,
+      "Incest": 1,
+      "Assault (Child)": 1,
+      "Ignition Interlock Violation": 9,
+      "Fugitive from Justice": 2,
+      "Indecent Exposure": 2,
+      "Homicide": 2,
+      "Criminal Impersonation": 1,
+      "PR / Bail Revocation": 1,
+      "Failure to Comply (Sentence)": 1,
+      "Public Order": 1
     },
     "White": {
       "Domestic Violence": 630,
@@ -809,18 +809,18 @@
   },
   "chargesBySex": {
     "Unknown": {
+      "Domestic Violence": 94,
       "DUI": 126,
+      "Assault": 36,
       "Reckless Driving": 8,
       "Protection Order Violation": 13,
       "Resisting Arrest": 10,
       "Other": 34,
-      "Domestic Violence": 93,
       "Obstruction": 22,
       "Possession of Stolen Vehicle": 2,
       "Theft (1st Degree)": 4,
       "Robbery": 4,
       "Weapons": 8,
-      "Assault": 35,
       "Drug Offense": 23,
       "Local / Tribal Code": 5,
       "Theft (3rd Degree)": 14,
@@ -1027,7 +1027,7 @@
   "recidivism": {
     "rate": 18.6,
     "repeatBookerCount": 614,
-    "totalIndividuals": 3307,
+    "totalIndividuals": 3308,
     "repeatBookers": [
       {
         "name": "LITTFIN, JOHN STEPHEN",
@@ -1204,7 +1204,7 @@
     },
     {
       "month": "2027-01",
-      "count": 32
+      "count": 33
     }
   ],
   "crimeTypes": [
@@ -1216,11 +1216,11 @@
     {
       "label": "Court / Supervision",
       "count": 1217,
-      "pct": 18.8
+      "pct": 18.7
     },
     {
       "label": "Violent",
-      "count": 1213,
+      "count": 1215,
       "pct": 18.7
     },
     {
@@ -1263,16 +1263,16 @@
     {
       "label": "Misdemeanor",
       "count": 3083,
-      "pct": 33.6
+      "pct": 33.5
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2821,
+      "count": 2822,
       "pct": 30.7
     },
     {
       "label": "Felony",
-      "count": 1850,
+      "count": 1851,
       "pct": 20.1
     },
     {
@@ -1408,7 +1408,7 @@
     },
     {
       "name": "Bremerton PD",
-      "count": 2923,
+      "count": 2924,
       "topCharge": "Failure to Appear",
       "chargeBreakdown": [
         {
@@ -1435,12 +1435,12 @@
     },
     {
       "name": "Port Orchard PD",
-      "count": 474,
+      "count": 475,
       "topCharge": "Domestic Violence",
       "chargeBreakdown": [
         {
           "label": "Domestic Violence",
-          "count": 81
+          "count": 82
         },
         {
           "label": "Failure to Appear",
@@ -1834,7 +1834,7 @@
         },
         {
           "label": "Domestic Violence",
-          "count": 147
+          "count": 148
         },
         {
           "label": "Failure to Appear",
@@ -1986,7 +1986,7 @@
         },
         {
           "label": "Violent",
-          "count": 206
+          "count": 207
         },
         {
           "label": "Court / Supervision",
@@ -2035,7 +2035,7 @@
         },
         {
           "label": "Violent",
-          "count": 350
+          "count": 351
         },
         {
           "label": "Property",
@@ -2943,7 +2943,7 @@
     },
     {
       "year": "2027",
-      "count": 32
+      "count": 33
     }
   ],
   "ftaOriginalCharges": {
