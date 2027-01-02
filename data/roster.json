@@ -211438,9 +211438,9 @@
     "charges": [
       {
         "violation": "46.61.502(5) - DUI -GM- DRIVING UNDER THE INFLUENCE",
-        "cleared": false,
+        "cleared": true,
         "addDesc": null,
-        "clearance": null,
+        "clearance": "POST",
         "bondBailType": "C/B",
         "bondAmount": 5000,
         "cashAmount": null,
@@ -211452,9 +211452,9 @@
       }
     ],
     "totalBond": 5000,
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2027-01-01T22:53:42-08:00",
-    "releasedAt": null
+    "releasedAt": "2027-01-02T01:23:30-08:00"
   },
   "2027000026": {
     "bookingNumber": "2027000026",
@@ -211580,7 +211580,36 @@
     "weight": null,
     "hair": "Eyes",
     "eyes": "Height",
-    "charges": [],
+    "charges": [
+      {
+        "violation": "46.61.502(5) - DUI -GM- DRIVING UNDER THE INFLUENCE",
+        "cleared": false,
+        "addDesc": null,
+        "clearance": null,
+        "bondBailType": "C/B",
+        "bondAmount": 2500,
+        "cashAmount": null,
+        "courtCase": null,
+        "nextCourtDate": "01/04/2027",
+        "arrestAgency": "POULSBO POLICE DEPARTMENT",
+        "arrestDate": "01/01/2027",
+        "courtType": "PMC"
+      },
+      {
+        "violation": "46.61.500(1) - RECKLESS DRIVING",
+        "cleared": false,
+        "addDesc": null,
+        "clearance": null,
+        "bondBailType": "C/B",
+        "bondAmount": 2500,
+        "cashAmount": null,
+        "courtCase": null,
+        "nextCourtDate": "01/04/2027",
+        "arrestAgency": "POULSBO POLICE DEPARTMENT",
+        "arrestDate": "01/01/2027",
+        "courtType": "PMC"
+      }
+    ],
     "totalBond": null,
     "status": "in_custody",
     "firstSeen": "2027-01-02T00:53:35-08:00",

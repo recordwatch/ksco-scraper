@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-02T08:55:47.563Z",
+  "generatedAt": "2027-01-02T09:26:05.363Z",
   "bookingCounts": {
     "total": 4238,
-    "inCustody": 247,
-    "released": 3991
+    "inCustody": 246,
+    "released": 3992
   },
   "gender": [
     {
@@ -88,7 +88,7 @@
     },
     {
       "label": "DUI",
-      "count": 870
+      "count": 871
     },
     {
       "label": "Failure to Appear",
@@ -158,7 +158,7 @@
     },
     {
       "label": "POULSBO POLICE DEPARTMENT",
-      "count": 361
+      "count": 363
     },
     {
       "label": "WASHINGTON STATE PATROL",
@@ -186,18 +186,18 @@
     }
   ],
   "bail": {
-    "mean": 25589.4,
+    "mean": 25572.41,
     "median": 5000,
     "min": 50,
     "max": 4000000,
-    "count": 2716
+    "count": 2718
   },
   "stay": {
     "mean": 21.6,
     "median": 2,
     "min": 0,
     "max": 1233.4,
-    "count": 3991,
+    "count": 3992,
     "histogram": [
       {
         "label": "< 1 day",
@@ -205,7 +205,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 894
+        "count": 895
       },
       {
         "label": "4–7 days",
@@ -413,8 +413,14 @@
     {
       "category": "DUI",
       "medianBail": 5000,
-      "meanBail": 13718.69,
-      "count": 412
+      "meanBail": 13691.53,
+      "count": 413
+    },
+    {
+      "category": "Reckless Driving",
+      "medianBail": 5000,
+      "meanBail": 5227.27,
+      "count": 22
     },
     {
       "category": "Domestic Violence",
@@ -451,12 +457,6 @@
       "medianBail": 5000,
       "meanBail": 15844.44,
       "count": 9
-    },
-    {
-      "category": "Reckless Driving",
-      "medianBail": 5000,
-      "meanBail": 5357.14,
-      "count": 21
     },
     {
       "category": "Malicious Mischief",
@@ -557,10 +557,10 @@
   ],
   "chargesByRace": {
     "Unknown": {
+      "DUI": 149,
+      "Reckless Driving": 10,
       "Protection Order Violation": 15,
       "Domestic Violence": 116,
-      "DUI": 148,
-      "Reckless Driving": 9,
       "Resisting Arrest": 11,
       "Other": 42,
       "Obstruction": 23,
@@ -809,9 +809,9 @@
   },
   "chargesBySex": {
     "Unknown": {
+      "DUI": 125,
+      "Reckless Driving": 8,
       "Protection Order Violation": 13,
-      "DUI": 124,
-      "Reckless Driving": 7,
       "Resisting Arrest": 10,
       "Other": 34,
       "Domestic Violence": 93,
@@ -985,7 +985,7 @@
     },
     {
       "label": "Released",
-      "count": 995
+      "count": 996
     },
     {
       "label": "Released (Unknown Reason)",
@@ -1210,7 +1210,7 @@
   "crimeTypes": [
     {
       "label": "Traffic / DUI",
-      "count": 1385,
+      "count": 1386,
       "pct": 21.4
     },
     {
@@ -1267,7 +1267,7 @@
     },
     {
       "label": "Gross Misdemeanor",
-      "count": 2816,
+      "count": 2818,
       "pct": 30.7
     },
     {
@@ -1462,12 +1462,12 @@
     },
     {
       "name": "Poulsbo PD",
-      "count": 366,
+      "count": 368,
       "topCharge": "DUI",
       "chargeBreakdown": [
         {
           "label": "DUI",
-          "count": 75
+          "count": 76
         },
         {
           "label": "Driving While License Suspended",
@@ -1820,8 +1820,8 @@
     }
   ],
   "bailOnRelease": {
-    "total": 3991,
-    "withBail": 1777,
+    "total": 3992,
+    "withBail": 1778,
     "pct": 44.5
   },
   "chargesByAgeGroup": [
@@ -1830,7 +1830,7 @@
       "topCharges": [
         {
           "label": "DUI",
-          "count": 179
+          "count": 180
         },
         {
           "label": "Domestic Violence",
@@ -1982,7 +1982,7 @@
       "crimeTypes": [
         {
           "label": "Traffic / DUI",
-          "count": 242
+          "count": 243
         },
         {
           "label": "Violent",
